@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 5:13 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 5:14 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -23,6 +23,7 @@ As of Dec 26, 5:13 PM. Made by `board.py`; do not edit this page.
 - **Freeze list: stick-v9, tmp-verify, p3-fix, app-signals, fault-list-read** — working · PC agent final-candidate<br>Owner said start: merging now, partial tests; one full check on the final version. ETA about 1 h for the merge
 - **HUD layout for gear, rpm, boost; speed is the factory readout** — working · PC agent hud-signals<br>Owner said start: gear, rpm, speed, boost; also installer gear support and gear follow-ups. ETA about 1 h for code; car proof later
 - **Gear check by offline replay of recorded captures** — working · PC agent gear-replay<br>Owner said replay. Proves decoding only. ETA about 30 min
+- **Trial run from RAM or stick, nothing written to flash: research** — working · PC agent temp-trial<br>Owner question. Evidence and proposal, no car. ETA about 45 min
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Cannot start: changes pinned code and counts set at freeze. Owner CIC PC lead
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Held for the freeze by Oversight: code changes would move the candidate. ETA with the freeze

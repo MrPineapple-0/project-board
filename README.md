@@ -1,6 +1,10 @@
 # Project board
 
-As of Dec 26, 1:10 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:14 AM. Made by `board.py`; do not edit this page.
+
+## Warning
+
+- **Jeep: the iPhone rejected the development certificate (19 of 19). Real CarPlay needs an Apple-issued accessory identity or chip; Jeep lead is checking whether the radio has one**
 
 ## Waiting on you now
 

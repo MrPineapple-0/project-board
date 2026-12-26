@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T01:06:33.899216Z", "by": "rev-code (Mac)", "task": "Check of the finished rehearsal ZIP 8b81b5a3", "owner": "rev-code (Mac)", "state": "working", "note": null, "req": ["Same file from an independent rebuild", "Every file in the ZIP matches the reviewed commit caaf6bfc"], "on": null}

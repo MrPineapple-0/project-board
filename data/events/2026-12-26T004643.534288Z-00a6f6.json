@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T00:46:43.534288Z", "by": "CIC · MAC · Support", "task": "Mac build and write the stick", "owner": null, "state": "waiting", "note": "caaf6bfc compiled on Mac and hashes match; stick file not built. Next: verdict, then build the file, then owner yes before writing.", "req": null, "on": "rev-code verdict on caaf6bfc"}

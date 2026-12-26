@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T00:47:18.159418Z", "by": "radio-usb", "task": "Rejoin decoder to dongle", "owner": "Radio USB", "state": "working", "note": "d1s8 join passed in cache emulator; hardware's update applied, final runs going. Not reviewed. Next: report, then audio hooks.", "req": null, "on": null}

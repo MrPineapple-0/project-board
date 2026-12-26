@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T00:54:01.672362Z", "by": "oversight", "task": "Codex handoff", "owner": null, "state": "done", "note": "Restoring the lead's closure, which my later update reopened by mistake. Evidence: commit 2a49461, AGENTS.md:35-36 and README.md:28-29", "req": null, "on": null}

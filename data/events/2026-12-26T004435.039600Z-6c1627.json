@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T00:44:35.039600Z", "by": "Drive Log Mac handoff", "task": "Engine and gearbox signal check on the owner's car", "owner": "ENET read and signal discovery", "state": "todo", "note": "One read-only round done; results in docs/mac-bench.md, merged. Values not checked against a second instrument.", "req": null, "on": null}

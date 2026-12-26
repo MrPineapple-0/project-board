@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T00:46:34.152310Z", "by": "CIC PC lead", "task": "Combined branch and the one full check", "owner": null, "state": "working", "note": "Partial tests on 78d60f52; one test-name guard being fixed, two app failures being rerun", "req": null, "on": null}

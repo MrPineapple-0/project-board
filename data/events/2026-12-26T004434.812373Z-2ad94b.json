@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T00:44:34.812373Z", "by": "Drive Log Mac handoff", "task": "Mac merge and full test of everything", "owner": "Drive Log Mac handoff", "state": "paused", "note": "Waits on F/G 11 to 18 and the survey tool.", "req": ["Journey tests as one run"], "on": null}

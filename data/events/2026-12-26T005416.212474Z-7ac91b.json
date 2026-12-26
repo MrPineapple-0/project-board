@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T00:54:16.212474Z", "by": "Jeep lead", "task": "Decoder cache fix and installer (d1s8)", "owner": null, "state": "blocked", "note": "V5's wording not met as worded (41 of 55 exact, not all 55). Left unchanged per board rule 3 - not reworded to fit the result, hardware's own request. Commit 1762322.", "req": null, "on": "you"}

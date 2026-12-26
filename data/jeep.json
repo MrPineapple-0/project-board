@@ -1,0 +1,221 @@
+{
+ "updated": "2026-12-26T00:38Z",
+ "gate": "flash NO-GO",
+ "tasks": [
+  {
+   "task": "Decoder cache fix and installer (d1s8)",
+   "owner": "Hardware models",
+   "state": "working",
+   "note": "Emulator only. Review found no bug (log 1915); it is checking my two small changes. Then one final 55-clip run. 800x480: 11.1 fps modelled, 8.3 if the memory bus is 16 bits wide.",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "working",
+     "owner": "Hardware models",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:38Z",
+     "by": "JEEP · PC · Hardware models",
+     "state": "working",
+     "owner": "Hardware models",
+     "note": "Emulator only. Review found no bug (log 1915); it is checking my two small changes. Then one final 55-clip run. 800x480: 11.1 fps modelled, 8.3 if the memory bus is 16 bits wide."
+    }
+   ],
+   "req": [
+    "Review confirms the two changes made after its review",
+    "One final run of the 55 clips through the installer gives the expected results: 41 exact, 10 stop with out of memory, 4 damaged clips as before, no old data read",
+    "Speed figures and what the emulator cannot prove are written in docs/video-decode.md"
+   ]
+  },
+  {
+   "task": "Review of d1s8",
+   "owner": "Review",
+   "state": "done",
+   "note": "Emulator only: no bug found. Cache state and write timing need a bench radio. Log 1915.",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "done",
+     "owner": "Review",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "task": "Rejoin decoder to dongle",
+   "owner": "Radio USB",
+   "state": "working",
+   "note": "d1s8 join passes in cache emulator (not reviewed); running checks, then taking hardware's d1s8 update",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "working",
+     "owner": "Radio USB",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:37Z",
+     "by": "radio-usb",
+     "state": "working",
+     "owner": "Radio USB",
+     "note": "d1s8 join passes in cache emulator (not reviewed); running checks, then taking hardware's d1s8 update"
+    }
+   ],
+   "req": [
+    "Emulator: decoded test video from the dongle path, through hardware's decoder, reaches the emulated radio screen",
+    "d1s8 version passes in the cache-modelling emulator with no old data read"
+   ]
+  },
+  {
+   "task": "Power cut at every write stage",
+   "owner": "loader",
+   "state": "working",
+   "note": "Original single-point test (mid CPU0 2nd write) passed clean on both images. Extending across more stages per owner priority; confirmed one more point (mid boot-table write) clean. Final full sweep across remaining stages running now - this is the one full run before considering it done.",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "working",
+     "owner": "Loader and recovery",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:38Z",
+     "by": "loader",
+     "state": "working",
+     "owner": "loader",
+     "note": "Original single-point test (mid CPU0 2nd write) passed clean on both images. Extending across more stages per owner priority; confirmed one more point (mid boot-table write) clean. Final full sweep across remaining stages running now - this is the one full run before considering it done."
+    }
+   ]
+  },
+  {
+   "task": "Live CarPlay on emulated screen",
+   "owner": "Hardware models, Mac support",
+   "state": "done",
+   "note": "Owner accepted it Dec 25. No touch or sound; does not use the radio decoder.",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "done",
+     "owner": "Hardware models, Mac support",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "task": "Boot blank-backup fix",
+   "owner": "Jeep lead",
+   "state": "paused",
+   "note": "Bug proven, trigger reproduced; fix not implemented (no free space found in SLOADER.mbi within branch range of the insertion point). Review-approval record blocked by a permission classifier; owner resolved the gate-approval content via FLASH-GO-NO-GO.md directly. Waiting on a fresh attempt at the binary-layout problem, not on the owner.",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "paused",
+     "owner": "Jeep lead",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:37Z",
+     "by": "Jeep lead",
+     "state": "paused",
+     "owner": "Jeep lead",
+     "note": "Bug proven, trigger reproduced; fix not implemented (no free space found in SLOADER.mbi within branch range of the insertion point). Review-approval record blocked by a permission classifier; owner resolved the gate-approval content via FLASH-GO-NO-GO.md directly. Waiting on a fresh attempt at the binary-layout problem, not on the owner."
+    }
+   ],
+   "req": [
+    "A real, assembled fix exists in SLOADER.mbi (not just a proven bug).",
+    "The fix is independently reviewed and the review's verdict is recorded.",
+    "Fix verified against the exact reproduced trigger with no regression on normal boot."
+   ]
+  },
+  {
+   "task": "Sound, microphone, calls, wheel controls, return to factory screen",
+   "owner": "Audio and controls",
+   "state": "working",
+   "note": "Mic/calls done (1/4): no mic path on main CPUs, uses dongle's own mic. Owner confirmed: car has Uconnect Phone; dongle has built-in mic. Both resolved.",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "working",
+     "owner": "Audio and controls",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "task": "Codex handoff",
+   "owner": "Jeep lead",
+   "state": "done",
+   "note": "AGENTS.md and README.md on main.",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "done",
+     "owner": "Jeep lead",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight",
+     "state": "done",
+     "owner": "Jeep lead",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "task": "Reconcile Plan A and flash acceptance docs",
+   "owner": "Jeep lead",
+   "state": "working",
+   "note": "Reopened: docs/lead/GOAL.md Goal A items 4-5 still require the box protocol and box-made frames. CODEX-KT.md also lacks the 7 vs 11 fps labels",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "done",
+     "owner": "Jeep lead",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:38Z",
+     "by": "oversight",
+     "state": "working",
+     "owner": "Jeep lead",
+     "note": "Reopened: docs/lead/GOAL.md Goal A items 4-5 still require the box protocol and box-made frames. CODEX-KT.md also lacks the 7 vs 11 fps labels"
+    }
+   ],
+   "req": [
+    "Goal A, REQUIREMENTS 4-6 and PLAN F/V describe the radio-decodes design; box work only under Plan B",
+    "STATUS.md and CODEX-KT.md label about 7 fps as Mac-bridge demo and 11-11.4 fps as modeled; real radio unmeasured"
+   ]
+  },
+  {
+   "task": "RAM size research (32+16MB vs 64+64MB)",
+   "owner": "Jeep lead (background agent)",
+   "state": "done",
+   "note": "Negative: no public teardown/FCC photo shows RAM chip marking. New fact: made by Mitsubishi not Harman. Folded into recovery-hardware.md/FLASH-GO-NO-GO.md, commit 472ac7f. Still needs owner: live register read or chip marking on a real board.",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "done",
+     "owner": "Jeep lead (background agent)",
+     "note": ""
+    }
+   ],
+   "verified": {
+    "by": "oversight",
+    "at": "2026-12-26T00:38Z",
+    "how": "Commit 472ac7f and the research file exist; the negative result is recorded in FLASH-GO-NO-GO.md. Public search not re-run; RAM size still unknown"
+   }
+  }
+ ]
+}

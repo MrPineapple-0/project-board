@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T01:18:12.132196Z", "by": "CIC PC lead", "task": "Fix permanent lock after a cut update or removal", "owner": "PC agent install-lock", "state": "working", "note": "Install blocker; does not affect the rehearsal stick", "req": ["the three lock cuts named in sim-repeat-01570c8e.md recover, with tests; reviewed by rev-code"], "on": null}

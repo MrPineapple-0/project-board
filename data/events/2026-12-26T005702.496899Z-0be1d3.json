@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "verify", "at": "2026-12-26T00:57:02.496899Z", "by": "Jeep lead", "task": "Decoder cache fix and installer (d1s8)", "note": "Checked the final run result (41 exact, 10 out of memory, 4 damaged as expected) matches hardware's predicted breakdown exactly, matches the earlier run without the installer, no old cache data read. Files committed, eca63e4."}

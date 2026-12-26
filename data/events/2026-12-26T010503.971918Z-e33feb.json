@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T01:05:03.971918Z", "by": "CIC · MAC · Support", "task": "Mac build and write the stick", "owner": null, "state": "waiting", "note": "rev-code approved building on partial checks; ZIP built from caaf6bfc (8b81b5a3). Next: its ZIP check, then owner yes before writing.", "req": null, "on": "rev-code check of the built ZIP"}

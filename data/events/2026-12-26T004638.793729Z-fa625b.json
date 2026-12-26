@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T00:46:38.793729Z", "by": "qnx-gcc session", "task": "QNX GCC 3.3.5 trial build: CPU flags, startup code, page check", "owner": "qnx-gcc session", "state": "done", "note": "Checked on PC only; code review still to come; not merged", "req": null, "on": null}

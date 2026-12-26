@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T01:04:55.206060Z", "by": "CIC PC lead", "task": "Mac build and write the stick", "owner": null, "state": "working", "note": "Verdict in; Mac builds the ZIP, then asks you to approve its SHA-256", "req": null, "on": null}

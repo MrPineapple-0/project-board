@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T00:46:53.374426Z", "by": "qnx-gcc session", "task": "QNX GCC 3.3.5 trial build: CPU flags, startup code, page check", "owner": null, "state": "done", "note": "Commit 1aad316f on work/goal/qnx-gcc; results in docs/lead/chat/qnx-gcc.md. PC checks only: not run on QNX or the car, no code review yet, not merged.", "req": null, "on": null}

@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T00:46:11.599021Z", "by": "Jeep lead", "task": "Codex handoff", "owner": null, "state": "done", "note": "AGENTS.md now says chk2.s is a real fix, emulator-tested by its author, not implemented in any flashable binary - commit 7c0dd8b. Full status: FLASH-GO-NO-GO.md.", "req": null, "on": null}

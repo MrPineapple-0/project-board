@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T00:39:12.226500Z", "by": "Review", "task": "Review of d1s8", "owner": "Review", "state": "done", "note": "Emulator only: no open code finding. Both follow-up changes checked and right, log 1939. Two bench checks remain: cache registers on both cores, purge write timing.", "req": null}

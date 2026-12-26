@@ -1,0 +1,55 @@
+{
+ "updated": "2026-12-26T00:37Z",
+ "waiting": [
+  {
+   "what": "Do not use the written rehearsal stick",
+   "note": "Withdrawn; a new one is being built and will need your yes."
+  },
+  {
+   "what": "Cable test at the car (Park, then in gear)",
+   "note": "CIC lead notes you OK'd a retest and have the commands."
+  },
+  {
+   "what": "Visit 1 and HUD photos",
+   "note": "After the new stick is ready."
+  },
+  {
+   "what": "Say whether live CarPlay on the emulated screen counts as done",
+   "note": "",
+   "closed": "Owner: \"so yes\"",
+   "closed_by": "oversight (restored)",
+   "at": "2026-12-26T00:36Z"
+  },
+  {
+   "what": "May the Jeep loader session commit and push?",
+   "note": "",
+   "closed": "Owner: \"yes, loader may commit\"",
+   "closed_by": "oversight (restored)",
+   "at": "2026-12-26T00:36Z"
+  },
+  {
+   "what": "Jeep hardware session asked for input",
+   "note": "",
+   "closed": "Replaced by the item covering both sessions",
+   "closed_by": "oversight (restored)",
+   "at": "2026-12-26T00:36Z"
+  },
+  {
+   "what": "Jeep hardware and loader sessions are asking for input",
+   "note": "",
+   "closed": "Owner: \"done, update board\"",
+   "closed_by": "oversight (restored)",
+   "at": "2026-12-26T00:36Z"
+  },
+  {
+   "what": "Jeep: does your radio have a Uconnect Phone button (and other audio questions)",
+   "note": "From the Audio and controls session; needed for the mic and call plan.",
+   "by": "oversight",
+   "at": "2026-12-26T00:37Z",
+   "closed": "Already answered: you confirmed Uconnect Phone; my entry was mistaken",
+   "closed_by": "oversight",
+   "closed_at": "2026-12-26T00:37Z"
+  }
+ ],
+ "flags": []
+}

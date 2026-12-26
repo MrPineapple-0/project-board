@@ -1,0 +1,400 @@
+{
+ "updated": "2026-12-26T00:38Z",
+ "gate": "install NO-GO",
+ "tasks": [
+  {
+   "task": "New rehearsal stick with on-screen progress",
+   "owner": "Mac reviewer",
+   "state": "waiting",
+   "note": "Conflict fixed at 3903ea06; partial tests running; then Mac review",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "waiting",
+     "owner": "Mac reviewer",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:37Z",
+     "by": "CIC PC lead",
+     "state": "waiting",
+     "owner": "Mac reviewer",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:37Z",
+     "by": "CIC PC lead",
+     "state": "waiting",
+     "owner": "Mac reviewer",
+     "note": ""
+    }
+   ],
+   "req": [
+    "rev-code verdict on caaf6bfc",
+    "whole-stick test passes on the final version"
+   ]
+  },
+  {
+   "task": "Mac build and write the stick",
+   "owner": "CIC Mac support",
+   "state": "waiting",
+   "note": "caaf6bfc compiled on Mac, hashes match; ZIP not built: waits on rev-code verdict, then owner yes to its SHA-256.",
+   "req": [
+    "rev-code verdict on caaf6bfc before the ZIP is built",
+    "Whole-stick rehearsal test passes",
+    "Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC",
+    "Stick files verified after remount, then ejected",
+    "owner yes to the exact rehearsal ZIP SHA-256 before the stick is written"
+   ],
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "waiting",
+     "owner": "CIC Mac support",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:37Z",
+     "by": "CIC PC lead",
+     "state": "waiting",
+     "owner": "CIC Mac support",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:37Z",
+     "by": "CIC · MAC · Support",
+     "state": "waiting",
+     "owner": "CIC Mac support",
+     "note": "caaf6bfc compiled on Mac, hashes match; ZIP not built: waits on rev-code verdict, then owner yes to its SHA-256."
+    },
+    {
+     "at": "2026-12-26T00:37Z",
+     "by": "CIC · MAC · Support",
+     "state": "waiting",
+     "owner": "CIC Mac support",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:37Z",
+     "by": "CIC · MAC · Support",
+     "state": "waiting",
+     "owner": "CIC Mac support",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:37Z",
+     "by": "CIC · MAC · Support",
+     "state": "waiting",
+     "owner": "CIC Mac support",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "task": "Gear reading",
+   "owner": "CIC PC lead",
+   "state": "waiting",
+   "note": "Waits on the cable test.",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "waiting",
+     "owner": "CIC PC lead",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:37Z",
+     "by": "CIC PC lead",
+     "state": "waiting",
+     "owner": "CIC PC lead",
+     "note": ""
+    }
+   ],
+   "req": [
+    "P, N, R, D and the gear in D each confirmed on the car before being added as final"
+   ]
+  },
+  {
+   "task": "Camera priority, library link fix, signal labels",
+   "owner": "CIC PC agents",
+   "state": "done",
+   "note": "Built; partial tests only. Camera and link fix reviewed; labels not; none merged",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "done",
+     "owner": "CIC PC agents",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "task": "Simulator repeat",
+   "owner": "PC agent sim-repeat",
+   "state": "working",
+   "note": "",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "working",
+     "owner": "PC agent sim-repeat",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:37Z",
+     "by": "CIC PC lead",
+     "state": "working",
+     "owner": "PC agent sim-repeat",
+     "note": ""
+    }
+   ],
+   "req": [
+    "report written in docs/lead/verification"
+   ]
+  },
+  {
+   "task": "Probe stick, value reads, car data lists",
+   "owner": "CIC PC lead",
+   "state": "paused",
+   "note": "Until car results.",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "paused",
+     "owner": "CIC PC lead",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "task": "Freeze, install files, visit 2",
+   "owner": "CIC PC lead",
+   "state": "todo",
+   "note": "No date.",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "todo",
+     "owner": "CIC PC lead",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "task": "Combined branch and the one full check",
+   "owner": "PC agent combined",
+   "state": "working",
+   "note": "Full run on 78d60f52 being stopped: version will still change. Partial tests now; the one full run waits for the frozen version",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "working",
+     "owner": "PC agent combined",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:37Z",
+     "by": "CIC PC lead",
+     "state": "working",
+     "owner": "PC agent combined",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:38Z",
+     "by": "CIC PC lead",
+     "state": "working",
+     "owner": "PC agent combined",
+     "note": "Full run on 78d60f52 being stopped: version will still change. Partial tests now; the one full run waits for the frozen version"
+    }
+   ],
+   "req": [
+    "one full check, gate and mksh on the final combined version, every failure and skip named"
+   ]
+  },
+  {
+   "task": "Parked cable gear test",
+   "owner": "owner",
+   "state": "waiting",
+   "note": "Tool reviewed; commands given; not run",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "waiting",
+     "owner": "owner",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:37Z",
+     "by": "CIC PC lead",
+     "state": "waiting",
+     "owner": "owner",
+     "note": ""
+    }
+   ],
+   "req": [
+    "one position per run, parked, Drive Log and BM3 closed, stop on any warning"
+   ]
+  },
+  {
+   "task": "Gear stick logger test fixes",
+   "owner": "PC agent gear-fix",
+   "state": "done",
+   "note": "Reviewed mergeable; not merged",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "done",
+     "owner": "PC agent gear-fix",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "task": "Compiler question (3.3.5 vs ours)",
+   "owner": "session qnx-gcc, then rev-code",
+   "state": "working",
+   "note": "Main program compiler unknown; keeping ours with link fix",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "working",
+     "owner": "session qnx-gcc, then rev-code",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:37Z",
+     "by": "CIC PC lead",
+     "state": "working",
+     "owner": "session qnx-gcc, then rev-code",
+     "note": ""
+    }
+   ],
+   "req": [
+    "CPU flags and startup code explained or fixed, and independent review, before switching"
+   ]
+  },
+  {
+   "task": "Review: link fix, gear fix, camera fix",
+   "owner": "rev-code (Mac)",
+   "state": "done",
+   "note": "All mergeable as reviewed; full check not run; not merged by us.",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "done",
+     "owner": "rev-code (Mac)",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "task": "Cable gear tool with DA27, in-gear limits",
+   "owner": "ENET session (Mac)",
+   "state": "done",
+   "note": "4de6ef4 local, reviewed by reading; not run on the car.",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "done",
+     "owner": "ENET session (Mac)",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "task": "Review: rehearsal stick 8d0a9c01",
+   "owner": "rev-code (Mac)",
+   "state": "working",
+   "note": "Final sha is caaf6bfc (8d0a9c01 plus the recorded screen hash). SH4 compile, page check, rollback, workers, mkdir-p and qa pass; the 49 rehearsal tests are running. No verdict yet.",
+   "req": [
+    "One verdict on caaf6bfc is posted in docs/lead/chat/rev-code.md",
+    "All 49 rehearsal tests have a result, and any skipped test is named",
+    "The verdict lists what was not run"
+   ],
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "working",
+     "owner": "rev-code (Mac)",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:38Z",
+     "by": "rev-code (Mac)",
+     "state": "working",
+     "owner": "rev-code (Mac)",
+     "note": "Final sha is caaf6bfc (8d0a9c01 plus the recorded screen hash). SH4 compile, page check, rollback, workers, mkdir-p and qa pass; the 49 rehearsal tests are running. No verdict yet."
+    }
+   ]
+  },
+  {
+   "task": "Safety review of rehearsal stick",
+   "owner": "PC agent",
+   "state": "working",
+   "note": "Read-only",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "working",
+     "owner": "PC agent",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "task": "Fault list English translation",
+   "owner": "PC",
+   "state": "todo",
+   "note": "Partial word-for-word only (43ace6e0); proper pass still needed; low priority",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "todo",
+     "owner": "PC",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "task": "QNX GCC 3.3.5 trial build: CPU flags, startup code, page check",
+   "owner": "qnx-gcc session",
+   "state": "working",
+   "note": "PC only; branch work/goal/qnx-gcc; not reviewed",
+   "history": [
+    {
+     "at": "2026-12-26T00:36Z",
+     "by": "oversight (baseline)",
+     "state": "working",
+     "owner": "qnx-gcc session",
+     "note": ""
+    },
+    {
+     "at": "2026-12-26T00:37Z",
+     "by": "CIC PC lead",
+     "state": "working",
+     "owner": "qnx-gcc session",
+     "note": ""
+    }
+   ],
+   "req": [
+    "page check run on all three files"
+   ]
+  }
+ ]
+}

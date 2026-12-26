@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T00:44:32.759776Z", "by": "Drive Log Mac handoff", "task": "F/G 1: car chassis and model identity", "owner": null, "state": "done", "note": "Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car.", "req": null, "on": null}

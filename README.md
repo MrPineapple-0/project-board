@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 5:22 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 5:27 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -32,11 +32,10 @@ As of Dec 26, 5:22 AM. Made by `board.py`; do not edit this page.
 - **Shortened install script can leave a lock** — waiting on the freeze · PC agent script-guard<br>Fixed and reviewed; in 9f0872c4; host tests only
 - **Same cut-short risk in the standalone framework stick** — waiting on the freeze · PC agent cfw-stick<br>In work/goal/next e5ff2577; host tests only
 - **Same cut-short risk in restore and removal scripts** — waiting on the freeze · PC reviewer agent<br>Reviewed, in work/goal/next 0ea1908c; host tests only<br>Must: Cut copies run nothing; reviewed
-- **Simulator repeat on merged version** — working · PC agent sim-final<br>Must: Cuts 1097-1104 and the lock cases recover on 0ea1908c
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>28 done or cancelled</summary>
+<details><summary>29 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done, unchecked · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -66,6 +65,7 @@ As of Dec 26, 5:22 AM. Made by `board.py`; do not edit this page.
 - **Review: signal labels** — done, unchecked · PC reviewer agent<br>Mergeable, no blocker (044fe1ff); two older minor findings<br>Must: Unconfirmed signals never look confirmed
 - **Review: merged version and script fix** — done, unchecked · PC reviewer agent<br>Passed; candidate is 9f0872c4<br>Must: Verdict on both; cicread errors explained
 - **Review: framework stick script guard** — done, unchecked · PC reviewer agent<br>Mergeable, no blocker (26f2809a)<br>Must: Verdict on e5ff2577
+- **Simulator repeat on merged version** — done, unchecked · PC agent sim-final<br>Every case run recovered on 0ea1908c (7e86a6e6); simulator only; repeat if code changes at freeze<br>Must: Cuts 1097-1104 and the lock cases recover on 0ea1908c
 
 </details>
 

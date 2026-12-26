@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T02:51:59.618479Z", "by": "radio-usb", "task": "Rejoin decoder to dongle on k1s8", "owner": "Radio USB", "state": "done", "note": "Evidence: 430n-work/radio/join/k1 README and rest.txt, log in docs/lead/log. Both requirements met. Emulator only, not reviewed.", "req": null, "on": null}

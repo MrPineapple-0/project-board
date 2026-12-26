@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 11:01 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 11:04 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -51,6 +51,7 @@ As of Dec 25, 11:01 PM. Made by `board.py`; do not edit this page.
 ## Jeep 430N — flash NO-GO
 
 - **Sound/call hooks in dg_task and CarPlay screen plane with rear-camera yield** — working · Radio USB<br>Sound hooks built and committed (c461e26), emulator only, not reviewed, no sound heard on real hardware. Send: met. 100ms poll: mostly - a stalled read can delay up to 2s, untimed. Stop on unplug: sent to driver, handoff back to factory player unverified. Rear-camera yield: not started. Only 36 bytes of code space left for it. Sound buffers are half-size (131ms) due to tight memory; ~30KB more RAM would fix. Details: radio/AUDIO.md<br>Must: dg_task calls au_write on AudioData, au_poll at least every 100 ms (also while a picture decodes), au_stop on unplug, error and exit; Viewer polls the rear-camera state (0x1C29F80C, 7 = active) and yields the screen whenever the camera is active
+- **Build a USB mass-storage device model for the emulator (unblocks proven-recovery exit-checklist items 1-4)** — working · Loader<br>Real boot path reaches USB enumeration during recovery dispatch then stalls - no device model exists, not a firmware bug. Lead's call: worth building, assigned 2026-12-26
 - **Boot blank-backup fix** — paused · Jeep lead<br>Correction: a real fix (chk2.s) exists, emulator-tested, not loader's earlier dead end as previously noted here. Not implemented in a flashable binary. Full status, including review state: FLASH-GO-NO-GO.md<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
 
 <details><summary>15 done or cancelled</summary>

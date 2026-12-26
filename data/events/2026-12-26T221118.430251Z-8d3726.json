@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T22:11:18.430251Z", "by": "CIC PC lead", "task": "Owner decision on the probe stick (read requests held)", "owner": "CIC PC lead", "state": "todo", "note": "Blocker: your yes is needed before the unit's own reads can be proven", "req": null, "on": null}

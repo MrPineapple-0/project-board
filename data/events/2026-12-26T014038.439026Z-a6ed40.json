@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T01:40:38.439026Z", "by": "DRIVELOG · PC · Lead", "task": "F/G 15: promised items not yet built", "owner": null, "state": "done", "note": "claude/fg-leftovers 5fd4c67. 9 built, 3 listed with reasons. PC tests: no new failures. App code not typechecked, not reviewed, not tried on a car.", "req": null, "on": null}

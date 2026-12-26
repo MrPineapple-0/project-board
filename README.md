@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 11:38 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 11:39 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -120,7 +120,7 @@ As of Dec 25, 11:38 PM. Made by `board.py`; do not edit this page.
 - **Engine and gearbox signal check on the owner's car** — done, unchecked · ENET read and signal discovery<br>One read-only round done; results in docs/mac-bench.md, merged. Values not checked against a second instrument
 - **Car check screen (parked only, with export)** — done, unchecked · DRIVELOG · PC · Lead<br>Merged 6ac232a after second review; typecheck and journeys 22-26 pass on the Mac. Not tried on a car
 - **Survey 1: quick run by default, full run on request** — done, unchecked · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car
-- **Survey 2: reports into coverage per engine family** — done, unchecked · DRIVELOG · PC · Lead<br>Built, pushed claude/fg-survey5 560695a. Not reviewed yet or merged; iOS not typechecked; 1 known Swift test failure. Not tried on a car
+- **Survey 2: reports into coverage per engine family** — done, unchecked · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car
 - **Survey 3: record and replay in the fake car** — done, unchecked · DRIVELOG · PC · Lead<br>Built, pushed claude/fg-survey5 560695a. Not reviewed yet or merged; iOS not typechecked; 1 known Swift test failure. Not tried on a car
 - **Survey 4: seen-on-a-car shown apart from owner-marked** — done, unchecked · DRIVELOG · PC · Lead<br>Built, pushed claude/fg-survey5 560695a. Not reviewed yet or merged; iOS not typechecked; 1 known Swift test failure. Not tried on a car
 - **Survey 5: use installed BMW data automatically** — done, unchecked · DRIVELOG · PC · Lead<br>Built, pushed claude/fg-survey5 560695a. Not reviewed yet or merged; iOS not typechecked; 1 known Swift test failure. Not tried on a car

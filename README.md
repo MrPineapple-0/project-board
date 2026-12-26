@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 12:46 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 12:47 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -27,7 +27,7 @@ As of Dec 26, 12:46 AM. Made by `board.py`; do not edit this page.
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
 - **Fix permanent lock after a cut update or removal** — waiting on the freeze · PC agent install-lock<br>47d51057 passed rev-code; mergeable once the one full check passes on the final version. Not a yes for install, stick or car. Simulator repeat still needed<br>Must: the three lock cuts named in sim-repeat-01570c8e.md recover, with tests; reviewed by rev-code
 - **Pre-install fixes: file-system checks** — waiting on the integration · PC agent preinstall-disk<br>a1235d56 passed rev-code; car disk check stays NO-GO<br>Must: No false pass; car disk checked read-only; reviewed by rev-code
-- **Pre-install fixes: pass count, crash files, time limits** — waiting on rev-code · PC agent preinstall-guards<br>46c6206c pushed; partial tests; 1 installer test fails on base too; install-stick programs still have no time limit<br>Must: PASS needs 30 parts; no core files; time limits; reviewed by rev-code
+- **Pre-install fixes: pass count, crash files, time limits** — waiting on the integration · PC agent preinstall-guards<br>46c6206c passed rev-code<br>Must: PASS needs 30 parts; no core files; time limits; reviewed by rev-code
 - **Review: pre-install safety fixes** — waiting on rev-code · rev-code (Mac)<br>46c6206c + a1235d56, one batch<br>Must: Both branches reviewed as one batch
 - **Leftover old profile files after a cut update** — working · PC agent finding-b<br>work/goal/finding-b
 - **Damaged stick files and old app on new CFW** — working · PC agent stick-damage<br>Must: Real check refuses damaged files; old app behaviour known or stated unknown

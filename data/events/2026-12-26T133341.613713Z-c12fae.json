@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T13:33:41.613713Z", "by": "CIC PC lead", "task": "PC build of stick ZIP matches Mac", "owner": null, "state": "blocked", "note": "Mac stays builder; does not affect the visit", "req": null, "on": "Mac-only build inputs"}

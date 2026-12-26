@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 3:12 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 3:13 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -85,7 +85,7 @@ As of Dec 26, 3:12 PM. Made by `board.py`; do not edit this page.
 
 ## Jeep 430N — flash NO-GO
 
-- **T11: keys, touch and return button in the current CarPlay build** — blocked on Jeep lead · merged<br>Hook builds and installs; key test sends nothing: the radio's key handler did not run while joined. Unknown if test frames are wrong or decoder blocks buttons. Stopped with handoff<br>Must: In the emulator with the current join build: keys and touch leave as dongle messages only while our picture is shown; one key returns to the factory screen; factory input unchanged otherwise
+- **T11: keys, touch and return button in the current CarPlay build** — blocked on Jeep lead · merged<br>Control without decoder also missed the key handler: the test frames are wrong, not a proven dead-button fault. Buttons while joined still untested. Handed off (t11b/HANDOFF.md)<br>Must: In the emulator with the current join build: keys and touch leave as dongle messages only while our picture is shown; one key returns to the factory screen; factory input unchanged otherwise
 - **No-dongle plan: direct-to-radio wired CarPlay** — blocked on owner · Lead - blocked on owner<br>Independent review found two compliance questions that must go to the owner before any implementation work starts. Full detail and the two questions are in the firmware repo's own docs, not repeated here. Hold implementation until the owner answers. Dongle work is unaffected and continues normally
 - **No-dongle route (wired CarPlay, phone cabled direct)** — blocked on owner · blocked on owner<br>One compliance question resolved (reference material cleared). One still open: where the signing identity comes from, and whether this radio may use it. Full detail in the firmware repo, not repeated here
 - **Live CarPlay on emulated screen** — working · Review accepted (log 1440); Hardware (full run starting)<br>Accepted for the emulator, not for flashing. Another 60 real-recording pictures all exact, sound/camera/reverse pass, file rebuilds byte-for-byte. One MEDIUM finding opened as its own item: a damaged picture or mid-session settings change currently ends the video for good - needs a decoder restart, not yet built

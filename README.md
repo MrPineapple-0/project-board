@@ -12,6 +12,7 @@ As of Dec 26, 4:14 PM. Made by `board.py`; do not edit this page.
 - **Before any CIC install: decide what to defer and accept there is no recovery if it will not start**<br>Asked only when the install is close; nothing to decide yet
 - **Say yes or no to the probe stick (needed to confirm engine readings)**<br>It sends read requests to the car, held under D38. Asked after visit 1; nothing to do yet
 - **Before any CIC install: have a proper power supply and save a BimmerCode coding backup**<br>BimmerCode restores settings only; it does not revive a CIC that will not start
+- **Second gear pass at the car, parked: P, R, N, D once more**<br>Confirms today's candidate value before it is made final. One tool connected at a time. No date; nothing to do until asked
 
 ## CIC Deck — Car visit done: gear P N R D read, stick found one install blocker (being fixed). Install stays NO-GO
 

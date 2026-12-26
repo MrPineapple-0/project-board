@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T18:48:24.616281Z", "by": "Jeep lead", "task": "Audit K: one continuous loader+update+installer+reboot test, power cuts every write", "owner": "Loader", "state": "working", "note": "Unblocked: version 10 now has no open gap (review's accepted verdict, log 20261226-1347). Loader can run this next.", "req": null, "on": null}

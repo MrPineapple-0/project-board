@@ -23,11 +23,11 @@ As of Dec 26, 3:05 PM. Made by `board.py`; do not edit this page.
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos** — needs you · owner<br>Version 9 is written and ejected, not run. Visit not done yet, no new time. DONE can take up to 55 min
 - **Car capture list for CIC and Drive Log** — needs you · Owner at car; CIC Mac support runs<br>Updated after review: no car report; quick check engine computer only. Adapter not yet seen by the Mac
+- **Post two missing stick safety review reports** — working · CIC Mac support<br>PC report saved in git. Mac asked for the second; ETA today when its session is free
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Test-count floors, runbook line, message wording, boost note; waits for freeze
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Two missing tests, two intermittent tests, shell test path, camera guard; waits for freeze
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Waits for freeze; Mac build step
-- **Post two missing stick safety review reports** — to do · CIC PC lead<br>Reports not in git; stick already reviewed by another reviewer
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Waits for freeze
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 

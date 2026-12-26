@@ -4,7 +4,6 @@ As of Dec 26, 4:13 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
-- **Cable test at the car (Park, then in gear)**<br>Start parked with the engine OFF; have the CIC lead check that output before starting the engine. Stop at any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>About an hour, parked, engine off. Follow the car visit checklist page. Camera is covered up to 17 minutes. Not an install
 - **Read Application S/W, H/W Version and Parts Number off the radio's own ECU Information screen: ignition on, radio off, hold RADIO+MEDIA+MENU, pick 3**<br>Zero risk, zero tools, already queued - helps settle RAM size (32+16MB vs 64+64MB), which no public source or on-screen/USB/label method can answer (checked; this is the same case-must-open category as flash-chip-ID, already treated as dropped - car-data-wanted.md). The radio stays in the dash, no spare exists, and the owner has already said he cannot pull it himself ('it needs a work around', PLAN-TO-DONE.md item 7) - so opening the case is not an option right now, this is the one real lead left. Parts Number might be searchable to a known hardware spec sheet - not confirmed. Blocks the CarPlay-image design and the paused decoder-speed work either way
 
@@ -235,9 +234,10 @@ As of Dec 26, 4:13 PM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>41 closed items you were asked for</summary>
+<details><summary>42 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
+- **Cable test at the car (Park, then in gear)**<br>Done 26 December: P, N, R, D read with cluster confirmed, no warnings
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
 - **Say whether live CarPlay on the emulated screen counts as done**<br>Owner: "so yes"
 - **May the Jeep loader session commit and push?**<br>Owner: "yes, loader may commit"

@@ -99,8 +99,8 @@ As of Dec 26, 2:22 AM. Made by `board.py`; do not edit this page.
 
 - **Mac merge and full test of everything** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Car check and survey work merged and pushed (1601245): Swift, typecheck, bench, simulated survey and both rerun journeys pass. Next: audit fixes<br>Must: Journey tests as one run
 - **Build 34 to iPhone and Mac** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Owner said yes. Builds once the audit fixes are finished, reviewed, checked on the Mac and merged. Plug in the iPhone for the install
+- **Fix the valid audit findings** — waiting on DRIVELOG · MAC · Lead · DRIVELOG · PC · Lead<br>Built and reviewed (0dd9b5b). Waiting for the Apple typecheck, then merge
 - **App audit and enrichment fixes (Fable)** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>All audit items pushed (2fb652f) and pass the Mac typecheck. Waiting for the PC's second review; not merged<br>Must: Each finding checked before it is changed; behaviour or goal changes go to the owner
-- **Fix the valid audit findings** — working · DRIVELOG · PC · Lead<br>Built and reviewed. Small follow-up in progress; then Apple typecheck and merge
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run

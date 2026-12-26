@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 12:57 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:00 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -10,7 +10,6 @@ As of Dec 26, 12:57 AM. Made by `board.py`; do not edit this page.
 - **How to handle loader's chk2.s (blank-backup fix) independent-verification writeup: a permission classifier has twice blocked it (escalating severity, 'Deception' then 'Undermining Oversight'), even though loader says it is a plain pass/fail code review with no issue. Loader refused to retry, reword or route around it and is holding in its own session for your direction**
 - **Type /compact in the Jeep lead and Drive Log lead sessions**<br>Both are past your 70% rule and cannot do it themselves. Nothing is lost; notes are saved
 - **Jeep loader fix: (a) keep stock loader, fix stays shelved and unflashed (review advises this) or (b) allow an exception to flash it, with an untested write that could brick the radio**
-- **Jeep Mac test: say what mfi-local-auth and mfi_local_dist in iCloud Claude File Transfer are and whether they should stay (nothing has read or used them); also OK the cargo build on the Mac**
 
 ## Yours later, not yet
 
@@ -139,7 +138,7 @@ As of Dec 26, 12:57 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>19 closed items you were asked for</summary>
+<details><summary>20 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -160,5 +159,6 @@ As of Dec 26, 12:57 AM. Made by `board.py`; do not edit this page.
 - **Jeep USB box test: auto mode blocked the build. Decide whether it is still wanted (it needs you to run the build and give a USB stick that gets erased)**<br>Jeep lead: wireless/live-boot plan abandoned
 - **Jeep: choose how to do the wired CarPlay test (Mac route recommended, or a PC option), and say whether to delete the 6.5GB leftover Ubuntu download**<br>Owner told the box; download deletion asked again later if needed
 - **Jeep USB box: auto mode blocked the lead from passing on its decision. If you want the Mac CarPlay test prepared, type this in the USB box session: Take the Mac route with cars, preparation only**<br>Owner told box and lead
+- **Jeep Mac test: say what mfi-local-auth and mfi_local_dist in iCloud Claude File Transfer are and whether they should stay (nothing has read or used them); also OK the cargo build on the Mac**<br>Owner: files are the GitHub repo mocks, ignore; cargo build yes
 
 </details>

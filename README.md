@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 12:32 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 12:33 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -60,7 +60,7 @@ As of Dec 26, 12:32 AM. Made by `board.py`; do not edit this page.
 
 ## Jeep 430N — flash NO-GO
 
-- **Boot blank-backup fix** — working · Loader<br>Owner greenlit (2026-12-26): build chk2.s into an actual flashable SLOADER.mbi image for exhaustive emulator testing. NOT a flash approval - real-radio flash still gated on full checklist + separate owner yes<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
+- **Boot blank-backup fix** — working · Loader<br>Resumed 12:30am after usage reset. Order: build flashable SLOADER.mbi, one final full run, record hash, THEN power-cut regression last (owner's priority call - accidental power loss is real but lower priority, won't block the build/review). Verdict target 6:30am<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
 - **Sound/call hooks in dg_task and CarPlay screen plane with rear-camera yield** — working · Radio USB<br>Resumed after usage reset: repeating checks at decoder priority 28, plus picture timing; then back to Review<br>Must: dg_task calls au_write on AudioData, au_poll at least every 100 ms (also while a picture decodes), au_stop on unplug, error and exit; Viewer polls the rear-camera state (0x1C29F80C, 7 = active) and yields the screen whenever the camera is active
 - **Build a USB mass-storage device model for the emulator (unblocks proven-recovery exit-checklist items 1-4)** — paused · Loader<br>Model built (FAT32 image verified, BOT/SCSI register hook wired in, builds clean) but NOT working end-to-end: Map Update dispatch never triggers with the model present, at two different attach timings, even though the same I2C sequence worked before any USB model existed. Open problem, not resolved. Paused at 90% usage; resumes 12:30am. Also: chk2.s normal-boot regression passes; power-cut regression 3/5 cycles done, not finished
 - **Sound/call hooks and CarPlay screen plane with rear-camera yield** — paused · Radio USB<br>All 3 blocking fixes applied (commit cf91a36): decoder priority 28, 1s unanswered-picture yield, old-picture-on-replug cleared. Both real-reverse-message tests pass: normal decoder and deliberately-stuck decoder, 24/24 frames, camera selected correctly either way. Paused at 90% usage per oversight; remaining before re-review: repeat checks at new priority (silence/reset, decoder error 9, cache evictions, settings-only msg, decoder-off), timing impact of factory tasks now running first. Not approved for a radio

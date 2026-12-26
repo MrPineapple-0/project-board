@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:57 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:59 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -92,6 +92,7 @@ As of Dec 26, 2:57 PM. Made by `board.py`; do not edit this page.
 - **USB test program for a real dongle (T12)** — working · Box - continuing without cargo build<br>Box's cargo build (AdamEXu/cars on the Mac) is unrelated to T12 - T12 itself (radio/REAL-DONGLE-TEST.md, USB descriptor read) needs no rework, no cargo, unmodified. Box continuing other work without the build: reading cars-iap2/cars-mfi source, tightening MAC-STEPS.md for a wired-only run. Real finding elsewhere: our protocol (DONGLE.md) actively tells the dongle to go wireless (wifiEnable/wifi5g/wifiConnect) - assumes a wireless Carlinkit CCPA, not wired-only. Needs owner's confirmation on what 'wired' means; see board note on CarPlay image design row
 - **Knob, keys, touch to dongle messages; return to factory screen (T11)** — working · Audio-input (building, emulator test running)<br>Key hook built into a copy of the CPU1 decoder program, sender links with join+sound. Tight: code ends before 1994CDE0 with only 4 bytes spare. Emulator key test running now, result to follow. Will hand radio-usb a diff, not editing radio/ directly
 - **USB mass-storage dispatcher trace** — paused · loader<br>Reassessed - the earlier 'hangs deeper in protocol' finding was wrong. Was two confounded issues: some re-tests ran ft.exe which doesn't even compile in USB support, and sh2a_loader.exe (this lane's own tool) has a severe, confirmed, USB-independent performance defect (>400x slower than ft.exe, same work) that fully explains the earlier timeout without any deadlock. Separately: Force Download's tick-209 wait is correct behaviour (needs SUB/SUB_AT/SUB_GAP, not a bug). Descriptor fix stands. SCSI/bulk-transport path beyond enumeration still genuinely unverified - needs sh2a_loader.exe's perf fixed or usbms.inc ported into ft.c to test properly, both bigger than this item. docs/lead/log/20261226-1456-...md. Recommend staying paused
+- **Decoder speed research: cross-core sharing, memory audit, dead code** — paused · research done (Opus), merge paused<br>Model-only estimate: scroll +39%, busy-picture fps +32% if merged. 30fps at full movement still out of reach either way. Paused pending RAM size and memory bus width, same as the existing speed-work hold - not new work starting yet
 
 <details><summary>55 done or cancelled</summary>
 

@@ -23,6 +23,7 @@ As of Dec 26, 5:54 PM. Made by `board.py`; do not edit this page.
 - **Freeze list: stick-v9, tmp-verify, p3-fix, app-signals, fault-list-read** — working · PC agent final-candidate<br>Owner said start: merging now, partial tests; one full check on the final version. ETA about 1 h for the merge
 - **HUD closer to your mocks: build and PC render beside the mock** — working · PC agent hud-mock<br>Owner said yes. All gates stay. ETA about 45 min
 - **Temporary trial with live values, and HUD without a permanent install if possible** — working · PC agent temp-trial-2<br>Owner asked. Design only; no stick or car. ETA about 20 min
+- **Audit HUD code and method against the reference projects** — working · PC agent hud-audit<br>Owner asked. Read and review only. ETA about 30 min
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Cannot start: changes pinned code and counts set at freeze. Owner CIC PC lead
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Held for the freeze by Oversight: code changes would move the candidate. ETA with the freeze

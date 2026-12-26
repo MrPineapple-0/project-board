@@ -14,7 +14,7 @@ As of Dec 26, 5:11 PM. Made by `board.py`; do not edit this page.
 - **Before any CIC install: have a proper power supply and save a BimmerCode coding backup**<br>BimmerCode restores settings only; it does not revive a CIC that will not start
 - **Second gear pass at the car, parked: P, R, N, D once more**<br>Confirms today's candidate value before it is made final. One tool connected at a time. No date; nothing to do until asked
 
-## CIC Deck — Car visit done: gear P N R D read, stick found one install blocker (being fixed). Install stays NO-GO
+## CIC Deck — Car visit done: gear P N R D read. Stick install blocker fixed in code, not yet built or run on the car. Install stays NO-GO
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Mac stays builder; does not affect the visit
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>Candidate 0ea1908c (+ v9 wait text); the one full check runs on the frozen version<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 11:54 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 11:56 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -88,10 +88,10 @@ As of Dec 25, 11:54 PM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 not made
 
+- **Mac merge and full test of everything** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Car check and survey work merged and pushed (1601245): Swift, typecheck, bench, simulated survey and both rerun journeys pass. Next: audit fixes<br>Must: Journey tests as one run
 - **Build 34 to iPhone and Mac** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>On hold for the five survey items (PC lead: owner's words). Audit fixes may also be included. Needs the owner's yes to build
 - **Fix the valid audit findings** — waiting on Mac pushing the survey merge (1601245) · DRIVELOG · PC · Lead<br>PC builds on claude/fg-auditfix; each verified with a failing test first. No car, no build
 - **App audit and enrichment fixes (Fable)** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Audit done; owner said build every valid finding. Sent to PC lead; it starts after the survey merge is pushed, not before 12:30am<br>Must: Each finding checked before it is changed; behaviour or goal changes go to the owner
-- **Mac merge and full test of everything** — working · DRIVELOG · MAC · Lead<br>Reviewed survey work merged on the Mac (1601245), not pushed; its checks wait for the full run. Journeys: 39 passed, 1 failed (scan demo walk), to be rerun. Audit still running<br>Must: Journey tests as one run
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run

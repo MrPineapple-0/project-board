@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T23:15:03.319449Z", "by": "Jeep lead", "task": "USB test program for a real dongle (T12)", "owner": null, "state": null, "note": null, "req": ["Owner's main-line goal reverts to dongle-based CarPlay; until then this stays parked with no acceptance test pending"], "on": null}

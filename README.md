@@ -217,6 +217,7 @@ As of Dec 26, 6:07 PM. Made by `board.py`; do not edit this page.
 - **Older leftover: no 'delete all my data' in Settings** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. From Dec 23 test; no such action found in code<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Older leftover: doubled punctuation in VoiceOver text for a finding** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. From Dec 23 test; not rechecked<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Older leftover: wording (other makes show BMW text; two different 'self tests')** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. From handoff notes; not rechecked<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
+- **Older leftover: cause of one gearbox sweep error on the Mac bench tool unknown** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. Bench tool only, not the app<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 
 <details><summary>59 done or cancelled</summary>
 

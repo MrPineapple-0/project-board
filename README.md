@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 1:52 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:53 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -27,13 +27,12 @@ As of Dec 26, 1:52 AM. Made by `board.py`; do not edit this page.
 - **Pre-install fixes: pass count, crash files, time limits** — waiting on the integration · PC agent preinstall-guards<br>46c6206c passed rev-code<br>Must: PASS needs 30 parts; no core files; time limits; reviewed by rev-code
 - **Leftover old profile files after a cut update** — waiting on the integration · PC agent finding-b<br>2466e7a7 passed rev-code; closed on host tests; simulator repeat of cuts 1097-1104 still needed
 - **Integrate lock fix and safety fixes (work/goal/next)** — waiting on PC review · PC agent integrate<br>Pushed 59d446a2; agent ended without a final test report; review with the script fix<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
-- **Fault list English translation** — working · PC agent fault-list<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Shortened install script can leave a lock** — working · PC agent script-guard<br>Fix copie_scr.sh after the integration; then rev-code
 - **Review: signal labels** — working · PC reviewer agent<br>Must: Unconfirmed signals never look confirmed
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>24 done or cancelled</summary>
+<details><summary>25 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done, unchecked · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -45,6 +44,7 @@ As of Dec 26, 1:52 AM. Made by `board.py`; do not edit this page.
 - **Cable gear tool with DA27, in-gear limits** — done, unchecked · ENET session (Mac)<br>4de6ef4 local, reviewed by reading; not run on the car
 - **Review: rehearsal stick 8d0a9c01** — done, unchecked · rev-code (Mac)<br>Verdict on caaf6bfc: OK to build the rehearsal ZIP; not a yes for merge, install, stick or car. Posted in docs/lead/chat/rev-code.md (req 1 met). 49 of 49 rehearsal tests pass; 2 skipped in the container were run on the Mac (req 2 met). Not run: full check, other suites, anything on the car; listed in the verdict (req 3 met)<br>Must: One verdict on caaf6bfc is posted in docs/lead/chat/rev-code.md; All 49 rehearsal tests have a result, and any skipped test is named; The verdict lists what was not run
 - **Safety review of rehearsal stick** — done, unchecked · PC agent<br>Restored after rebuild. caaf6bfc reviewed read-only: no blocker; 5 medium, 7 low with file:line. Requirement met
+- **Fault list English translation** — done, unchecked · PC agent fault-list<br>67450c99: all 2596 rows, 170 marked uncertain; no second reader
 - **QNX GCC 3.3.5 trial build: CPU flags, startup code, page check** — done, unchecked · qnx-gcc session<br>Commit 1aad316f on work/goal/qnx-gcc; results in docs/lead/chat/qnx-gcc.md. PC checks only: not run on QNX or the car, no code review yet, not merged<br>Must: page check run on all three files
 - **Check of the finished rehearsal ZIP 8b81b5a3** — done, unchecked · rev-code (Mac)<br>OK. Rebuilt from caaf6bfc with my own compiled programs: byte for byte the same (req 1 met). Scripts and all 20 program files match (req 2 met). Posted in docs/lead/chat/rev-code.md. Not run: full check, anything on the car. The owner's yes to the SHA-256 is still needed<br>Must: Same file from an independent rebuild; Every file in the ZIP matches the reviewed commit caaf6bfc
 - **Final fresh review of the written rehearsal stick** — done, unchecked · CIC Mac support<br>Fresh Opus agent, requirement met: no must-fix; safe to plug in parked. Crash files could be more than one. 9 tests rerun, full check not run, nothing tried on the car<br>Must: Independent review of the code and evidence before the owner plugs the stick in

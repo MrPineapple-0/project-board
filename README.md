@@ -10,6 +10,7 @@ As of Dec 26, 1:00 AM. Made by `board.py`; do not edit this page.
 - **How to handle loader's chk2.s (blank-backup fix) independent-verification writeup: a permission classifier has twice blocked it (escalating severity, 'Deception' then 'Undermining Oversight'), even though loader says it is a plain pass/fail code review with no issue. Loader refused to retry, reword or route around it and is holding in its own session for your direction**
 - **Type /compact in the Jeep lead and Drive Log lead sessions**<br>Both are past your 70% rule and cannot do it themselves. Nothing is lost; notes are saved
 - **Jeep loader fix: (a) keep stock loader, fix stays shelved and unflashed (review advises this) or (b) allow an exception to flash it, with an untested write that could brick the radio**
+- **Jeep Mac test: in a Mac session, type: Run iCloud Claude File Transfer/jeep-carplay-mac-test/MAC-STEPS.md, I OK cargo build**
 
 ## Yours later, not yet
 

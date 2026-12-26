@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 10:22 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 10:29 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -49,8 +49,8 @@ As of Dec 25, 10:22 PM. Made by `board.py`; do not edit this page.
 
 ## Jeep 430N — flash NO-GO
 
-- **Sound/call hooks in dg_task and CarPlay screen plane with rear-camera yield** — working · Radio USB<br>Sound hooks built. Two emulator tests running: the full joined session with sound messages added, and the sound code against the firmware's real driver<br>Must: dg_task calls au_write on AudioData, au_poll at least every 100 ms (also while a picture decodes), au_stop on unplug, error and exit; Viewer polls the rear-camera state (0x1C29F80C, 7 = active) and yields the screen whenever the camera is active
 - **Boot blank-backup fix** — paused · Jeep lead<br>Correction: a real fix (chk2.s) exists, emulator-tested, not loader's earlier dead end as previously noted here. Not implemented in a flashable binary. Full status, including review state: FLASH-GO-NO-GO.md<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
+- **Sound/call hooks in dg_task and CarPlay screen plane with rear-camera yield** — paused · Radio USB<br>Sound hooks built, pass in emulator, not reviewed, no sound heard. Requirement 1: au_write and au_stop met, au_poll mostly (not during a stalled read). Requirement 2 (rear camera): not met<br>Must: dg_task calls au_write on AudioData, au_poll at least every 100 ms (also while a picture decodes), au_stop on unplug, error and exit; Viewer polls the rear-camera state (0x1C29F80C, 7 = active) and yields the screen whenever the camera is active
 
 <details><summary>15 done or cancelled</summary>
 

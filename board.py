@@ -80,7 +80,11 @@ def show(which):
     for x in problems(): print("FLAG", x)
 
 def git(*a):
-    return subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=90)
+    # a machine with no git identity still saves: a fallback for this command only, no config is changed
+    who = []
+    for key, value in (("user.name", "board"), ("user.email", "board@localhost")):
+        if not subprocess.run(["git", "-C", str(ROOT), "config", key], capture_output=True).stdout.strip(): who += ["-c", f"{key}={value}"]
+    return subprocess.run(["git", "-C", str(ROOT), *who, *a], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=90)
 
 @contextlib.contextmanager
 def lock():
@@ -105,7 +109,9 @@ def pull():
 
 def commit(msg, *paths):
     git("add", "--", *paths)
-    if git("diff", "--cached", "--quiet").returncode: git("commit", "--quiet", "-m", msg)
+    if git("diff", "--cached", "--quiet").returncode:
+        r = git("commit", "--quiet", "-m", msg)
+        if r.returncode: sys.exit("NOT SAVED to git: the commit failed, tell oversight. " + r.stderr.strip()[:300])
 
 def publish(msg):
     """A push that is behind is refused by GitHub, so nobody can overwrite anybody: get theirs and try again."""

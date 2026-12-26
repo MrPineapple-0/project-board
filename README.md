@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 9:55 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 10:02 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -9,7 +9,6 @@ As of Dec 25, 9:55 PM. Made by `board.py`; do not edit this page.
 - **Drive Log: keep or remove the BMW data on the public feed**<br>From the method review
 - **How to handle loader's chk2.s (blank-backup fix) independent-verification writeup: a permission classifier has twice blocked it (escalating severity, 'Deception' then 'Undermining Oversight'), even though loader says it is a plain pass/fail code review with no issue. Loader refused to retry, reword or route around it and is holding in its own session for your direction**
 - **Type /compact in the Jeep lead and Drive Log lead sessions**<br>Both are past your 70% rule and cannot do it themselves. Nothing is lost; notes are saved
-- **Jeep: is published evidence enough on whether iPhone video refers back to older pictures?**<br>If it does, the new decoder stops the screen. Suggested: first have the Jeep lead check whether your Mac and iPhone can record the real video
 
 ## Yours later, not yet
 
@@ -107,7 +106,7 @@ As of Dec 25, 9:55 PM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>15 closed items you were asked for</summary>
+<details><summary>16 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -124,5 +123,6 @@ As of Dec 25, 9:55 PM. Made by `board.py`; do not edit this page.
 - **Say yes or no to the new rehearsal stick file in the Mac chat**<br>Owner said 'yes and update board' in the PC lead chat (8b81b5a3)
 - **Drive Log: decide the documentation rule and the public BMW data**<br>Documentation rule decided (commit 'Document once per work package'); the BMW data part is its own item now
 - **Context compaction needed: this session is at 82% context, owner's rule compacts at 70%. The lead session cannot trigger it itself - needs the owner to do it from the app**<br>Replaced by the clearer item: type /compact in the Jeep lead and Drive Log lead sessions
+- **Jeep: is published evidence enough on whether iPhone video refers back to older pictures?**<br>Owner: "spend minimal effort on 1 if its seems not worth go with 2" (1 = try recording on the Mac, 2 = accept published evidence). Passed to Jeep lead
 
 </details>

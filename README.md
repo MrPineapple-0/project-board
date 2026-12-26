@@ -14,6 +14,7 @@ As of Dec 26, 6:04 PM. Made by `board.py`; do not edit this page.
 - **Say yes or no to the probe stick (needed to confirm engine readings)**<br>It sends read requests to the car, held under D38. Asked after visit 1; nothing to do yet
 - **Before any CIC install: have a proper power supply and save a BimmerCode coding backup**<br>BimmerCode restores settings only; it does not revive a CIC that will not start
 - **Second gear pass at the car, parked: P, R, N, D once more**<br>Confirms today's candidate value before it is made final. One tool connected at a time. No date; nothing to do until asked
+- **Drive Log: merge the cable-bench temporary-list readings, or leave unmerged?**<br>Recommended: leave unmerged. A car test would not be worth running
 
 ## CIC Deck — Car visit done: gear P N R D read. Stick install blocker fixed in code, not yet built or run on the car. Install stays NO-GO
 

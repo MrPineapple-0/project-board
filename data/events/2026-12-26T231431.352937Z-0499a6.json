@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T23:14:31.352937Z", "by": "DRIVELOG · PC · Lead", "task": "Mac car tools: refuse to start while another run holds the car", "owner": null, "state": null, "note": null, "req": ["A test shows a second run refused; PC lead. ETA: after build 35"], "on": null}

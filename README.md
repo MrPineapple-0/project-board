@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 4:33 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 4:34 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -29,6 +29,7 @@ As of Dec 26, 4:33 PM. Made by `board.py`; do not edit this page.
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Cannot land before freeze: it is on the main branch, which gets no unreviewed merge
 - **Phase 1: probe stick so the unit reads rpm, coolant, gear itself** — to do · CIC PC lead<br>Mac build step; running it needs your yes
 - **Phase 2: parked visit, second gear pass and probe** — to do · CIC Mac support<br>After phase 1; you do the visit
+- **Phase 3: car pack, freeze, checks, install files** — to do · CIC PC lead<br>After phase 2
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>50 done or cancelled</summary>

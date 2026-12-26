@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 10:03 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 10:04 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -137,7 +137,6 @@ As of Dec 26, 10:03 AM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 on the iPhone, not tried on a car
 
-- **Engine fault re-read on Faults page: stricter parked check too?** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless the owner says yes: it has no strict parked check today
 - **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless chosen: Demo button on Drive after setup; red for BMW formula; one VIN rule for both share buttons; hex addresses on everyday screens; four names each for two screens. Not yet checked whether since settled
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: stricter parked check (merged 3c65ad6); four small PC fixes and the support matrix (rows starting 'Next build:'); one journey run on the final version. NOT IN: car checks (need the car and the owner), cable-bench command (Mac tool only), friend build (cancelled). No build or CI run until the owner asks
@@ -145,6 +144,7 @@ As of Dec 26, 10:03 AM. Made by `board.py`; do not edit this page.
 - **Next build: service values read cancels when scrolled away** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: support matrix still describes build 33** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Requested tuner-log channels: candidates only, not yet readable** — working · DRIVELOG · PC · Lead<br>IN next build: boost target (already read), the wanted list and test plan (claude/fg-mhd 05d6649; awaiting combined review). NO new live reading. Others need a matched request from the car
+- **Engine fault re-read on Faults page: stricter parked check too?** — working · DRIVELOG · PC · Lead<br>IN next build. Built and combined on claude/fg-batch2; combined second review running, then Mac typecheck and merge. Not tried on a car
 - **Next build: units setting ignored in finding text** — working · DRIVELOG · PC · Lead<br>IN next build. Built and combined on claude/fg-batch2; combined second review running, then Mac typecheck and merge. Not tried on a car
 - **Next build: stale planning documents** — working · DRIVELOG · PC · Lead<br>Fixed on claude/fg-units (ba6d59a). Merges with the units fix
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked

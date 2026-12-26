@@ -26,7 +26,7 @@ As of Dec 26, 2:38 AM. Made by `board.py`; do not edit this page.
 - **Pre-install fixes: file-system checks** — waiting on PC review · PC agent preinstall-disk<br>a1235d56 passed rev-code; car disk check stays NO-GO<br>Must: No false pass; car disk checked read-only; reviewed by rev-code
 - **Pre-install fixes: pass count, crash files, time limits** — waiting on PC review · PC agent preinstall-guards<br>46c6206c passed rev-code<br>Must: PASS needs 30 parts; no core files; time limits; reviewed by rev-code
 - **Leftover old profile files after a cut update** — waiting on PC review · PC agent finding-b<br>2466e7a7 passed rev-code; closed on host tests; simulator repeat of cuts 1097-1104 still needed
-- **Integrate lock fix and safety fixes (work/goal/next)** — waiting on PC review · PC agent integrate<br>59d446a2; PC review running, incl. 4 cicread test errors<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
+- **Integrate lock fix and safety fixes (work/goal/next)** — waiting on the freeze · PC agent integrate<br>59d446a2; PC review running, incl. 4 cicread test errors<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
 - **Shortened install script can leave a lock** — waiting on PC review · PC agent script-guard<br>Fix pushed 0e2df88b; host tests only
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Same cut-short risk in the standalone framework stick** — to do · CIC PC lead<br>Unchecked script that writes flash; after the review

@@ -10,7 +10,6 @@ As of Dec 26, 4:52 AM. Made by `board.py`; do not edit this page.
 - **Type /compact in the Jeep lead session (83% full)**
 - **Drive Log: say whether to merge the claude/enet-dynamic branch (Drive Log lead waits for your yes or no)**
 - **Drive Log: unplug the wired network adapter from the Mac**<br>Test runs could reach whatever is on it, possibly the car. Blocks the build 34 journey tests. Check the car's dash for warnings
-- **Drive Log: unplug the Mac's wired adapter so the Mac can rerun its journeys before build 34 (Mac lead's report)**
 
 ## Yours later, not yet
 
@@ -153,7 +152,7 @@ As of Dec 26, 4:52 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>29 closed items you were asked for</summary>
+<details><summary>30 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -184,5 +183,6 @@ As of Dec 26, 4:52 AM. Made by `board.py`; do not edit this page.
 - **Jeep: the iPhone rejected the development certificate (19 of 19). Real CarPlay needs an Apple-issued accessory identity or chip; Jeep lead is checking whether the radio has one**<br>Lead: no chip on record for this radio; planned routes use a dongle or MFi box for sign-in (72ef84f)
 - **Jeep: say where the MFi certificate used on the Mac came from (MFi programme, or taken from a device or download). Next step with it is on hold**<br>Owner: authorized for personal use; hold lifted
 - **CIC lead session is waiting for your input (likely a permission prompt, not confirmed). Open CIC · PC · Lead**<br>Session is working again; nothing needed
+- **Drive Log: unplug the Mac's wired adapter so the Mac can rerun its journeys before build 34 (Mac lead's report)**<br>Duplicate of the existing unplug-adapter item
 
 </details>

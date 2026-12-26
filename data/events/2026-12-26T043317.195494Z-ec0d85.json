@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T04:33:17.195494Z", "by": "DRIVELOG · PC · Lead", "task": "Survey 5: use installed BMW data automatically", "owner": null, "state": "done", "note": "Built, pushed claude/fg-survey5 560695a. Not reviewed yet or merged; iOS not typechecked; 1 known Swift test failure. Not tried on a car.", "req": null, "on": null}

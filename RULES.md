@@ -75,3 +75,5 @@ Plain words, one or two sentences: where it stands, then what is next. Say what 
 A refused command, a missing row or an audit message: stop and tell your lead or oversight. Do not work around it.
 
 Project headers (the line beside each project name): `python board.py gate PROJECT "text" --by "YOU"`. Leads and oversight only. Added Dec 25 at the owner's word ("Add it"). Keep the header true when a pause, resume or go/no-go changes.
+
+- Mac work (owner, Dec 26): only work that absolutely cannot be done on the PC is done on the Mac. PC leads keep or take back the rest.

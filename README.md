@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 8:42 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:44 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -84,6 +84,7 @@ As of Dec 26, 8:42 AM. Made by `board.py`; do not edit this page.
 - **Build the update-program backup-read fix (uses backup when main is blank/bad)** — working · Update-map (build); Review (independent check)<br>Assigned per oversight's instruction, 2026-12-26. Fix lives in SWDL_CPU0_APL.mbi / pre-check v3, already hand-patched once - new risk: must coexist with the existing pre-check logic in the same binary, normal-case claim must be re-proven on the combined build. Test against review's 4 acceptance criteria, emulator/desk only, stock loader stays, partial tests. Two-cut write-order case (needs a different write order, not this fix) recorded separately, not yet owned
 - **Two-cut write-order fix (SetLoadingInfo)** — working · loader<br>CORRECTED: update-map caught a real error in my earlier note - the installer DOES erase main first (0x18ED4CEC, confirmed static+trace), contrary to what I'd claimed. My SetLoadingInfo fix covers the normal route but not the case where my new verify aborts and the installer's own first erase still proceeds afterward (SetLoadingInfo always returns 1). update-map designing an installer-side refusal check for that gap; I keep to SetLoadingInfo. See docs/lead/log/20261226-0825-loader-write-order-design.md (corrected)
 - **USB mass-storage dispatcher trace** — working · Loader<br>Real progress: root cause was a too-short instruction budget in loader's own test runs, not the USB model. At full budget, real USB enumeration now happens (reset, descriptors, address, configuration). Rerunning at 8B instructions to see if actual read commands reach the storage model - this is what would prove recovery from a stick with no one pressing Yes
+- **Audit A: combined write-order patch on v3; quarantine v1/v2** — working · Update-map + Loader (build); Review (check)<br>v1/v2 pre-check mbi files quarantined (moved, not deleted) to 430n-work/emureal/precheck/superseded/ by lead. Combined SetLoadingInfo patch itself is steps 1-2 of the ordered plan in FLASH-GO-NO-GO.md
 
 <details><summary>25 done or cancelled</summary>
 

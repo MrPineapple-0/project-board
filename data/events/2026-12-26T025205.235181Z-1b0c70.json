@@ -1,0 +1,1 @@
+{"p": "owner", "kind": "wait", "at": "2026-12-26T02:52:05.235181Z", "by": "Jeep lead", "what": "Context compaction needed: this session is at 82% context, owner's rule compacts at 70%. The lead session cannot trigger it itself - needs the owner to do it from the app.", "note": "", "close": null, "when": "now"}

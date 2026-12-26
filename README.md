@@ -32,7 +32,7 @@ As of Dec 26, 6:08 PM. Made by `board.py`; do not edit this page.
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Held for the freeze by Oversight: code changes would move the candidate. ETA with the freeze
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Cannot start: needs the car gear reading first, then a Mac build
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Cannot land before freeze: it is on the main branch, which gets no unreviewed merge
-- **Phase 1: probe stick so the unit reads rpm, coolant, gear itself** — to do · CIC PC lead<br>Mac build step; running it needs your yes
+- **Phase 1: probe stick so the unit reads rpm, coolant, gear itself** — to do · CIC PC lead<br>Blocker: owner's yes to read requests (held) and the Mac build<br>Must: Proof: probe file built, tested and reviewed by rev-code; on the car the unit itself reports rpm, coolant and gear or names what failed. Runs only on the owner's yes for that file; lead checks the result
 - **Phase 2: parked visit, second gear pass and probe** — to do · CIC Mac support<br>After phase 1; you do the visit
 - **Phase 3: car pack, freeze, checks, install files** — to do · CIC PC lead<br>After phase 2
 - **Phase 4: install visit** — to do · CIC PC lead<br>Backup, rehearsal, install, factory checks; your yes per file

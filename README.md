@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:48 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:49 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -213,12 +213,12 @@ As of Dec 26, 6:48 PM. Made by `board.py`; do not edit this page.
 
 - **Older leftover: cause of one gearbox sweep error on the Mac bench tool unknown** — blocked on a car session · DRIVELOG · PC · Lead<br>Cannot be found without the car. Bench tool only, not the app; not in build 35<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo<br>Must: Log and capture exist and channels are compared; checked by PC lead. Blocker: car visit and owner
+- **Next build: small-window screen problems (bars covering content, overlap, demo date)** — needs you · DRIVELOG · MAC · Lead<br>867a7e3 passes Mac typecheck and tests. App window not showing on the Mac, likely a pop-up; bar recheck waits<br>Must: Journeys 10/17/18 pass and the 288x545 window shows no covered content; Mac lead. ETA: today
 - **Build 35 to iPhone (after the next-build merges)** — waiting on PC merges of the next-build work · DRIVELOG · MAC · Lead<br>Owner's words as relayed by the Mac lead: 'add the signals and push to app'. Not said to the PC session directly. No build or CI run yet; Mac app stays closed with a car cable in until tap-to-connect is merged<br>Must: Installed build opens on the phone, checked by the owner. Blocker: merges, journeys
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — working · DRIVELOG · MAC · Lead<br>Full run Dec 26 read the whole list; no new confirmed readings, more answer with unknown meaning. Waiting on the PC's changes<br>Must: Tested on the simulated car; report has no VIN; Recording replays offline with no differences; Mac lead. ETA: next car session
 - **Older owner's-call items in the handoff notes** — working · DRIVELOG · PC · Lead<br>IN next build (Oversight, deciding on the owner's delegation). PC worker on claude/fg-leftovers. ETA 22:00, then review and typecheck<br>Must: Owner picks in or out for each; checked by PC lead. Blocker: owner
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — working · DRIVELOG · PC · Lead<br>IN next build (Oversight, deciding on the owner's delegation). PC worker on claude/fg-leftovers. ETA 22:00, then review and typecheck<br>Must: Those screens follow the unit setting, with tests; PC lead. ETA: after build 35
 - **Next build: full journey run** — working · DRIVELOG · MAC · Lead<br>Held until the screen fix and the full-pedal change are merged. Then full run and build 35<br>Must: All journeys pass or are listed as known gaps on the final commit; Mac lead. ETA: after the merges, today
-- **Next build: small-window screen problems (bars covering content, overlap, demo date)** — working · DRIVELOG · MAC · Lead<br>Screen fix 867a7e3 passes typecheck and tests; building it on the Mac to check the bars<br>Must: Journeys 10/17/18 pass and the 288x545 window shows no covered content; Mac lead. ETA: today
 - **Next build: add the signals confirmed on the car (gauges, logs, tuner preset)** — working · DRIVELOG · PC · Lead<br>Reviewed and fixed (328a830). Mac typecheck asked. On the phone it applies after a Car check run in the app<br>Must: Tests and typecheck pass on the combined commit, then merged; Mac and PC leads. ETA: today
 - **Next build: show the relative pedal (0 at rest) instead of the raw pedal reading** — working · DRIVELOG · PC · Lead<br>Written and reviewed (38368b7): calculated 0-at-rest value. Mac typecheck asked<br>Must: Tests and typecheck pass and the phone shows 0 with foot off; owner check. ETA: merge today
 - **Next build: fixes from today's drive (slow boost sampling, raw names, fuel rail warnings)** — working · DRIVELOG · PC · Lead<br>Reviewed; all next-build work combined (bac2890). Mac typecheck asked, then merge<br>Must: Next drive log samples boost about once a second and names no raw codes; PC lead. ETA: merge today

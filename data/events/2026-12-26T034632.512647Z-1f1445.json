@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T03:46:32.512647Z", "by": "DRIVELOG · PC · Lead", "task": "F/G 12: powertrain gauges and tuner preset", "owner": null, "state": "done", "note": "Reviewed and merged by the Mac lead; its Swift tests and typecheck pass (reported). Not tried on a car.", "req": null, "on": null}

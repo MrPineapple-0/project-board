@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T08:15:48.776915Z", "by": "Jeep lead", "task": "Decoder audit: f1s8 prototype (memory limit, speed, colour fixes)", "owner": "Jeep lead (background agent, Opus high-effort)", "state": "working", "note": "Opus 5.6 high-effort audit of the H.264 decoder port, owner-requested.", "req": null, "on": null}

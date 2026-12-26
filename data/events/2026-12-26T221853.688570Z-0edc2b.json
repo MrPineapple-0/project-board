@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T22:18:53.688570Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: show the relative pedal (0 at rest) instead of the raw pedal reading", "owner": null, "state": "working", "note": "Car survey lists no relative pedal reading, so a calculated 0-at-rest value is being added. In review.", "req": null, "on": null}

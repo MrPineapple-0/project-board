@@ -17,6 +17,7 @@ As of Dec 26, 7:49 AM. Made by `board.py`; do not edit this page.
 - **Before any CIC install: decide what to defer and accept there is no recovery if it will not start**<br>Asked only when the install is close; nothing to decide yet
 - **Say yes or no to the probe stick (needed to confirm engine readings)**<br>It sends read requests to the car, held under D38. Asked after visit 1; nothing to do yet
 - **Before any CIC install: have a proper power supply and save a BimmerCode coding backup**<br>BimmerCode restores settings only; it does not revive a CIC that will not start
+- **Drive Log: merge the unused cable-bench branch (never run on a car)? Answer the Drive Log PC lead directly; a relayed yes is not enough. Does not hold build 34**
 
 ## CIC Deck — install NO-GO; nothing running; fixes merged and reviewed, simulator repeat done; freeze and full check wait on the owner: car visit and cable gear test
 

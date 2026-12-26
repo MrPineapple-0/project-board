@@ -179,7 +179,7 @@ As of Dec 26, 5:10 PM. Made by `board.py`; do not edit this page.
 - **Next build: full journey run** — working · DRIVELOG · MAC · Lead<br>Typechecking PC branches: tap-to-connect fails (sent to PC), signals still running. Build 35 waits for the PC's merged commit
 - **Next build: small-window screen problems (bars covering content, overlap, demo date)** — working · DRIVELOG · MAC · Lead<br>Car cable is out. Journeys and Mac screen check follow the current typechecks
 - **Incident: Mac app reached the car during a screen check (Dec 26)** — working · DRIVELOG · MAC · Lead<br>Owner answered: 'Only after tap'. Fix tracked as its own next-build row. No Mac app runs near the car until it is fixed
-- **Next build: Mac app connects to the car only after a tap** — working · DRIVELOG · PC · Lead<br>Mac typecheck of 1bb8f19 failed with two build errors; PC worker fixing. Not merged
+- **Next build: Mac app connects to the car only after a tap** — working · DRIVELOG · PC · Lead<br>First priority. Two build errors being fixed by PC worker, ETA 20 minutes, then Mac typecheck and merge
 - **Next build: add the signals confirmed on the car (gauges, logs, tuner preset)** — working · DRIVELOG · PC · Lead<br>Reviewed and fixed (328a830). Mac typecheck asked. On the phone it applies after a Car check run in the app
 - **Next build: show the relative pedal (0 at rest) instead of the raw pedal reading** — working · DRIVELOG · PC · Lead<br>Owner request (via Mac lead). PC worker on claude/fg-pedal; raw reading stays recorded
 - **Next build: fixes from today's drive (slow boost sampling, raw names, fuel rail warnings)** — working · DRIVELOG · PC · Lead<br>From a recorded drive. PC worker on claude/fg-drivefix; then review and Mac typecheck

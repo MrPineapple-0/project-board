@@ -9,7 +9,6 @@ As of Dec 26, 8:21 AM. Made by `board.py`; do not edit this page.
 - **Jeep loader fix: (a) keep stock loader, fix stays shelved and unflashed (review advises this) or (b) allow an exception to flash it, with an untested write that could brick the radio**
 - **Type /compact in the Jeep lead session (83% full)**
 - **Drive Log: say whether to merge the claude/enet-dynamic branch (Drive Log lead waits for your yes or no)**
-- **Drive Log: unplug the wired network adapter from the Mac**<br>Test runs could reach whatever is on it, possibly the car. Blocks the build 34 journey tests. Check the car's dash for warnings
 
 ## Yours later, not yet
 
@@ -157,7 +156,7 @@ As of Dec 26, 8:21 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>32 closed items you were asked for</summary>
+<details><summary>33 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -189,6 +188,7 @@ As of Dec 26, 8:21 AM. Made by `board.py`; do not edit this page.
 - **Jeep: say where the MFi certificate used on the Mac came from (MFi programme, or taken from a device or download). Next step with it is on hold**<br>Owner: authorized for personal use; hold lifted
 - **CIC lead session is waiting for your input (likely a permission prompt, not confirmed). Open CIC · PC · Lead**<br>Session is working again; nothing needed
 - **Drive Log: tighten the parked check in Car > Modules and the module sweep? Does not hold build 34; answer the Drive Log PC lead**<br>Made stricter on a branch (owner's go-ahead relayed by Oversight). Merge after build 34
+- **Drive Log: unplug the wired network adapter from the Mac**<br>Owner says unplugged (PC chat). Mac to confirm before running
 - **Drive Log: unplug the Mac's wired adapter so the Mac can rerun its journeys before build 34 (Mac lead's report)**<br>Duplicate of the existing unplug-adapter item
 - **Drive Log: merge the unused cable-bench branch (never run on a car)? Answer the Drive Log PC lead directly; a relayed yes is not enough. Does not hold build 34**<br>Duplicate of the enet-dynamic question already listed
 

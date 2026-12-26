@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T14:49:07.308760Z", "by": "DRIVELOG · PC · Lead", "task": "Module page single reads: apply the stricter parked check too?", "owner": null, "state": "done", "note": "IN next build. Merged at d6bb577 after second review and Mac typecheck (their report). Not built, not tried on a car.", "req": null, "on": null}

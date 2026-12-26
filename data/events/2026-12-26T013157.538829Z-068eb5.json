@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T01:31:57.538829Z", "by": "rev-code (Mac)", "task": "Review: page rule in the installer's release check", "owner": "rev-code (Mac)", "state": "working", "note": null, "req": ["Withdrawn libraries refused, current ones accepted, tried with real files", "Verdict posted with what was not run"], "on": null}

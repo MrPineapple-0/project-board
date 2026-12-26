@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:07 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:10 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -89,6 +89,7 @@ As of Dec 26, 9:07 AM. Made by `board.py`; do not edit this page.
 - **Audit E: emulator fail/cut flash ops, real Boot Info layout, 32+16MB RAM case** — working · Loader<br>Then state plainly what an end-to-end install test still cannot show, even with all of this
 - **Audit I: redesign write-order fix as one change (validate main before use)** — working · Loader + Update-map<br>Check main's own entries for validity before building anything from it; if main is bad, build from backup's entries instead; never erase either copy unless the other is independently confirmed valid. Review checks in an emulator run starting from review's 08:12 SS2 state specifically
 - **Audit K: one continuous loader+update+installer+reboot test, power cuts every write** — working · Loader<br>Depends on task E (emulator fail/cut flash ops, real Boot Info layout, 32+16MB RAM). Positive success line required, not absence of a failure message. State what stays unmodelled
+- **Testing gap: media_check.py APPS placeholder is None, not real hashes** — working · Update-map (fix); Review (verify)<br>Owner's instruction, 2026-12-26: fix the testing gaps. media_check.py:16, APPS = {CPU0.mbi: None, CPU1.mbi: None} - comment says 'None = nothing approved yet'. Needs real sha256 of an approved MAIN_APL_CPU0/CPU1 pair, or an explicit stated policy for what counts as approved, before this check means anything
 
 <details><summary>34 done or cancelled</summary>
 

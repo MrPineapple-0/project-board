@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 1:51 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:52 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -15,7 +15,7 @@ As of Dec 26, 1:51 PM. Made by `board.py`; do not edit this page.
 - **Say yes or no to the probe stick (needed to confirm engine readings)**<br>It sends read requests to the car, held under D38. Asked after visit 1; nothing to do yet
 - **Before any CIC install: have a proper power supply and save a BimmerCode coding backup**<br>BimmerCode restores settings only; it does not revive a CIC that will not start
 
-## CIC Deck — car visit 11:00 ET: v9 stick written and verified, ready to run; cable P test ready; install NO-GO
+## CIC Deck — Car visit not done yet, no new time. Stick v9 ready; cable tools built; Mac does not yet see the Ethernet adapter. Install stays NO-GO
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Mac stays builder; does not affect the visit
 - **Gear reading** — needs you · CIC PC lead<br>Needs your cable test first<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final

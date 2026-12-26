@@ -89,6 +89,7 @@ As of Dec 26, 8:44 AM. Made by `board.py`; do not edit this page.
 - **Audit D: does a refused stick leave update requested set - is there an exit** — working · Review<br>A refused stick currently leaves the radio in update mode per update-start.md. Show the actual exit path, or confirm there is none
 - **Audit E: emulator fail/cut flash ops, real Boot Info layout, 32+16MB RAM case** — working · Loader<br>Then state plainly what an end-to-end install test still cannot show, even with all of this
 - **Audit C: pre-check source into version control, pinned hashes** — working · Jeep lead<br>Starting
+- **Audit F: shrink gate to one page, history to logs, strike superseded claims, in-car rules** — working · Jeep lead<br>Starting
 
 <details><summary>25 done or cancelled</summary>
 

@@ -8,6 +8,7 @@ As of Dec 26, 8:57 AM. Made by `board.py`; do not edit this page.
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>About an hour, parked, engine off. Follow the car visit checklist page. Camera is covered up to 17 minutes. Not an install
 - **Type /compact in the Jeep lead session (83% full)**
 - **Jeep, your call after the audit: buy a used spare radio to test on first, use a separate CarPlay screen and never flash, or carry on as is (no spare, no proven recovery)**
+- **Say yes or no in the CIC Mac chat: write rehearsal stick version 9 (ZIP 8dcadb6b) onto the REHEARSAL stick**<br>GO for version 9: review passed, Mac file hashes match. Writing only; running it at the car is your own step
 
 ## Yours later, not yet
 

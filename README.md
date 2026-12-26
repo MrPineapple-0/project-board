@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 12:37 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 12:38 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -140,7 +140,6 @@ As of Dec 26, 12:37 PM. Made by `board.py`; do not edit this page.
 
 - **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless chosen: Demo button on Drive after setup; red for BMW formula; one VIN rule for both share buttons; hex addresses on everyday screens; four names each for two screens. Not yet checked whether since settled
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo
-- **Unchecked BMW-formula readings are sent during drives: keep that?** — needs you · DRIVELOG · PC · Lead<br>Existing behaviour, found in review: readings from the downloaded BMW data, not checked on a car, are read while driving (curated default or when on a gauge). One handbook note says drives send no unverified reads
 - **Next build: full journey run** — waiting on the owner · DRIVELOG · MAC · Lead<br>36 passed, 5 known gaps, 1 failed (scan demo walk, passed alone last time). Its rerun waits until the 11:00 car test is over
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: stricter parked check (merged 3c65ad6); four small PC fixes and the support matrix (rows starting 'Next build:'); one journey run on the final version. NOT IN: car checks (need the car and the owner), cable-bench command (Mac tool only), friend build (cancelled). No build or CI run until the owner asks
 - **Next build: journey tests as one run on the final version** — working · DRIVELOG · MAC · Lead<br>Full run on 3c6b70c (Mac report): 36 pass, 5 with known gaps, 1 fail (journey 18, the module scan demo). Rerun of 18 only, after the 11:00 car visit
@@ -152,7 +151,7 @@ As of Dec 26, 12:37 PM. Made by `board.py`; do not edit this page.
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Found by the units worker. NOT yet in next build: decide after the combined review
 - **Next build: journey 18 (module scan demo) failed in the full run** — to do · DRIVELOG · MAC · Lead<br>IN next build until explained. ETA: rerun of 18 alone after the 11:00 car visit, today. Failed the same way in an earlier full run and passed alone, so likely the test, not the app; not proven
 
-<details><summary>48 done or cancelled</summary>
+<details><summary>49 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -200,6 +199,7 @@ As of Dec 26, 12:37 PM. Made by `board.py`; do not edit this page.
 - **Engine fault re-read on Faults page: stricter parked check too?** — done, unchecked · DRIVELOG · PC · Lead<br>IN next build. Merged at 3c6b70c after second review and Mac typecheck (their report). Not built, not tried on a car
 - **Next build: units setting ignored in finding text** — done, unchecked · DRIVELOG · PC · Lead<br>IN next build. Merged at 3c6b70c after second review and Mac typecheck (their report). Not built, not tried on a car
 - **Next build: stale planning documents** — done, unchecked · DRIVELOG · PC · Lead<br>IN next build. Merged at 3c6b70c after second review and Mac typecheck (their report). Not built, not tried on a car
+- **Unchecked BMW-formula readings are sent during drives: keep that?** — done, unchecked · DRIVELOG · PC · Lead<br>Owner, relayed by Oversight: "keep them then process to verify and enable becomes harder". Kept; no behaviour change, no build
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
 

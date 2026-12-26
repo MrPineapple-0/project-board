@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:05:41.533516Z", "by": "CIC PC checker", "task": "Leftover old profile files after a cut update", "note": "Checked repo records only; no test rerun. rev-code verdict on 2466e7a7; in v9 build; simulator repeat on 0ea1908c recovered. Host and simulator only; full check not run."}

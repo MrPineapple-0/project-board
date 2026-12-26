@@ -171,6 +171,7 @@ As of Dec 26, 4:09 PM. Made by `board.py`; do not edit this page.
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Each position and the pedal released and floored recorded
 - **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>Waits for the final version. Journey 18 is fixed; head is 624f8ea. Still open: owner choices on verification
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Reviews done. Not in the next build: older behaviour, and the Watch part needs the unit setting sent to it. Start after the next build unless the owner wants it in
+- **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>From today's two-testers stop. Small Mac tool change; not started, not part of the app build
 
 <details><summary>55 done or cancelled</summary>
 

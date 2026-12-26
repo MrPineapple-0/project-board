@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 4:00 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 4:08 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -75,6 +75,7 @@ As of Dec 26, 4:00 AM. Made by `board.py`; do not edit this page.
 - **Live CarPlay on emulated screen** — waiting on flash-verdict tracks 1-3 to finish first · Mac support<br>Hold lifted by owner. Capture-to-emulator work in progress, sequenced behind tonight's flash-verdict work
 - **Review: assembled SLOADER image with chk2** — waiting on hardware (chk2.s source review, review can't check its own code) · JEEP review<br>Finding 1 and 3 both closed by review's own direct tests. Loader independently reconfirmed finding 3 with a second, different test method and found the normal update path never writes SLOADER at all. chk2.s source itself still needs a reader other than its author - assigned to hardware<br>Must: every byte that differs from stock is explained; build process checked and reproduced; final full run checked against its raw logs
 - **Build a USB mass-storage device model for the emulator (unblocks proven-recovery exit-checklist items 1-4)** — working · Loader<br>Resumed: owner asked idle workers to pick up open to-dos while usage allows. Investigating why Map Update dispatch never triggers with the model present, at two different attach timings
+- **Review: how an update starts, and pre-check version 3** — working · JEEP review<br>Reviewing<br>Must: how an update starts checked; version 3 tested with my own media
 
 <details><summary>21 done or cancelled</summary>
 

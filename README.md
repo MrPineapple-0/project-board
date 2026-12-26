@@ -6,6 +6,7 @@ As of Dec 26, 9:59 AM. Made by `board.py`; do not edit this page.
 
 - **Cable test at the car (Park, then in gear)**<br>Start parked with the engine OFF; have the CIC lead check that output before starting the engine. Stop at any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>About an hour, parked, engine off. Follow the car visit checklist page. Camera is covered up to 17 minutes. Not an install
+- **RAM size (32+16MB vs 64+64MB): CANNOT be read without opening the case - no on-screen menu, no USB stick, and no label gives it (checked; car-data-wanted.md already treats flash-chip-ID and console-pad backup the same way, dropped, no front-accessible equivalent - this is the same category). The radio is installed in the dash, there is no spare, and the owner has already said he cannot pull it himself ('it needs a work around', PLAN-TO-DONE.md item 7) - so opening the case is not currently an option, not just risky; no removal-risk writeup done, since nothing here is project-verified and the action is already ruled out. One real lead, zero risk, already queued and not yet done: read Application S/W, H/W Version and Parts Number off the radio's own ECU Information screen (hold RADIO+MEDIA+MENU, pick 3) - the Parts Number might be searchable to a known hardware spec sheet, though that is not confirmed. Blocks the same CarPlay-image and decoder-speed work either way**
 
 ## Yours later, not yet
 

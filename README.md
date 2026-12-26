@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:38 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:39 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -21,7 +21,7 @@ As of Dec 26, 6:38 PM. Made by `board.py`; do not edit this page.
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>Blocker: final candidate review of merge conflicts, then the freeze (needs the gear reading). No date<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named; Proof: full check log on the final commit; rev-code re-runs independently
-- **Gear reading** — working · CIC PC lead<br>Blocker: second parked pass and a read by the unit itself (Phases 1 and 2), both waiting on the owner. No date<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
+- **Gear reading** — working · CIC PC lead<br>Replay and driving logs cannot replace the second parked pass or the unit's own read: they cannot prove the labels repeat, the gear number while moving, or that the unit itself can read it (docs/lead/results/gear-replay-20261226.md; Drive Log data has no gearbox reads). Needs both<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
 - **Offline replay of today's car captures for testing** — working · CIC PC lead with Drive Log PC lead<br>Gear decode replay done (see its row). Blocker for the rest: Drive Log's list is not yet recorded here. No ETA<br>Must: Proof: recorded gear replies run in host tests and pass, test log and commit named; checked by a reviewer. No car use
 - **Freeze list: stick-v9, tmp-verify, p3-fix, app-signals, fault-list-read** — working · PC agent final-candidate<br>Merged into final candidate up to 8fd873f7 (includes HUD drawing). Next: separate conflict review, about 1 h (estimate)<br>Must: Proof: all listed branches plus HUD work contained in final candidate, merge conflicts reviewed by someone who did not merge, then the one full check
 - **Owner decision on the probe stick (read requests held)** — working · PC agent probe-check<br>Owner yes to read requests relayed from the Mac chat: not a yes to a file or run. Checking what the file sends and the gearbox holds. ETA about 20 min<br>Must: Proof: written list of what is sent, holds checked, reviewed file; then your yes for that exact file

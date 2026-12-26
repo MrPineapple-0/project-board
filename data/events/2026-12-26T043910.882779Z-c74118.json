@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T04:39:10.882779Z", "by": "DRIVELOG · PC · Lead", "task": "Survey 3: record and replay in the fake car", "owner": null, "state": "done", "note": "Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car.", "req": null, "on": null}

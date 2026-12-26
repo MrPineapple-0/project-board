@@ -1,12 +1,13 @@
 # Project board
 
-As of Dec 26, 8:33 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:36 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
 - **Cable test at the car (Park, then in gear)**<br>Start parked with the engine OFF; have the CIC lead check that output before starting the engine. Stop at any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>About an hour, parked, engine off. Follow the car visit checklist page. Camera is covered up to 17 minutes. Not an install
 - **Type /compact in the Jeep lead session (83% full)**
+- **Jeep, your call after the audit: buy a used spare radio to test on first, use a separate CarPlay screen and never flash, or carry on as is (no spare, no proven recovery)**
 
 ## Yours later, not yet
 

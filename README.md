@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 8:24 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:26 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -83,6 +83,7 @@ As of Dec 26, 8:24 AM. Made by `board.py`; do not edit this page.
 - **Build a USB mass-storage device model for the emulator (unblocks proven-recovery exit-checklist items 1-4)** — working · Loader<br>Formal 6:00 cutoff stands: NOT DONE for the verdict. Late addendum 06:22: the gap is no longer stuck - with the device model in place, Map Update genuinely triggers and real USB enumeration happens (reset, descriptors, address, configuration); the run ran out of instruction budget before reaching the bulk/SCSI transfer that would prove recovery. Loader extended the budget, waiting on result. Not a reversal, just not a dead end
 - **Build the update-program backup-read fix (uses backup when main is blank/bad)** — working · Update-map (build); Review (independent check)<br>Assigned per oversight's instruction, 2026-12-26. Fix lives in SWDL_CPU0_APL.mbi / pre-check v3, already hand-patched once - new risk: must coexist with the existing pre-check logic in the same binary, normal-case claim must be re-proven on the combined build. Test against review's 4 acceptance criteria, emulator/desk only, stock loader stays, partial tests. Two-cut write-order case (needs a different write order, not this fix) recorded separately, not yet owned
 - **Design the two-cut write-order fix (restore backup from a good main first)** — working · Loader<br>New open item, not covered by the backup-read fix (that one only helps when main is bad and backup is still good or being checked). Needs a different write order in the update program's SetLoadingInfo: write/restore the backup from a good main before erasing anything, so two separate cuts can't leave both copies blank. Assigned per oversight's instruction, 2026-12-26. Emulator/desk only, stock loader stays, partial tests
+- **Two-cut write-order fix (SetLoadingInfo)** — working · loader<br>Design done, confirmed by disassembly of 0x18E751E6: real bug is no verify-gate between the two copy writes, not just order. Fix designed: write+verify backup first, abort before touching main if verify fails, then write+verify main. Second write site (installer entry-rewrite, ~0x18ed4e96) found but not fully traced. No binary patch built yet - see docs/lead/log/20261226-0825-loader-write-order-design.md
 
 <details><summary>24 done or cancelled</summary>
 

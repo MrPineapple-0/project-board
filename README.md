@@ -69,7 +69,7 @@ As of Dec 26, 2:07 PM. Made by `board.py`; do not edit this page.
 - **Fix minor review findings** — done · PC reviewer agent<br>Reviewed, mergeable; not in v9; goes in at the freeze<br>Checked by CIC PC checker: Checked repo records only; no test rerun. PC review verdict on 05acb77d: mergeable, minor findings only. Not in v9, not merged
 - **Recheck install-day page** — done · PC agent<br>Pushed; install still NO-GO<br>Checked by CIC PC checker: Checked repo records only; no test rerun. 77a4b283 pushed; page says NO-GO
 - **Rehearsal stick version 9** — done · PC agent<br>Source and review done; Mac has the write step<br>Checked by CIC PC checker: Checked repo records only; no test rerun. PC review verdict on 6e342b71 and ZIP 8dcadb6b; Mac hash match recorded in STATUS.md. Partial tests only
-- **Mac build of rehearsal stick version 9** — done, unchecked · CIC Mac support<br>Written to the stick 09:07 ET, 38 files verified after remount, ejected. Not run
+- **Mac build of rehearsal stick version 9** — done · CIC Mac support<br>Written to the stick 09:07 ET, 38 files verified after remount, ejected. Not run<br>Checked by CIC PC checker: Checked repo records only; no test rerun. Mac log: written on owner yes, 38 files verified after remount, ejected 09:07 ET. Not run on the car
 - **Cable tool ready on the Mac for the car visit** — done, unchecked · CIC Mac support<br>Gear, report and survey commands build and pass against a fake car. Nothing sent to the car. Cable adapter not yet plugged into the Mac
 - **Prepare rehearsal stick version 9** — cancelled · CIC PC lead<br>Duplicate of the PC lead's row 'Rehearsal stick version 9'
 

@@ -30,6 +30,7 @@ As of Dec 26, 2:10 PM. Made by `board.py`; do not edit this page.
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Two missing tests, two intermittent tests, shell test path, camera guard; waits for freeze
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Waits for freeze; Mac build step
 - **Post two missing stick safety review reports** — to do · CIC PC lead<br>Reports not in git; stick already reviewed by another reviewer
+- **Repository front page still points at old archives** — to do · CIC PC lead<br>Waits for freeze
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>44 done or cancelled</summary>

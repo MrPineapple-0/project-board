@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "verify", "at": "2026-12-26T07:52:50.757166Z", "by": "DRIVELOG · PC · Lead", "task": "F/G 3: alert limits by engine", "note": "Re-reviewed, merged 9c303ee and 28d0c27. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car."}

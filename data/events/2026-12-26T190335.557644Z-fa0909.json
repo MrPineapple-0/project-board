@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:03:35.557644Z", "by": "CIC PC checker", "task": "Compiler question (3.3.5 vs ours)", "note": "Checked repo records only; no test rerun. D70 and 1aad316f flag/startup fixes on record; independent rev-code verdict: trial tool only. No switch made; its four conditions stay open."}

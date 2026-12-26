@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:10 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:11 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -35,7 +35,7 @@ As of Dec 26, 6:10 PM. Made by `board.py`; do not edit this page.
 - **Phase 1: probe stick so the unit reads rpm, coolant, gear itself** — to do · CIC PC lead<br>Blocker: owner's yes to read requests (held) and the Mac build<br>Must: Proof: probe file built, tested and reviewed by rev-code; on the car the unit itself reports rpm, coolant and gear or names what failed. Runs only on the owner's yes for that file; lead checks the result
 - **Phase 2: parked visit, second gear pass and probe** — to do · CIC Mac support<br>Blocker: Phase 1, then the owner's visit. No date<br>Must: Proof: second P, R, N, D pass matches the first with the cluster filmed, and the probe report is saved. CIC PC lead checks the captures
 - **Phase 3: car pack, freeze, checks, install files** — to do · CIC PC lead<br>Blocker: Phase 2 results. No date<br>Must: Proof: one frozen commit, one full check with every skip named, SH4 build, ZIPs hashed, rehearsal stick; rev-code re-runs independently
-- **Phase 4: install visit** — to do · CIC PC lead<br>Backup, rehearsal, install, factory checks; your yes per file
+- **Phase 4: install visit** — to do · CIC PC lead<br>Blocker: Phase 3 and the owner's items. No date<br>Must: Proof: before it, BimmerCode coding backup, power supply, written deferrals and no-recovery acceptance; ISTA fallback stays unproven unless shown. Then rehearsal, backup, install, factory checks, remove and reinstall, each file on the owner's yes. Lead checks reports and photos
 - **Phase 5: HUD test and drive checks of speed, boost, gear** — to do · CIC PC lead<br>After install; features switch on only after this
 - **Installer and car-data support for the gear selector, and review follow-ups** — to do · CIC PC lead<br>Needed before any install package shows gear; next PC task
 - **Fallback if the CIC will not start: prove the ISTA route or find repair or replacement** — to do · CIC PC lead<br>Required before install. PC research, not started; no date. Proof on this unit is not possible without a failure

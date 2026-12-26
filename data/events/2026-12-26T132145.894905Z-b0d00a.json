@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T13:21:45.894905Z", "by": "DRIVELOG · PC · Lead", "task": "Final full test before build 34", "owner": null, "state": "waiting", "note": "Owner says the adapter is unplugged. Mac to confirm, then run journeys 01/05/09/10 on b159d3b. Build 34 not installed.", "req": null, "on": "DRIVELOG · MAC · Lead"}

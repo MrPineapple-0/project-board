@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T15:16:31.037928Z", "by": "DRIVELOG · PC · Lead", "task": "Engine fault re-read on Faults page: stricter parked check too?", "owner": null, "state": "done", "note": "IN next build. Merged at 3c6b70c after second review and Mac typecheck (their report). Not built, not tried on a car.", "req": null, "on": ""}

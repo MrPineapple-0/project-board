@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:39 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:40 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -23,7 +23,7 @@ As of Dec 26, 6:39 PM. Made by `board.py`; do not edit this page.
 - **Gear reading** — working · CIC PC lead<br>Replay and driving logs cannot replace the second parked pass or the unit's own read: they cannot prove the labels repeat, the gear number while moving, or that the unit itself can read it (docs/lead/results/gear-replay-20261226.md; Drive Log data has no gearbox reads). Needs both<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
 - **Offline replay of today's car captures for testing** — working · CIC PC lead with Drive Log PC lead<br>Gear decode replay done (see its row). Blocker for the rest: Drive Log's list is not yet recorded here. No ETA<br>Must: Proof: recorded gear replies run in host tests and pass, test log and commit named; checked by a reviewer. No car use
 - **Freeze list: stick-v9, tmp-verify, p3-fix, app-signals, fault-list-read** — working · PC agent final-candidate<br>Merged into final candidate up to 8fd873f7 (includes HUD drawing). Next: separate conflict review, about 1 h (estimate)<br>Must: Proof: all listed branches plus HUD work contained in final candidate, merge conflicts reviewed by someone who did not merge, then the one full check
-- **Owner decision on the probe stick (read requests held)** — working · PC agent probe-check<br>Owner yes to read requests relayed from the Mac chat: not a yes to a file or run. Checking what the file sends and the gearbox holds. ETA about 20 min<br>Must: Proof: written list of what is sent, holds checked, reviewed file; then your yes for that exact file
+- **Owner decision on the probe stick (read requests held)** — working · PC agent probe-check<br>Owner has said yes to the read requests. The file is being checked/built; before a run the owner is shown the exact file, what it sends and how to undo it<br>Must: Proof: written list of what is sent, holds checked, reviewed file; then your yes for that exact file
 - **Build the temporary stick trial with live rpm and coolant (build and PC tests only)** — working · PC review agent<br>Built and PC tested (14a77bb3); under review, ETA about 20 min. Then Mac build parts. Running it needs your yes<br>Must: Proof: criteria T1 to T12 in TEMP-TRIAL-ACCEPTANCE.md met on host, commit and test log named; independent review. No stick or car; Proof: PC tests per acceptance list pass and an independent PC review says mergeable. Car proof only after your yes
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check

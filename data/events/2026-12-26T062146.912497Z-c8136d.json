@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T06:21:46.912497Z", "by": "CIC PC lead", "task": "Integrate lock fix and safety fixes (work/goal/next)", "owner": null, "state": null, "note": "Now all four branches, one new merge commit as LOCK_COMMIT", "req": null, "on": null}

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 8:59 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 9:03 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -47,8 +47,8 @@ As of Dec 25, 8:59 PM. Made by `board.py`; do not edit this page.
 ## Jeep 430N — flash NO-GO
 
 - **Measure reference pictures in a real iPhone CarPlay video stream** — needs you · Hardware models<br>Found: real iPhone CarPlay streams declare 4 reference pictures (from 3 published CPC200-CCPA dongle-capture headers, decoded two ways, 4/4/4 - not our phone, none at 800x480). d1s8 only has room for 1 at 800x480 (needs ~4520KB, only ~3096KB free) - very probably not enough as built. Needs owner/oversight judgment: is a published capture (not the owner's own phone) good enough evidence for this requirement, or does it need an owner-phone capture (which would need a dongle purchase)?<br>Must: Count read from a real CarPlay H.264 stream header (SPS), with the source stated
-- **Fix: 800x480 decoder runs out of memory on some undamaged video** — waiting on Review · Hardware models<br>Fixed in a new build (k1s8), partial tests good: w_refresh exact, w_intra short version exact. Same build keeps only the newest picture and stops if an older one is needed. Next: Review reads the code, then one full run<br>Must: The two clips that stopped (w_intra, w_refresh) are identical to FFmpeg; The 17 clips that passed still pass; Review has checked the change
 - **Power cut at every write stage** — working · loader<br>Original single-point test (mid CPU0 2nd write) passed clean on both images. Extending across more stages per owner priority; confirmed one more point (mid boot-table write) clean. Final full sweep across remaining stages running now - this is the one full run before considering it done
+- **Fix: 800x480 decoder runs out of memory on some undamaged video** — working · Hardware models<br>Review: no blocking finding, both small follow-up fixes checked (log 2103). The one full run is going now: 34 clips at 800x480, 56 at 400x320, about 20 minutes<br>Must: The two clips that stopped (w_intra, w_refresh) are identical to FFmpeg; The 17 clips that passed still pass; Review has checked the change
 - **Sound/call hooks in dg_task and CarPlay screen plane with rear-camera yield** — to do · Radio USB<br>Assigned by lead; starts after the decoder rejoin. See docs/audio-controls.md<br>Must: dg_task calls au_write on AudioData, au_poll at least every 100 ms (also while a picture decodes), au_stop on unplug, error and exit; Viewer polls the rear-camera state (0x1C29F80C, 7 = active) and yields the screen whenever the camera is active
 - **Boot blank-backup fix** — paused · Jeep lead<br>Correction: a real fix (chk2.s) exists, emulator-tested, not loader's earlier dead end as previously noted here. Not implemented in a flashable binary. Full status, including review state: FLASH-GO-NO-GO.md<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
 

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 11:19 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 11:20 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -152,6 +152,7 @@ As of Dec 26, 11:19 AM. Made by `board.py`; do not edit this page.
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Each position and the pedal released and floored recorded
 - **Cable-bench temporary-list readings: test first, then decide merge** — to do · DRIVELOG · PC · Lead<br>NOT in next build. Fixes on 91fac54 passed a fresh review. Do NOT take to this car: it would stop before writing, and the read-only check already reads the same five values. One minor record-decoding bug left open. Recommendation: leave unmerged
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Found by the units worker. NOT yet in next build: decide after the combined review
+- **Next build: journey 18 (module scan demo) failed in the full run** — to do · DRIVELOG · MAC · Lead<br>IN next build until explained. ETA: rerun of 18 alone after the 11:00 car visit, today. Failed the same way in an earlier full run and passed alone, so likely the test, not the app; not proven
 
 <details><summary>45 done or cancelled</summary>
 

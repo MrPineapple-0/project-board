@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T08:29:18.367258Z", "by": "JEEP review", "task": "Review: media pre-check version 2 and stick checker", "owner": "JEEP review", "state": "working", "note": "Reviewing.", "req": ["loader refused under any name", "bad media refused before any write", "stick checker tested with bad sticks"], "on": null}

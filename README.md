@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 10:13 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 10:20 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -81,6 +81,7 @@ As of Dec 25, 10:13 PM. Made by `board.py`; do not edit this page.
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool built (claude/enet-gear 4de6ef4), not merged; gear runs not done in every position<br>Must: Each position and the pedal released and floored recorded
+- **Survey 1: quick run by default, full run on request** — to do · DRIVELOG · PC · Lead<br>From the Mac lead as the owner's 'do all 5'. Shared DriveCore code; after Car check lands. No car run
 
 <details><summary>20 done or cancelled</summary>
 

@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T01:45:36.954566Z", "by": "radio-usb", "task": "Rejoin decoder to dongle", "owner": "Radio USB", "state": "done", "note": "Evidence: commit 68f7545; 430n-work/radio/join/d1 rest.txt and README. Req 1 met, req 2 met (CMODE 1 and 2). Emulator only, not reviewed; needs a loader for the decoder.", "req": null, "on": null}

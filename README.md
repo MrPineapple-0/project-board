@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:30 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:31 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -25,6 +25,7 @@ As of Dec 26, 6:30 PM. Made by `board.py`; do not edit this page.
 - **Gear reading** — working · CIC PC lead<br>Blocker: second parked pass and a read by the unit itself (Phases 1 and 2), both waiting on the owner. No date<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
 - **Offline replay of today's car captures for testing** — working · CIC PC lead with Drive Log PC lead<br>Gear decode replay done (see its row). Blocker for the rest: Drive Log's list is not yet recorded here. No ETA<br>Must: Proof: recorded gear replies run in host tests and pass, test log and commit named; checked by a reviewer. No car use
 - **Freeze list: stick-v9, tmp-verify, p3-fix, app-signals, fault-list-read** — working · PC agent final-candidate<br>Merged into final candidate up to 8fd873f7 (includes HUD drawing). Next: separate conflict review, about 1 h (estimate)<br>Must: Proof: all listed branches plus HUD work contained in final candidate, merge conflicts reviewed by someone who did not merge, then the one full check
+- **Owner decision on the probe stick (read requests held)** — working · PC agent probe-check<br>Owner yes to read requests relayed from the Mac chat: not a yes to a file or run. Checking what the file sends and the gearbox holds. ETA about 20 min<br>Must: Proof: written list of what is sent, holds checked, reviewed file; then your yes for that exact file
 - **Build the temporary stick trial with live rpm and coolant (build and PC tests only)** — working · PC review agent<br>Built and PC tested (14a77bb3); under review, ETA about 20 min. Then Mac build parts. Running it needs your yes<br>Must: Proof: criteria T1 to T12 in TEMP-TRIAL-ACCEPTANCE.md met on host, commit and test log named; independent review. No stick or car; Proof: PC tests per acceptance list pass and an independent PC review says mergeable. Car proof only after your yes
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
@@ -47,7 +48,7 @@ As of Dec 26, 6:30 PM. Made by `board.py`; do not edit this page.
 - **Performance gauge screen matches the mock (PC render and car)** — to do · CIC PC lead<br>Blocker: no recorded side-by-side render review of this screen; the car half needs the install. No ETA<br>Must: Proof: PC render beside the mock, differences listed, checked by a reviewer who did not build it; then a car photo beside the same mock, checked by the owner. Unconfirmed values show as unavailable
 - **HUD proof on the car, including rpm** — to do · CIC PC lead<br>Blocker: gear not confirmed (the HUD draws nothing until it is), no install, no HUD run on the car<br>Must: Proof: car photos or film showing gear, rpm and boost in the HUD following the car, parked day and night then a drive; speed stays the factory readout; factory arrows and warnings intact. Checked by the owner and a reviewer of the photos
 
-<details><summary>62 done or cancelled</summary>
+<details><summary>61 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -110,7 +111,6 @@ As of Dec 26, 6:30 PM. Made by `board.py`; do not edit this page.
 - **Audit HUD code and method against the reference projects** — done, unchecked · PC agent hud-audit<br>Method follows upstream; 7 differences, top: we may clear BMW's arrow when guidance state is unknown; refused HUD messages look sent. verification/HUD-AUDIT-20261226.md
 - **Probe stick, value reads, car data lists** — cancelled · CIC PC lead<br>Duplicate. Probe stick is kept in 'Phase 1: probe stick so the unit reads rpm, coolant, gear itself'; value reads and car data lists are kept in that row and 'Phase 3: car pack, freeze, checks, install files'
 - **Prepare rehearsal stick version 9** — cancelled · CIC PC lead<br>Duplicate of the PC lead's row 'Rehearsal stick version 9'
-- **Owner decision on the probe stick (read requests held)** — cancelled · CIC PC lead<br>Duplicate. The yes is kept in 'Phase 1: probe stick so the unit reads rpm, coolant, gear itself' and in the owner waiting list
 
 </details>
 

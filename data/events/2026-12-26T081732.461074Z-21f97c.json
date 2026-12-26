@@ -1,0 +1,1 @@
+{"p": "owner", "kind": "wait", "at": "2026-12-26T08:17:32.461074Z", "by": "DRIVELOG · PC · Lead", "what": "Drive Log: unplug the wired network adapter from the Mac", "note": "Test runs could reach whatever is on it, possibly the car. Blocks the build 34 journey tests. Check the car's dash for warnings.", "close": null, "when": "now"}

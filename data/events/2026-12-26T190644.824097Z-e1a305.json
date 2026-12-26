@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:06:44.824097Z", "by": "CIC PC checker", "task": "Review: merged version and script fix", "note": "Checked repo records only; no test rerun. Verdicts on 59d446a2 (test-only must-fix, fixed in 9f0872c4) and 0e2df88b; cicread errors explained as test environment. Full check not run."}

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T10:27:20.063398Z", "by": "CIC PC lead", "task": "Simulator repeat on merged version", "owner": null, "state": "done", "note": "Every case run recovered on 0ea1908c (7e86a6e6); simulator only; repeat if code changes at freeze", "req": null, "on": null}

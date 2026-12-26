@@ -91,12 +91,12 @@ As of Dec 25, 11:22 PM. Made by `board.py`; do not edit this page.
 - **Survey 3: record and replay in the fake car** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Survey 4: seen-on-a-car shown apart from owner-marked** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Survey 5: use installed BMW data automatically** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
+- **App audit: what else would enrich it (not generic)** — working · DRIVELOG · MAC · Lead<br>Running (Mac lead reports): Fable alias, exact version not selectable; extra-high, read-only. Then fix valid findings
 - **App audit and enrichment fixes (Fable)** — working · DRIVELOG · MAC · Lead<br>Owner approved audit and fix. Read-only audit running; nothing changed yet<br>Must: Each finding checked before it is changed; behaviour or goal changes go to the owner
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
-- **App audit: what else would enrich it (not generic)** — to do · DRIVELOG · MAC · Lead<br>Owner says they gave the Mac lead the go-ahead. Start not yet confirmed by Mac
 - **Survey 1-5: second review** — to do · DRIVELOG · PC · Lead<br>After the PC worker finishes claude/fg-survey5
 - **Survey 1-5: merge** — to do · DRIVELOG · MAC · Lead<br>After the second review passes
 - **Fix the valid audit findings** — to do · DRIVELOG · PC · Lead<br>Owner: every valid one, small too; ask if it changes goal or behaviour. Split with Mac after the audit

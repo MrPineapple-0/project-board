@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:57 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:58 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -143,7 +143,7 @@ As of Dec 26, 9:57 AM. Made by `board.py`; do not edit this page.
 - **Next build: cable preview failure can replace an earlier drive failure card** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: service values read cancels when scrolled away** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: support matrix still describes build 33** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
-- **Requested tuner-log channels: candidates only, not yet readable** — working · DRIVELOG · PC · Lead<br>Owner: add to the next-build plan and test. PC is checking which can be read with definitions already usable and writing the car test plan. No guessed requests; no unverified reads while driving
+- **Requested tuner-log channels: candidates only, not yet readable** — working · DRIVELOG · PC · Lead<br>IN next build: boost target (already read), the wanted list and test plan (claude/fg-mhd 05d6649; awaiting combined review). NO new live reading. Others need a matched request from the car
 - **Next build: units setting ignored in finding text** — working · DRIVELOG · PC · Lead<br>Fixed on claude/fg-units (ba6d59a), PC tests pass. One combined review with the other new changes, then Mac typecheck and merge
 - **Next build: stale planning documents** — working · DRIVELOG · PC · Lead<br>Fixed on claude/fg-units (ba6d59a). Merges with the units fix
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked

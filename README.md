@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:36 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:37 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -27,7 +27,7 @@ As of Dec 26, 6:36 PM. Made by `board.py`; do not edit this page.
 - **Freeze list: stick-v9, tmp-verify, p3-fix, app-signals, fault-list-read** — working · PC agent final-candidate<br>Merged into final candidate up to 8fd873f7 (includes HUD drawing). Next: separate conflict review, about 1 h (estimate)<br>Must: Proof: all listed branches plus HUD work contained in final candidate, merge conflicts reviewed by someone who did not merge, then the one full check
 - **Owner decision on the probe stick (read requests held)** — working · PC agent probe-check<br>Owner yes to read requests relayed from the Mac chat: not a yes to a file or run. Checking what the file sends and the gearbox holds. ETA about 20 min<br>Must: Proof: written list of what is sent, holds checked, reviewed file; then your yes for that exact file
 - **Build the temporary stick trial with live rpm and coolant (build and PC tests only)** — working · PC review agent<br>Built and PC tested (14a77bb3); under review, ETA about 20 min. Then Mac build parts. Running it needs your yes<br>Must: Proof: criteria T1 to T12 in TEMP-TRIAL-ACCEPTANCE.md met on host, commit and test log named; independent review. No stick or car; Proof: PC tests per acceptance list pass and an independent PC review says mergeable. Car proof only after your yes
-- **No-start recovery research from the unit's own files** — working · no owner<br>Desk research only, no car. Owner asked. Result goes into the fallback note; about 1 hour
+- **No-start recovery research from the unit's own files** — working · no owner<br>Desk research only, no car. Owner asked. Result goes into the fallback note; about 1 hour<br>Must: Proof: written findings naming the files read, what is proven and what is not; checked by a reviewer who did not do the research; feeds the 'Fallback if the CIC will not start' row
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Does it need the second gear pass? Not to be built, and the second pass does not use it. It is not a step in PLAN-TO-INSTALL.md. Its own map is final only after two matching passes. Blocker: gear reading via the unit and Mac build. No ETA<br>Must: Proof: Linux tests and full check, SH4 build, ZIP, rev-code review; runs only on the owner's yes

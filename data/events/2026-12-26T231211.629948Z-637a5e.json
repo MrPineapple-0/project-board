@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T23:12:11.629948Z", "by": "Jeep lead", "task": "Garmin USB-ID replacement (CarPlay)", "owner": null, "state": null, "note": null, "req": ["Navigation unit's own serial-channel-5 path run in the emulator with a modelled navigation board (or confirmed impossible without one), and reviewed"], "on": null}

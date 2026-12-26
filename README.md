@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 4:45 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 4:46 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -20,7 +20,6 @@ As of Dec 26, 4:45 PM. Made by `board.py`; do not edit this page.
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>Candidate 0ea1908c (+ v9 wait text); the one full check runs on the frozen version<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Car capture list for CIC and Drive Log** — needs you · Owner at car; CIC Mac support runs<br>Updated after review: no car report; quick check engine computer only. Mac now sees the Ethernet adapter (15:41 ET); Mac battery low
 - **Gear reading** — working · CIC PC lead<br>Candidate found for P, R, N, D; second pass and the car route still needed<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final
-- **Fix the temporary-file check the car failed** — working · PC agent tmp-verify<br>Fix pushed (f01011ab), focused tests pass; under review. Needs a new unit build before the next rehearsal stick
 - **Phase 1: gear, HUD layout and performance page** — working · PC agent app-signals<br>Unconfirmed values stay off or marked
 - **Offline replay of today's car captures for testing** — working · CIC PC lead with Drive Log PC lead<br>Recorded gear replies feed host tests; no car use. Drive Log gathering its list
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
@@ -35,7 +34,7 @@ As of Dec 26, 4:45 PM. Made by `board.py`; do not edit this page.
 - **Phase 5: HUD test and drive checks of speed, boost, gear** — to do · CIC PC lead<br>After install; features switch on only after this
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>50 done or cancelled</summary>
+<details><summary>51 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -86,6 +85,7 @@ As of Dec 26, 4:45 PM. Made by `board.py`; do not edit this page.
 - **Refresh outdated visit and plan documents** — done, unchecked · CIC PC lead<br>Finish plan and cable page updated. Old 15-minute wait text sits on code branches; the v9 branch already says 55 and lands at freeze
 - **Post two missing stick safety review reports** — done, unchecked · CIC Mac support<br>Both in git (Mac one 0bfe2c1e). Both cover version 8; version 9 changes were reviewed piece by piece, no whole-stick re-review
 - **Whole-stick review of version 9 before the car visit** — done, unchecked · PC reviewer agent<br>No must-fix; OK to plug in, parked. Source review only, stick file bytes not inspected (6cf12e0e)
+- **Fix the temporary-file check the car failed** — done, unchecked · PC agent tmp-verify<br>f01011ab reviewed mergeable; focused tests pass; not run on the car. Needs the unit build at freeze before the next stick
 - **Prepare rehearsal stick version 9** — cancelled · CIC PC lead<br>Duplicate of the PC lead's row 'Rehearsal stick version 9'
 
 </details>

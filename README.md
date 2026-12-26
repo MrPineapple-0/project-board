@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 11:40 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 11:42 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -88,7 +88,6 @@ As of Dec 25, 11:40 PM. Made by `board.py`; do not edit this page.
 
 - **Build 34 to iPhone and Mac** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>On hold for the five survey items (PC lead: owner's words). Audit fixes may also be included. Needs the owner's yes to build
 - **Mac merge and full test of everything** — working · DRIVELOG · MAC · Lead<br>Reviewed survey work merged on the Mac (1601245), not pushed; its checks wait for the full run. Journeys: 39 passed, 1 failed (scan demo walk), to be rerun. Audit still running<br>Must: Journey tests as one run
-- **App audit: what else would enrich it (not generic)** — working · DRIVELOG · MAC · Lead<br>Running (Mac lead reports): Fable alias, exact version not selectable; extra-high, read-only. Then fix valid findings
 - **App audit and enrichment fixes (Fable)** — working · DRIVELOG · MAC · Lead<br>Owner approved audit and fix. Read-only audit running; nothing changed yet<br>Must: Each finding checked before it is changed; behaviour or goal changes go to the owner
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
@@ -98,7 +97,7 @@ As of Dec 25, 11:40 PM. Made by `board.py`; do not edit this page.
 - **Fix the valid audit findings** — to do · DRIVELOG · PC · Lead<br>Owner: every valid one, small too; ask if it changes goal or behaviour. Split with Mac after the audit
 - **Final full test before build 34** — to do · DRIVELOG · MAC · Lead<br>One full run on the final version, after survey merge and audit fixes. Build 34 needs the owner's yes
 
-<details><summary>27 done or cancelled</summary>
+<details><summary>28 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done, unchecked · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car
 - **F/G 2: engine matching** — done, unchecked · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car
@@ -124,6 +123,7 @@ As of Dec 25, 11:40 PM. Made by `board.py`; do not edit this page.
 - **Survey 3: record and replay in the fake car** — done, unchecked · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car
 - **Survey 4: seen-on-a-car shown apart from owner-marked** — done, unchecked · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car
 - **Survey 5: use installed BMW data automatically** — done, unchecked · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car
+- **App audit: what else would enrich it (not generic)** — done, unchecked · DRIVELOG · MAC · Lead<br>Done (Mac lead reports). Findings sent to PC; a second list waits for the owner to choose
 - **Survey 1-5: second review** — done, unchecked · DRIVELOG · PC · Lead<br>Passed: c8770e5, 3 fixes. Affected tests only; 1 known failure the Mac's fix covers
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'

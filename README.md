@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 1:20 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:21 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -26,7 +26,7 @@ As of Dec 26, 1:20 AM. Made by `board.py`; do not edit this page.
 - **Fix permanent lock after a cut update or removal** — waiting on the freeze · PC agent install-lock<br>47d51057 passed rev-code; mergeable once the one full check passes on the final version. Not a yes for install, stick or car. Simulator repeat still needed<br>Must: the three lock cuts named in sim-repeat-01570c8e.md recover, with tests; reviewed by rev-code
 - **Pre-install fixes: file-system checks** — waiting on the integration · PC agent preinstall-disk<br>a1235d56 passed rev-code; car disk check stays NO-GO<br>Must: No false pass; car disk checked read-only; reviewed by rev-code
 - **Pre-install fixes: pass count, crash files, time limits** — waiting on the integration · PC agent preinstall-guards<br>46c6206c passed rev-code<br>Must: PASS needs 30 parts; no core files; time limits; reviewed by rev-code
-- **Leftover old profile files after a cut update** — waiting on rev-code · PC agent finding-b<br>2466e7a7: fixed for the stick install; host tests only; CFW stick can still leave one
+- **Leftover old profile files after a cut update** — waiting on the integration · PC agent finding-b<br>2466e7a7 passed rev-code; closed on host tests; simulator repeat of cuts 1097-1104 still needed
 - **Damaged stick files and old app on new CFW** — working · PC agent stick-damage<br>Must: Real check refuses damaged files; old app behaviour known or stated unknown
 - **Integrate lock fix and safety fixes (work/goal/next)** — working · PC agent integrate<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md

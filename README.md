@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 10:09 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 10:13 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -75,6 +75,7 @@ As of Dec 25, 10:09 PM. Made by `board.py`; do not edit this page.
 ## Drive Log — F/G resumed; build 34 not made
 
 - **Mac merge and full test of everything** — working · DRIVELOG · MAC · Lead<br>Journey tests still running: 27 passed, none failed so far<br>Must: Journey tests as one run
+- **Car check screen (parked only, with export)** — working · DRIVELOG · PC · Lead<br>Owner approved Dec 25. PC worker building on claude/fg-carcheck. No car run
 - **Build 34 to iPhone and Mac** — to do · DRIVELOG · MAC · Lead<br>After the full test, with the owner's yes. Last install is build 33
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (branch claude/enet-gear). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown

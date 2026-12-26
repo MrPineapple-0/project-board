@@ -7,7 +7,6 @@ As of Dec 26, 8:27 AM. Made by `board.py`; do not edit this page.
 - **Cable test at the car (Park, then in gear)**<br>Start parked with the engine OFF; have the CIC lead check that output before starting the engine. Stop at any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>About an hour, parked, engine off. Follow the car visit checklist page. Camera is covered up to 17 minutes. Not an install
 - **Type /compact in the Jeep lead session (83% full)**
-- **Drive Log: say whether to merge the claude/enet-dynamic branch (Drive Log lead waits for your yes or no)**
 
 ## Yours later, not yet
 
@@ -164,7 +163,7 @@ As of Dec 26, 8:27 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>34 closed items you were asked for</summary>
+<details><summary>35 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -195,6 +194,7 @@ As of Dec 26, 8:27 AM. Made by `board.py`; do not edit this page.
 - **Drive Log: may the Mac build 34 after merge and tests? It is holding and asking you; answer in the Drive Log Mac chat (local build, no CI)**<br>Owner: yes if all pending work is done then yes build 34
 - **Jeep: the iPhone rejected the development certificate (19 of 19). Real CarPlay needs an Apple-issued accessory identity or chip; Jeep lead is checking whether the radio has one**<br>Lead: no chip on record for this radio; planned routes use a dongle or MFi box for sign-in (72ef84f)
 - **Jeep: say where the MFi certificate used on the Mac came from (MFi programme, or taken from a device or download). Next step with it is on hold**<br>Owner: authorized for personal use; hold lifted
+- **Drive Log: say whether to merge the claude/enet-dynamic branch (Drive Log lead waits for your yes or no)**<br>Owner: test first, then decide (relayed by Oversight). Not a merge or run approval
 - **CIC lead session is waiting for your input (likely a permission prompt, not confirmed). Open CIC · PC · Lead**<br>Session is working again; nothing needed
 - **Drive Log: tighten the parked check in Car > Modules and the module sweep? Does not hold build 34; answer the Drive Log PC lead**<br>Made stricter on a branch (owner's go-ahead relayed by Oversight). Merge after build 34
 - **Drive Log: unplug the wired network adapter from the Mac**<br>Owner says unplugged (PC chat). Mac to confirm before running

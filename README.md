@@ -10,6 +10,7 @@ As of Dec 26, 4:52 AM. Made by `board.py`; do not edit this page.
 - **Type /compact in the Jeep lead session (83% full)**
 - **Drive Log: say whether to merge the claude/enet-dynamic branch (Drive Log lead waits for your yes or no)**
 - **Drive Log: unplug the wired network adapter from the Mac**<br>Test runs could reach whatever is on it, possibly the car. Blocks the build 34 journey tests. Check the car's dash for warnings
+- **Drive Log: unplug the Mac's wired adapter so the Mac can rerun its journeys before build 34 (Mac lead's report)**
 
 ## Yours later, not yet
 

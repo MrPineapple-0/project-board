@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T04:14:24.680854Z", "by": "CIC PC lead", "task": "Pre-install fixes: file-system checks", "owner": "PC agent preinstall-disk", "state": "working", "note": null, "req": ["No false pass; car disk checked read-only; reviewed by rev-code"], "on": null}

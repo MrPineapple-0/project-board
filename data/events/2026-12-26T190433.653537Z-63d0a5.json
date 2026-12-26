@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:04:33.653537Z", "by": "CIC PC checker", "task": "Check of the finished rehearsal ZIP 8b81b5a3", "note": "Checked repo records only; no test rerun. rev-code log: independent rebuild byte for byte the same; scripts and programs match caaf6bfc. That stick version is now superseded by v9."}

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T01:32:21.547772Z", "by": "CIC PC lead", "task": "Compiler question (3.3.5 vs ours)", "owner": null, "state": "done", "note": "Decided: move to 3.3.5 later. 1aad316f mergeable as a trial tool only; rev-code's four conditions before its files go near a car. Not used in any car file", "req": null, "on": null}

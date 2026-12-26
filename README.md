@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:34 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:39 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -157,7 +157,7 @@ As of Dec 26, 2:34 PM. Made by `board.py`; do not edit this page.
 - **Cable-bench temporary-list readings: test first, then decide merge** — needs you · DRIVELOG · PC · Lead<br>No car test is worth running: it would stop before writing and the read-only check already reads the same values. Needs your choice: leave unmerged (recommended), or keep working on it
 - **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless chosen: Demo button on Drive after setup; red for BMW formula; one VIN rule for both share buttons; hex addresses on everyday screens; four names each for two screens. Not yet checked whether since settled
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo
-- **Next build: full journey run** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Scan demo walk fails only sometimes. Testing the PC's fix three times now; then a Mac app screen check. Full run after the final merge
+- **Next build: full journey run** — waiting on the owner · DRIVELOG · MAC · Lead<br>Screen fixes typecheck. Journeys and Mac screen check wait until the car cable is unplugged from the Mac
 - **Next build: small-window screen problems (bars covering content, overlap, demo date)** — waiting on car visit on the Mac to end · DRIVELOG · PC · Lead<br>Mac typecheck passed (6daf4de). Screen check and journeys 10/17/18 wait until the car cable is unplugged. PC review running
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: parked checks, small PC fixes, log verification and unverified marks (all merged); journey 18 explained; one full PC run and one journey run on the final version. NOT IN: car checks, cable-bench command, friend build. No build or CI run until the owner asks
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T22:59:31.820631Z", "by": "CIC PC lead", "task": "Build the temporary stick trial with live rpm and coolant (build and PC tests only)", "owner": "PC agent temp-trial-build", "state": "working", "note": "Live values required. Running it needs your yes. No stick or car. ETA about 1.5 h, then review", "req": null, "on": null}

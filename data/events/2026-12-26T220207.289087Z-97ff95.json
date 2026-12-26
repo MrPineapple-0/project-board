@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T22:02:07.289087Z", "by": "CIC PC lead", "task": "Phase 1: gear, HUD layout and performance page", "owner": null, "state": "working", "note": "Code pushed, host tests pass; under review. No package shows gear until installer and car-pack support is added", "req": null, "on": null}

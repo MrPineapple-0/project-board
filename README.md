@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 11:20 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 11:21 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -85,6 +85,7 @@ As of Dec 25, 11:20 PM. Made by `board.py`; do not edit this page.
 ## Drive Log — F/G resumed; build 34 not made
 
 - **Build 34 to iPhone and Mac** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>On hold for the five survey items (PC lead: owner's words). Audit fixes may also be included. Needs the owner's yes to build
+- **App audit: what else would enrich it (not generic)** — needs you · DRIVELOG · MAC · Lead<br>NOT started. Mac lead got it relayed and asks for your go-ahead in the Mac lead chat (Fable 5.1 extra-high, then fix valid findings)
 - **Mac merge and full test of everything** — working · DRIVELOG · MAC · Lead<br>Full run: one Swift guard test failed; fix not pushed yet, its test is running. Journeys running: 16 passed, none failed so far<br>Must: Journey tests as one run
 - **Survey 1: quick run by default, full run on request** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Survey 2: reports into coverage per engine family** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
@@ -95,7 +96,6 @@ As of Dec 25, 11:20 PM. Made by `board.py`; do not edit this page.
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
-- **App audit: what else would enrich it (not generic)** — to do · DRIVELOG · MAC · Lead<br>Owner (PC chat): Fable 5.1, extra-high. Implement or fix every valid finding, small too; ask if it changes goal or behaviour. Sent to Mac, unconfirmed
 - **Survey 1-5: second review** — to do · DRIVELOG · PC · Lead<br>After the PC worker finishes claude/fg-survey5
 - **Survey 1-5: merge** — to do · DRIVELOG · MAC · Lead<br>After the second review passes
 - **Fix the valid audit findings** — to do · DRIVELOG · PC · Lead<br>Owner: every valid one, small too; ask if it changes goal or behaviour. Split with Mac after the audit

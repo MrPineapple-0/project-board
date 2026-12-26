@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T04:56:17.257682Z", "by": "DRIVELOG · PC · Lead", "task": "Survey 1-5: merge", "owner": null, "state": "done", "note": "Merged 1601245; Mac reports Swift 1961/0 fail, typecheck, journeys 22 and 18 pass. Not tried on a car.", "req": null, "on": null}

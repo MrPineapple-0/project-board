@@ -90,6 +90,7 @@ As of Dec 26, 8:50 AM. Made by `board.py`; do not edit this page.
 - **Audit E: emulator fail/cut flash ops, real Boot Info layout, 32+16MB RAM case** — working · Loader<br>Then state plainly what an end-to-end install test still cannot show, even with all of this
 - **Review: way out of update mode after a refused stick** — working · JEEP review<br>Task D. Tracing the exit path, emulator and code only<br>Must: Show the exit path, or show there is none
 - **Audit I: redesign write-order fix as one change (validate main before use)** — working · Loader + Update-map<br>Check main's own entries for validity before building anything from it; if main is bad, build from backup's entries instead; never erase either copy unless the other is independently confirmed valid. Review checks in an emulator run starting from review's 08:12 SS2 state specifically
+- **Audit K: one continuous loader+update+installer+reboot test, power cuts every write** — working · Loader<br>Depends on task E (emulator fail/cut flash ops, real Boot Info layout, 32+16MB RAM). Positive success line required, not absence of a failure message. State what stays unmodelled
 
 <details><summary>30 done or cancelled</summary>
 

@@ -108,8 +108,8 @@ As of Dec 26, 8:21 AM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 not made
 
-- **Final full test before build 34** — needs you · DRIVELOG · MAC · Lead<br>PC full run passed on 3fbfd06, apart from 4 known Python failures. Mac (their report, unverified by PC): Swift suites pass on 590c4fb; 4 journeys fail. Fix b159d3b typechecks, journeys not rerun. Waiting on the wired adapter being unplugged
 - **Build 34 to iPhone and Mac** — waiting on DRIVELOG · MAC · Lead · DRIVELOG · MAC · Lead<br>Owner says the adapter is unplugged. Mac to confirm, then run journeys 01/05/09/10 on b159d3b. Build 34 not installed
+- **Final full test before build 34** — waiting on DRIVELOG · MAC · Lead · DRIVELOG · MAC · Lead<br>Owner says the adapter is unplugged. Mac to confirm, then run journeys 01/05/09/10 on b159d3b. Build 34 not installed
 - **Build 34 journey failures: four tests** — waiting on DRIVELOG · MAC · Lead · DRIVELOG · MAC · Lead<br>Owner says the adapter is unplugged. Mac to confirm, then run journeys 01/05/09/10 on b159d3b. Build 34 not installed
 - **Stricter parked check: Car > Modules and module sweep** — waiting on DRIVELOG · PC · Lead · DRIVELOG · PC · Lead<br>On claude/fg-parked 77f76ee: PC affected tests pass; typechecks on the Mac (their report). Merge after build 34 is installed. Not tried on a car
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet

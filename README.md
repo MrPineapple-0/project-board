@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 5:55 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 5:56 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -196,7 +196,7 @@ As of Dec 26, 5:55 PM. Made by `board.py`; do not edit this page.
 - **Incident: Mac app reached the car during a screen check (Dec 26)** — working · DRIVELOG · MAC · Lead<br>Owner answered: 'Only after tap'. Fix tracked as its own next-build row. No Mac app runs near the car until it is fixed
 - **Next build: add the signals confirmed on the car (gauges, logs, tuner preset)** — working · DRIVELOG · PC · Lead<br>Reviewed and fixed (328a830). Mac typecheck asked. On the phone it applies after a Car check run in the app
 - **Next build: show the relative pedal (0 at rest) instead of the raw pedal reading** — working · DRIVELOG · PC · Lead<br>Written and reviewed (38368b7): calculated 0-at-rest value. Mac typecheck asked
-- **Next build: fixes from today's drive (slow boost sampling, raw names, fuel rail warnings)** — working · DRIVELOG · PC · Lead<br>Written (79bc8ea). Second review running; it also combines all next-build branches for one Mac typecheck
+- **Next build: fixes from today's drive (slow boost sampling, raw names, fuel rail warnings)** — working · DRIVELOG · PC · Lead<br>Reviewed; all next-build work combined (bac2890). Mac typecheck asked, then merge
 - **One current next-build list (in, out or already fixed), with stale docs corrected** — working · DRIVELOG · PC · Lead<br>Written (712ac9a); merges with the other next-build work. Items marked OUT need the owner's decision
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>Waits for the final version. Journey 18 is fixed; head is 624f8ea. Still open: owner choices on verification

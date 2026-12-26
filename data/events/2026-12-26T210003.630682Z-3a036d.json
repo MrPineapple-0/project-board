@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T21:00:03.630682Z", "by": "CIC PC lead", "task": "Parked cable gear test", "owner": null, "state": "done", "note": "P, N, R, D read with cluster confirmed, no warnings. Candidate selector value found; needs a second pass before final. Gears above 1st not covered", "req": null, "on": null}

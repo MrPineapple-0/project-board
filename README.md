@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:35 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:36 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -204,6 +204,7 @@ As of Dec 26, 6:35 PM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 on the iPhone, not tried on a car
 
+- **Older leftover: cause of one gearbox sweep error on the Mac bench tool unknown** — blocked on a car session · DRIVELOG · PC · Lead<br>Cannot be found without the car. Bench tool only, not the app; not in build 35<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Cable-bench temporary-list readings: test first, then decide merge** — needs you · DRIVELOG · PC · Lead<br>No car test is worth running: it would stop before writing and the read-only check already reads the same values. Needs your choice: leave unmerged (recommended), or keep working on it<br>Must: Owner says merge or leave; checked by PC lead. Blocker: owner
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo<br>Must: Log and capture exist and channels are compared; checked by PC lead. Blocker: car visit and owner
 - **Build 35 to iPhone (after the next-build merges)** — waiting on PC merges of the next-build work · DRIVELOG · MAC · Lead<br>Owner's words as relayed by the Mac lead: 'add the signals and push to app'. Not said to the PC session directly. No build or CI run yet; Mac app stays closed with a car cable in until tap-to-connect is merged<br>Must: Installed build opens on the phone, checked by the owner. Blocker: merges, journeys
@@ -224,7 +225,6 @@ As of Dec 26, 6:35 PM. Made by `board.py`; do not edit this page.
 - **Older leftover: wording (other makes show BMW text; two different 'self tests')** — working · DRIVELOG · PC · Lead<br>IN next build (Oversight, deciding on the owner's delegation). PC worker on claude/fg-leftovers. ETA 22:00, then review and typecheck<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
-- **Older leftover: cause of one gearbox sweep error on the Mac bench tool unknown** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. Bench tool only, not the app<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 
 <details><summary>62 done or cancelled</summary>
 

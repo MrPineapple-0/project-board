@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:12 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:13 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -206,7 +206,7 @@ As of Dec 26, 6:12 PM. Made by `board.py`; do not edit this page.
 - **Next build: show the relative pedal (0 at rest) instead of the raw pedal reading** — working · DRIVELOG · PC · Lead<br>Written and reviewed (38368b7): calculated 0-at-rest value. Mac typecheck asked<br>Must: Tests and typecheck pass and the phone shows 0 with foot off; owner check. ETA: merge today
 - **Next build: fixes from today's drive (slow boost sampling, raw names, fuel rail warnings)** — working · DRIVELOG · PC · Lead<br>Reviewed; all next-build work combined (bac2890). Mac typecheck asked, then merge<br>Must: Next drive log samples boost about once a second and names no raw codes; PC lead. ETA: merge today
 - **One current next-build list (in, out or already fixed), with stale docs corrected** — working · DRIVELOG · PC · Lead<br>Written (712ac9a); merges with the other next-build work. Items marked OUT need the owner's decision<br>Must: Document matches the board after the merges; PC lead. ETA: today
-- **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
+- **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Reviews done. Not in the next build: older behaviour, and the Watch part needs the unit setting sent to it. Start after the next build unless the owner wants it in
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build
 - **Older leftover: permission screen moves on while the location prompt is up** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. From Dec 23 test. Needs the phone; not rechecked<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead

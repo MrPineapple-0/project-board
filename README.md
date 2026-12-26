@@ -17,7 +17,6 @@ As of Dec 25, 11:52 PM. Made by `board.py`; do not edit this page.
 - **Before any CIC install: decide what to defer and accept there is no recovery if it will not start**<br>Asked only when the install is close; nothing to decide yet
 - **Say yes or no to the probe stick (needed to confirm engine readings)**<br>It sends read requests to the car, held under D38. Asked after visit 1; nothing to do yet
 - **Before any CIC install: have a proper power supply and save a BimmerCode coding backup**<br>BimmerCode restores settings only; it does not revive a CIC that will not start
-- **Jeep USB box test: auto mode blocked the build. Decide whether it is still wanted (it needs you to run the build and give a USB stick that gets erased)**<br>Block reason: Undermining Oversight. Not routed around. See JEEP PC USB box session
 
 ## CIC Deck — install NO-GO
 
@@ -131,7 +130,7 @@ As of Dec 25, 11:52 PM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>16 closed items you were asked for</summary>
+<details><summary>17 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -149,5 +148,6 @@ As of Dec 25, 11:52 PM. Made by `board.py`; do not edit this page.
 - **Drive Log: decide the documentation rule and the public BMW data**<br>Documentation rule decided (commit 'Document once per work package'); the BMW data part is its own item now
 - **Context compaction needed: this session is at 82% context, owner's rule compacts at 70%. The lead session cannot trigger it itself - needs the owner to do it from the app**<br>Replaced by the clearer item: type /compact in the Jeep lead and Drive Log lead sessions
 - **Jeep: is published evidence enough on whether iPhone video refers back to older pictures?**<br>Owner: "spend minimal effort on 1 if its seems not worth go with 2" (1 = try recording on the Mac, 2 = accept published evidence). Passed to Jeep lead
+- **Jeep USB box test: auto mode blocked the build. Decide whether it is still wanted (it needs you to run the build and give a USB stick that gets erased)**<br>Jeep lead: wireless/live-boot plan abandoned
 
 </details>

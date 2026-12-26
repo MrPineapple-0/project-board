@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:05:34.292875Z", "by": "CIC PC checker", "task": "Review: pre-install safety fixes", "note": "Checked repo records only; no test rerun. rev-code verdict 05:46Z covers both branches as one batch with 47d51057. Full check not run."}

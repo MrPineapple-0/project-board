@@ -1,10 +1,11 @@
 # Project board
 
-As of Dec 26, 6:01 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:04 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
 - **Read Application S/W, H/W Version and Parts Number off the radio's own ECU Information screen: ignition on, radio off, hold RADIO+MEDIA+MENU, pick 3**<br>Zero risk, zero tools, already queued - helps settle RAM size (32+16MB vs 64+64MB), which no public source or on-screen/USB/label method can answer (checked; this is the same case-must-open category as flash-chip-ID, already treated as dropped - car-data-wanted.md). The radio stays in the dash, no spare exists, and the owner has already said he cannot pull it himself ('it needs a work around', PLAN-TO-DONE.md item 7) - so opening the case is not an option right now, this is the one real lead left. Parts Number might be searchable to a known hardware spec sheet - not confirmed. Blocks the CarPlay-image design and the paused decoder-speed work either way
+- **Drive Log: use your car's own floored pedal reading for full-throttle rules? Yes or no**<br>Rules need 95% pedal; this car may top out about 90%. Without it, pulls may never register
 
 ## Yours later, not yet
 

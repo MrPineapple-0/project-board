@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T19:30:39.037692Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: small-window screen problems (bars covering content, overlap, demo date)", "owner": null, "state": "working", "note": "Fix pushed (6daf4de), not yet compiled for the app. Second review and Mac check running.", "req": null, "on": null}

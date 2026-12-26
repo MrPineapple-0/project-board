@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:07:05.164702Z", "by": "CIC PC checker", "task": "Same cut-short risk in the standalone framework stick", "note": "Checked repo records only; no test rerun. PC review verdict on e5ff2577; in v9 build. Host only; full check not run."}

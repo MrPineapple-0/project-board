@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T20:07:29.894809Z", "by": "CIC PC lead", "task": "Post two missing stick safety review reports", "owner": null, "state": "done", "note": "Both in git (Mac one 0bfe2c1e). Both cover version 8; version 9 changes were reviewed piece by piece, no whole-stick re-review", "req": null, "on": null}

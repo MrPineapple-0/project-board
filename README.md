@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:45 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:46 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -198,7 +198,7 @@ As of Dec 26, 6:45 PM. Made by `board.py`; do not edit this page.
 - **Task B: main app's own SetLoadingInfo** — done, unchecked · Loader + Update-map<br>Duplicate of 'Audit B' row - consolidating there, with your finding folded in. See that row
 - **Review: Boot Info power-cut fix, version 8** — done, unchecked · Review<br>Duplicate of 'Boot blank-backup fix' row - consolidating there. Folded in: review has started reading the code and testing with its own method, emulator only, not yet a verdict<br>Must: Four criteria from log 0812 checked; Code read line by line; New stick checker rule checked
 - **Move dongle code off the USB debug texts** — done, unchecked · Review (queued after v10, ~14:10-14:25)<br>Reviewed: the move and the label-retry fix are both accepted for emulator use. One low point before any bench test: wait longer for the label (4 s instead of 1 s). Review log 20261226-1416
-- **loadmod_rhb.lst / loadmod_rhb_apl.lst enforcement test** — done, unchecked · Done<br>Reviewed and accepted (log 20261226-1318 + 1347 addendum): make_stick.py never builds a stick with a wrong or extra list file. media_check.py now accepts only version 10 (reviewed, 233+32 cases pass), refuses stock and versions 2/3/8/9. No stick approved yet - no program pair is approved. One harmless LOW left open (an unusual letter in a filename errors cleanly, nothing written)
+- **loadmod_rhb.lst / loadmod_rhb_apl.lst enforcement test** — done, unchecked · Update-map + Review<br>Reviewed and accepted (log 20261226-1318 + 1347 addendum): make_stick.py never builds a stick with a wrong or extra list file. media_check.py now accepts only version 10 (reviewed, 233+32 cases pass), refuses stock and versions 2/3/8/9. No stick approved yet - no program pair is approved. One harmless LOW left open (an unusual letter in a filename errors cleanly, nothing written)
 - **Fake-dongle frames shown on the radio screen (T10)** — done, unchecked · Done<br>Met, NOT reviewed: 0 of 93600 pixels differ, rerun on current source matches the Dec 25 original (log 20261226-1402, commit d8f685d). Raw test pixels in a separate DO-NOT-FLASH set, no camera yield - this is a test artifact, not something that ships
 - **No-dongle plan: direct-to-radio wired CarPlay** — done, unchecked · merged<br>Duplicate of 'No-dongle route (wired CarPlay, phone cabled direct)' - same task, consolidating there. See that row: both compliance items are resolved, this is now the main line
 - **Emulator flash-layout bug (0x7F0000/0x800000)** — done, unchecked · Fixed 307385c; confirmed<br>Older version 10 power-cut results checked against the corrected emulator on seven cases: unaffected. Not rerun in full. Emulator only

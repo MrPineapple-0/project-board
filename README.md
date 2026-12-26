@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 1:15 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:17 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -146,7 +146,7 @@ As of Dec 26, 1:15 PM. Made by `board.py`; do not edit this page.
 - **Next build: full journey run** — waiting on the owner · DRIVELOG · MAC · Lead<br>Car visit not done as far as known. Mac bench tool built and rehearsed on the fake car. Rerun of the one failed journey still waits; it will come with the next full run
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: parked checks and small PC fixes (merged); log verification and unverified marks (building); one journey run on the final version. NOT IN: car checks, cable-bench command, friend build. No build or CI run until the owner asks
 - **Next build: journey tests as one run on the final version** — working · DRIVELOG · MAC · Lead<br>Full run on 3c6b70c (Mac report): 36 pass, 5 with known gaps, 1 fail (journey 18, the module scan demo). Rerun of 18 only, after the 11:00 car visit
-- **Next build: verify readings from drive logs** — working · DRIVELOG · PC · Lead<br>Built (917f4a4), full PC tests pass. Second review running; then Mac typecheck. Old trips can't verify readings: needs a new drive on the next build. Not tried on a car
+- **Next build: verify readings from drive logs** — working · DRIVELOG · PC · Lead<br>Second review found defects, fixed in 769b902 but not yet built or tested: test runs on hold while PC disk use is checked. Then Mac typecheck. Needs a new drive on the next build
 - **Next build: unverified mark in saved trips and exports** — working · DRIVELOG · PC · Lead<br>Built (917f4a4), full PC tests pass. Second review running; then Mac typecheck. Old trips can't verify readings: needs a new drive on the next build. Not tried on a car
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked

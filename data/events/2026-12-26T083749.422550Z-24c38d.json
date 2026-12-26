@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T08:37:49.422550Z", "by": "JEEP review", "task": "Review: rewritten stick checker and Boot Info writer", "owner": "JEEP review", "state": "working", "note": "Reviewing.", "req": ["wrong sticks refused", "what triggers the other Boot Info writer"], "on": null}

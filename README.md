@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:06 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:07 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -61,7 +61,7 @@ As of Dec 26, 2:06 PM. Made by `board.py`; do not edit this page.
 - **Shortened install script can leave a lock** — done · PC agent script-guard<br>Reviewed, in v9; host tests only; one full check at the freeze<br>Checked by CIC PC checker: Checked repo records only; no test rerun. PC review verdict on 0e2df88b and e5ff2577; both in v9 build. Host only; full check not run
 - **Review: signal labels** — done · PC reviewer agent<br>Mergeable, no blocker (044fe1ff); two older minor findings<br>Must: Unconfirmed signals never look confirmed<br>Checked by CIC PC checker: Checked repo records only; no test rerun. PC reviewer verdict on e74dbfeb: mergeable, star and trusted checks catch removal. Two older minor findings (HUD qualifier, collector test) noted there
 - **Review: merged version and script fix** — done · PC reviewer agent<br>Passed; candidate is 9f0872c4<br>Must: Verdict on both; cicread errors explained<br>Checked by CIC PC checker: Checked repo records only; no test rerun. Verdicts on 59d446a2 (test-only must-fix, fixed in 9f0872c4) and 0e2df88b; cicread errors explained as test environment. Full check not run
-- **Same cut-short risk in the standalone framework stick** — done, unchecked · PC agent cfw-stick<br>Reviewed, in v9; host tests only; one full check at the freeze
+- **Same cut-short risk in the standalone framework stick** — done · PC agent cfw-stick<br>Reviewed, in v9; host tests only; one full check at the freeze<br>Checked by CIC PC checker: Checked repo records only; no test rerun. PC review verdict on e5ff2577; in v9 build. Host only; full check not run
 - **Review: framework stick script guard** — done, unchecked · PC reviewer agent<br>Mergeable, no blocker (26f2809a)<br>Must: Verdict on e5ff2577
 - **Same cut-short risk in restore and removal scripts** — done, unchecked · PC reviewer agent<br>Reviewed, in v9; host tests only; one full check at the freeze<br>Must: Cut copies run nothing; reviewed
 - **Simulator repeat on merged version** — done, unchecked · PC agent sim-final<br>Every case run recovered on 0ea1908c (7e86a6e6); simulator only; repeat if code changes at freeze<br>Must: Cuts 1097-1104 and the lock cases recover on 0ea1908c

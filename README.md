@@ -21,7 +21,7 @@ As of Dec 26, 2:00 PM. Made by `board.py`; do not edit this page.
 - **Gear reading** — needs you · CIC PC lead<br>Needs your cable test first<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>Candidate 0ea1908c (+ v9 wait text); the one full check runs on the frozen version<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
-- **Visit 1: run the new rehearsal stick in the car and take HUD photos** — needs you · owner<br>Version 9 is written and ejected. Car at 11:00 ET. DONE can take up to 55 min
+- **Visit 1: run the new rehearsal stick in the car and take HUD photos** — needs you · owner<br>Version 9 is written and ejected, not run. Visit not done yet, no new time. DONE can take up to 55 min
 - **Car capture list for CIC and Drive Log** — needs you · Owner at car; CIC Mac support runs<br>READY. Before leaving: plug the Ethernet adapter into the Mac so it can be checked. Not all signals can be confirmed parked
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results

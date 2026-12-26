@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T06:30:57.882193Z", "by": "CIC PC lead", "task": "Shortened install script can leave a lock", "owner": "CIC PC lead", "state": "todo", "note": "Fix copie_scr.sh after the integration; then rev-code", "req": null, "on": null}

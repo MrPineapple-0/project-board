@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 7:59 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:00 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -76,6 +76,7 @@ As of Dec 26, 7:59 AM. Made by `board.py`; do not edit this page.
 - **Review: assembled SLOADER image with chk2** — waiting on hardware (chk2.s source review, review can't check its own code) · JEEP review<br>Finding 1 and 3 both closed by review's own direct tests. Loader independently reconfirmed finding 3 with a second, different test method and found the normal update path never writes SLOADER at all. chk2.s source itself still needs a reader other than its author - assigned to hardware<br>Must: every byte that differs from stock is explained; build process checked and reproduced; final full run checked against its raw logs
 - **Build a USB mass-storage device model for the emulator (unblocks proven-recovery exit-checklist items 1-4)** — working · Loader<br>Formal 6:00 cutoff stands: NOT DONE for the verdict. Late addendum 06:22: the gap is no longer stuck - with the device model in place, Map Update genuinely triggers and real USB enumeration happens (reset, descriptors, address, configuration); the run ran out of instruction budget before reaching the bulk/SCSI transfer that would prove recovery. Loader extended the budget, waiting on result. Not a reversal, just not a dead end
 - **Test: can our own install's power cut create the real Boot Info trigger (main entry 4 bad + backup blank)?** — working · Review<br>New task, assigned 2026-12-26 per oversight's follow-up to the 5-question answer. SetLoadingInfo writes copy 0 then copy 1 in sequence; test whether a power cut during our own planned install's copy-1 write can leave the backup blank while main's entry 4 is also bad at that same moment - the exact combined condition from Q2 where stock repair does real harm. Partial/targeted test only, emulator only, no flash, no car action
+- **Review: can a power cut in our install blank the backup while entry 4 is bad** — working · JEEP review<br>Targeted emulator test of every Boot Info write in the planned install. No flash, no car<br>Must: Every table write in the planned install traced and checked for the combined condition; Result logged for the lead
 
 <details><summary>22 done or cancelled</summary>
 

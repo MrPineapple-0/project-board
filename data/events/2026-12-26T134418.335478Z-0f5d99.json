@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T13:44:18.335478Z", "by": "Jeep lead", "task": "Audit D: does a refused stick leave update requested set - is there an exit", "owner": "Review", "state": "working", "note": "A refused stick currently leaves the radio in update mode per update-start.md. Show the actual exit path, or confirm there is none.", "req": null, "on": null}

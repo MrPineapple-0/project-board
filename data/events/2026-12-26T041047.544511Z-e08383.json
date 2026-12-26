@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T04:10:47.544511Z", "by": "CIC PC lead", "task": "Fix permanent lock after a cut update or removal", "owner": null, "state": "waiting", "note": "47d51057 passed rev-code; mergeable once the one full check passes on the final version. Not a yes for install, stick or car. Simulator repeat still needed", "req": null, "on": "the freeze"}

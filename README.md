@@ -208,7 +208,6 @@ As of Dec 26, 6:07 PM. Made by `board.py`; do not edit this page.
 - **Next build: fixes from today's drive (slow boost sampling, raw names, fuel rail warnings)** — working · DRIVELOG · PC · Lead<br>Reviewed; all next-build work combined (bac2890). Mac typecheck asked, then merge
 - **One current next-build list (in, out or already fixed), with stale docs corrected** — working · DRIVELOG · PC · Lead<br>Written (712ac9a); merges with the other next-build work. Items marked OUT need the owner's decision
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
-- **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>Waits for the final version. Journey 18 is fixed; head is 624f8ea. Still open: owner choices on verification
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Reviews done. Not in the next build: older behaviour, and the Watch part needs the unit setting sent to it. Start after the next build unless the owner wants it in
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build
 - **Older leftover: permission screen moves on while the location prompt is up** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. From Dec 23 test. Needs the phone; not rechecked<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
@@ -218,7 +217,7 @@ As of Dec 26, 6:07 PM. Made by `board.py`; do not edit this page.
 - **Older leftover: wording (other makes show BMW text; two different 'self tests')** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. From handoff notes; not rechecked<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Older leftover: cause of one gearbox sweep error on the Mac bench tool unknown** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. Bench tool only, not the app<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 
-<details><summary>60 done or cancelled</summary>
+<details><summary>61 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -280,6 +279,7 @@ As of Dec 26, 6:07 PM. Made by `board.py`; do not edit this page.
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
 - **Next build list (not a build request)** — cancelled · DRIVELOG · PC · Lead<br>Duplicate. Kept in the row 'One current next-build list'
+- **Next build: journey tests as one run on the final version** — cancelled · DRIVELOG · MAC · Lead<br>Duplicate. Kept in the row 'Next build: full journey run'
 
 </details>
 

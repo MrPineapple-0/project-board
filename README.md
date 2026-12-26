@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 8:45 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:46 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -88,6 +88,7 @@ As of Dec 26, 8:45 AM. Made by `board.py`; do not edit this page.
 - **Audit B: does MAIN program's own SetLoadingInfo (0x1998B332) have the same hole** — working · Loader<br>Separate copy of SetLoadingInfo in the normal-running application, not yet independently traced. Does the combined fix (step 1-2 above) need to cover it too?
 - **Audit D: does a refused stick leave update requested set - is there an exit** — working · Review<br>A refused stick currently leaves the radio in update mode per update-start.md. Show the actual exit path, or confirm there is none
 - **Audit E: emulator fail/cut flash ops, real Boot Info layout, 32+16MB RAM case** — working · Loader<br>Then state plainly what an end-to-end install test still cannot show, even with all of this
+- **Review: way out of update mode after a refused stick** — working · JEEP review<br>Task D. Tracing the exit path, emulator and code only<br>Must: Show the exit path, or show there is none
 
 <details><summary>30 done or cancelled</summary>
 

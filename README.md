@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:05 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:06 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -55,7 +55,7 @@ As of Dec 26, 2:05 PM. Made by `board.py`; do not edit this page.
 - **Review: preinstall-guards 46c6206c and preinstall-disk a1235d56** — done · rev-code (Mac)<br>Both mergeable, in one step with install-lock 47d51057. Hashes and fscheck rebuilt and equal (req 1 met). Guards work, 13 of 13 broken versions noticed (req 2 met). Merge tried here, two merged hashes given (req 3 met). Verdict in docs/lead/chat/rev-code.md (req 4 met). Before the full check: fix the test test_retry_gate, broken since fc6185d8. Not run: full check, full mksh, car<br>Must: New hashes and fscheck rebuilt by the reviewer; Guards work and broken versions are noticed; The three waiting branches checked for how they merge; Verdict posted with what was not run<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code log meets all four points. Full check and car not run
 - **CIC disk file system check for pre-install fixes** — done · CIC Mac support<br>QNX6 on all five disk mounts; chkqnx6fs and chkfsys are in the flash copy. Not verified on the running system or whether a read-only check exists. Posted e2f20334<br>Checked by CIC PC checker: Checked repo records only; no test rerun. Posted in the Mac log (e2f20334). Private files not re-read by me. Read-only check mode and running-system behaviour not verified; car disk check stays NO-GO
 - **Damaged stick files and old app on new CFW** — done, unchecked · PC agent stick-damage<br>0245e24c, host only: pinned files refused; script truncation gap found; CIC load not shown<br>Must: Real check refuses damaged files; old app behaviour known or stated unknown
-- **Install-day checklist and car-dependent slots** — done, unchecked · PC agent install-prep<br>INSTALL-DAY.md ff36b3fa (NO-GO); gear slot already in the app; recheck after integration<br>Must: Checklist with restore steps; car-dependent items off with TODO
+- **Install-day checklist and car-dependent slots** — done · PC agent install-prep<br>INSTALL-DAY.md ff36b3fa (NO-GO); gear slot already in the app; recheck after integration<br>Must: Checklist with restore steps; car-dependent items off with TODO<br>Checked by CIC PC checker: Checked repo records only; no test rerun. INSTALL-DAY.md has restore steps and car-dependent TODOs, rechecked against 0ea1908c. Install still NO-GO
 - **Integrate lock fix and safety fixes (work/goal/next)** — done, unchecked · PC agent integrate<br>Reviewed, in v9; host tests only; one full check at the freeze<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
 - **Review: finding-b 2466e7a7** — done, unchecked · rev-code (Mac)<br>Mergeable with the other three (2672304d)<br>Must: Only our own leftover files can be removed; Recovery works when cut again, broken versions are noticed; Hashes and LOCK_COMMIT checked; Verdict posted with what was not run
 - **Shortened install script can leave a lock** — done, unchecked · PC agent script-guard<br>Reviewed, in v9; host tests only; one full check at the freeze

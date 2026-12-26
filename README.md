@@ -30,7 +30,7 @@ As of Dec 26, 4:00 AM. Made by `board.py`; do not edit this page.
 - **Leftover old profile files after a cut update** — waiting on the freeze · PC agent finding-b<br>2466e7a7 passed rev-code; closed on host tests; simulator repeat of cuts 1097-1104 still needed
 - **Integrate lock fix and safety fixes (work/goal/next)** — waiting on the freeze · PC agent integrate<br>9f0872c4: reviewed, all fixes in; full check and simulator repeat not run<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
 - **Shortened install script can leave a lock** — waiting on the freeze · PC agent script-guard<br>Fixed and reviewed; in 9f0872c4; host tests only
-- **Same cut-short risk in the standalone framework stick** — waiting on PC review · PC agent cfw-stick<br>Fix pushed e5ff2577; host tests only
+- **Same cut-short risk in the standalone framework stick** — waiting on the freeze · PC agent cfw-stick<br>In work/goal/next e5ff2577; host tests only
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 

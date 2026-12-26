@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 12:39 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 12:43 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -64,7 +64,7 @@ As of Dec 26, 12:39 AM. Made by `board.py`; do not edit this page.
 ## Jeep 430N — flash NO-GO
 
 - **Boot blank-backup fix** — waiting on review · Loader<br>Build confirmed: flashable SLOADER.mbi, 604816 bytes (matches stock size), checksum idempotent, 10/10 scenarios identical to every earlier pass. Hash: sha256 edb38c73... Sent to review for the actual assembled image. Power-cut regression resuming, last priority, open if unfinished by 6:30am<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
-- **Review: assembled SLOADER image with chk2** — waiting on Loader (image and final run) · JEEP review<br>Checker ready and tested. I wrote chk2.s, so my verdict covers the image and build only; Loader is the reviewer of the code itself<br>Must: every byte that differs from stock is explained; build process checked and reproduced; final full run checked against its raw logs
+- **Review: assembled SLOADER image with chk2** — waiting on Loader (fresh run of the 10 cases) · JEEP review<br>Image and build are right: only the fix differs from stock. But no new full run is on disk, installing this image was never tested, and the approved gate forbids rewriting the loader. Not a flash candidate. Log 20261226-0043<br>Must: every byte that differs from stock is explained; build process checked and reproduced; final full run checked against its raw logs
 - **Re-review: CarPlay screen guard fixes** — waiting on Radio USB (checks at priority 28) · JEEP review<br>First look at commit cf91a36: camera yield holds on the PC model. One small gap left, a very quick replug can show the old picture; told Radio USB<br>Must: my three findings from log 20261225-2336 checked as fixed; real reverse message tested with normal and stuck decoder
 - **Sound/call hooks in dg_task and CarPlay screen plane with rear-camera yield** — working · Radio USB<br>Resumed after usage reset: repeating checks at decoder priority 28, plus picture timing; then back to Review<br>Must: dg_task calls au_write on AudioData, au_poll at least every 100 ms (also while a picture decodes), au_stop on unplug, error and exit; Viewer polls the rear-camera state (0x1C29F80C, 7 = active) and yields the screen whenever the camera is active
 - **Sound/call hooks and CarPlay screen plane with rear-camera yield** — working · Radio USB<br>Resumed 12:30am - repeating camera-guard checks at new priority (silence/reset, decoder error 9, cache evictions, settings-only msg, decoder-off) plus timing impact measurement, then back to review. Track 3 (CarPlay feature set) - correctly not reaching GO tonight regardless of RAM/bus-width/reference-picture unknowns

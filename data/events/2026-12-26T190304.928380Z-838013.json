@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:03:04.928380Z", "by": "CIC PC checker", "task": "Simulator repeat", "note": "Checked repo records only; no test rerun. Report sim-repeat-01570c8e.md exists (89138df0). It says M1 not closed; sampled, simulator only."}

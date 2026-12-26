@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:09 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:10 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -33,7 +33,7 @@ As of Dec 26, 6:09 PM. Made by `board.py`; do not edit this page.
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Cannot start: needs the car gear reading first, then a Mac build
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Cannot land before freeze: it is on the main branch, which gets no unreviewed merge
 - **Phase 1: probe stick so the unit reads rpm, coolant, gear itself** — to do · CIC PC lead<br>Blocker: owner's yes to read requests (held) and the Mac build<br>Must: Proof: probe file built, tested and reviewed by rev-code; on the car the unit itself reports rpm, coolant and gear or names what failed. Runs only on the owner's yes for that file; lead checks the result
-- **Phase 2: parked visit, second gear pass and probe** — to do · CIC Mac support<br>After phase 1; you do the visit
+- **Phase 2: parked visit, second gear pass and probe** — to do · CIC Mac support<br>Blocker: Phase 1, then the owner's visit. No date<br>Must: Proof: second P, R, N, D pass matches the first with the cluster filmed, and the probe report is saved. CIC PC lead checks the captures
 - **Phase 3: car pack, freeze, checks, install files** — to do · CIC PC lead<br>After phase 2
 - **Phase 4: install visit** — to do · CIC PC lead<br>Backup, rehearsal, install, factory checks; your yes per file
 - **Phase 5: HUD test and drive checks of speed, boost, gear** — to do · CIC PC lead<br>After install; features switch on only after this

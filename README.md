@@ -144,12 +144,12 @@ As of Dec 26, 10:16 AM. Made by `board.py`; do not edit this page.
 - **Next build: cable preview failure can replace an earlier drive failure card** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: service values read cancels when scrolled away** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: support matrix still describes build 33** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
+- **Next build: journey tests as one run on the final version** — working · DRIVELOG · MAC · Lead<br>Requested from the Mac lead on 3c6b70c
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>NOT a gate for the next build: offered, not run. Mac only; when the owner asks
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Each position and the pedal released and floored recorded
 - **Cable-bench temporary-list readings: test first, then decide merge** — to do · DRIVELOG · PC · Lead<br>NOT in next build. Fixes on 91fac54 passed a fresh review. Do NOT take to this car: it would stop before writing, and the read-only check already reads the same five values. One minor record-decoding bug left open. Recommendation: leave unmerged
-- **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>IN next build. Mac only; after the PC fixes merge. Only failed journeys were rerun for build 34, and journey 10 has a known gap
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Found by the units worker. NOT yet in next build: decide after the combined review
 
 <details><summary>45 done or cancelled</summary>

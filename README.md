@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 1:02 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:04 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -30,6 +30,7 @@ As of Dec 26, 1:02 AM. Made by `board.py`; do not edit this page.
 - **Leftover old profile files after a cut update** — waiting on rev-code · PC agent finding-b<br>2466e7a7: fixed for the stick install; host tests only; CFW stick can still leave one
 - **Damaged stick files and old app on new CFW** — working · PC agent stick-damage<br>Must: Real check refuses damaged files; old app behaviour known or stated unknown
 - **Integrate lock fix and safety fixes (work/goal/next)** — working · PC agent integrate<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
+- **Review: finding-b 2466e7a7** — working · rev-code (Mac)<br>Reading the change now<br>Must: Only our own leftover files can be removed; Recovery works when cut again, broken versions are noticed; Hashes and LOCK_COMMIT checked; Verdict posted with what was not run
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:42 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:43 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -98,7 +98,7 @@ As of Dec 26, 6:42 PM. Made by `board.py`; do not edit this page.
 - **Whole-stick review of version 9 before the car visit** — done, unchecked · PC reviewer agent<br>No must-fix; OK to plug in, parked. Source review only, stick file bytes not inspected (6cf12e0e)
 - **Fix the temporary-file check the car failed** — done, unchecked · PC agent tmp-verify<br>Fix done and reviewed; no blocker. Unit build and car proof come with the freeze and next stick; no date yet
 - **Phase 1: gear, HUD layout and performance page** — done, unchecked · PC agent app-signals<br>fe481ce7 reviewed mergeable, host tests only, not merged
-- **Fallback if the CIC will not start: prove the ISTA route or find repair or replacement** — done, unchecked · PC agent no-start-fallback<br>No proven recovery. Best fallback (inference): a used unit, programmed and coded, roughly 400 to 1100 dollars plus codes. Save vehicle order data, coding and codes first. docs/lead/NO-START-FALLBACK.md<br>Must: Proof: written fallback with sources, stating what is unproven; checked by a reviewer; owner accepts or rejects before install; Proof: a sourced write-up with a chosen route and what to save before install; lead and owner check. Actual recovery cannot be proven without a failure
+- **Fallback if the CIC will not start: prove the ISTA route or find repair or replacement** — done, unchecked · PC agent no-start-fallback<br>No proven recovery; best fallback (inference) used unit, programmed and coded; docs/lead/NO-START-FALLBACK.md<br>Must: Proof: written fallback with sources, stating what is unproven; checked by a reviewer; owner accepts or rejects before install; Proof: a sourced write-up with a chosen route and what to save before install; lead and owner check. Actual recovery cannot be proven without a failure
 - **HUD layout for gear, rpm, boost; speed is the factory readout** — done, unchecked · PC agent hud-signals<br>b85dfa0a reviewed mergeable, partial tests, being merged. HUD draws nothing until gear is confirmed; not on the car yet
 - **Gear check by offline replay of recorded captures** — done, unchecked · PC agent gear-replay<br>34 replies decoded; P, N, R, D match their labels. Gear stays unconfirmed: does not prove labels, repeatability, gears while moving or the unit's own read
 - **Trial run from RAM or stick, nothing written to flash: research** — done, unchecked · PC agent temp-trial<br>Partly possible: look-only screens from stick and RAM. Menu entry and HUD need flash. The unit copies the stick script to its own disk. docs/lead/TEMP-TRIAL.md

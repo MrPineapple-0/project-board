@@ -200,7 +200,6 @@ As of Dec 26, 6:07 PM. Made by `board.py`; do not edit this page.
 - **Build 35 to iPhone (after the next-build merges)** — waiting on PC merges of the next-build work · DRIVELOG · MAC · Lead<br>Owner's words as relayed by the Mac lead: 'add the signals and push to app'. Not said to the PC session directly. No build or CI run yet; Mac app stays closed with a car cable in until tap-to-connect is merged
 - **Next build: full-pedal pulls may never register on this car** — needs you · DRIVELOG · PC · Lead<br>Still open. About the pull rules (need 95%), not the pedal reading itself. Needs the owner's yes to use this car's floored value, then one floored reading
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — working · DRIVELOG · MAC · Lead<br>Full run Dec 26 read the whole list; no new confirmed readings, more answer with unknown meaning. Waiting on the PC's changes<br>Must: Tested on the simulated car; report has no VIN
-- **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: parked checks, small PC fixes, log verification and unverified marks (all merged); journey 18 explained; one full PC run and one journey run on the final version. NOT IN: car checks, cable-bench command, friend build. No build or CI run until the owner asks
 - **Next build: full journey run** — working · DRIVELOG · MAC · Lead<br>Tap-to-connect passed and merged. Checking new signals and pedal commits; journeys running, one to rerun. Build 35 waits for the remaining merges
 - **Next build: small-window screen problems (bars covering content, overlap, demo date)** — working · DRIVELOG · MAC · Lead<br>Car cable is out. Journeys and Mac screen check follow the current typechecks
 - **Incident: Mac app reached the car during a screen check (Dec 26)** — working · DRIVELOG · MAC · Lead<br>Owner answered: 'Only after tap'. Fix tracked as its own next-build row. No Mac app runs near the car until it is fixed
@@ -219,7 +218,7 @@ As of Dec 26, 6:07 PM. Made by `board.py`; do not edit this page.
 - **Older leftover: wording (other makes show BMW text; two different 'self tests')** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. From handoff notes; not rechecked<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Older leftover: cause of one gearbox sweep error on the Mac bench tool unknown** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. Bench tool only, not the app<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 
-<details><summary>59 done or cancelled</summary>
+<details><summary>60 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -280,6 +279,7 @@ As of Dec 26, 6:07 PM. Made by `board.py`; do not edit this page.
 - **Use today's car captures as offline replays (with CIC)** — done, unchecked · DRIVELOG · PC · Lead<br>Drive Log: all 3 complete recordings from today replay offline with no differences (Mac lead's report). CIC given location and format; its own use is on CIC's side
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
+- **Next build list (not a build request)** — cancelled · DRIVELOG · PC · Lead<br>Duplicate. Kept in the row 'One current next-build list'
 
 </details>
 

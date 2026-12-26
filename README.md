@@ -16,6 +16,7 @@ As of Dec 26, 6:04 PM. Made by `board.py`; do not edit this page.
 - **Second gear pass at the car, parked: P, R, N, D once more**<br>Confirms today's candidate value before it is made final. One tool connected at a time. No date; nothing to do until asked
 - **Drive Log: merge the cable-bench temporary-list readings, or leave unmerged?**<br>Recommended: leave unmerged. A car test would not be worth running
 - **Drive Log: tuner-channel car test (parked Car check, one normal log, a traffic capture)**<br>Confirms tuner channels on the car. Only at a car visit, with your yes
+- **Drive Log: choose any older items to put in the next build**<br>Demo button, one VIN rule for share buttons, hex addresses on screens, screen names, fixed units, and the older leftovers on the board
 
 ## CIC Deck — Car visit done: gear P N R D read. Stick install blocker fixed in code, not yet built or run on the car. Install stays NO-GO
 

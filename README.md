@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 1:52 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:55 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -143,6 +143,7 @@ As of Dec 26, 1:52 PM. Made by `board.py`; do not edit this page.
 
 - **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless chosen: Demo button on Drive after setup; red for BMW formula; one VIN rule for both share buttons; hex addresses on everyday screens; four names each for two screens. Not yet checked whether since settled
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo
+- **Next build: full journey run** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Scan demo walk now fails alone too. Sent to the PC to fix before the final full run
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: parked checks, small PC fixes, log verification and unverified marks (all merged); journey 18 explained; one full PC run and one journey run on the final version. NOT IN: car checks, cable-bench command, friend build. No build or CI run until the owner asks
 - **Next build: journey tests as one run on the final version** — working · DRIVELOG · MAC · Lead<br>Full run on 3c6b70c (Mac report): 36 pass, 5 with known gaps, 1 fail (journey 18, the module scan demo). Rerun of 18 only, after the 11:00 car visit
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
@@ -151,7 +152,6 @@ As of Dec 26, 1:52 PM. Made by `board.py`; do not edit this page.
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Each position and the pedal released and floored recorded
 - **Cable-bench temporary-list readings: test first, then decide merge** — to do · DRIVELOG · PC · Lead<br>NOT in next build. Fixes on 91fac54 passed a fresh review. Do NOT take to this car: it would stop before writing, and the read-only check already reads the same five values. One minor record-decoding bug left open. Recommendation: leave unmerged
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Found by the units worker. NOT yet in next build: decide after the combined review
-- **Next build: full journey run** — to do · DRIVELOG · MAC · Lead<br>After the final version is set (journey 18 explained, open choices settled)
 - **Next build: journey 18 (module scan demo) failed in the full run** — to do · DRIVELOG · MAC · Lead<br>Rerun of 18 alone not yet reported after the car visit. Asked the Mac lead for result or time at 13:50
 
 <details><summary>52 done or cancelled</summary>

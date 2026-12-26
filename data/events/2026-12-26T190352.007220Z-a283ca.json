@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:03:52.007220Z", "by": "CIC PC checker", "task": "Review: rehearsal stick 8d0a9c01", "note": "Checked repo records only; no test rerun. rev-code log on caaf6bfc: verdict, 49 of 49 with a pass, the 2 container skips named and run on Mac, not-run list present."}

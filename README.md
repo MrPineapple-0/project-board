@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 11:12 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 11:14 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -22,6 +22,7 @@ As of Dec 25, 11:12 PM. Made by `board.py`; do not edit this page.
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>rev-code: fc6185d8 mergeable once the one full check passes on the final version; not a yes for install, stick or car<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
 - **Fix permanent lock after a cut update or removal** — waiting on the freeze · PC agent install-lock<br>47d51057 passed rev-code; mergeable once the one full check passes on the final version. Not a yes for install, stick or car. Simulator repeat still needed<br>Must: the three lock cuts named in sim-repeat-01570c8e.md recover, with tests; reviewed by rev-code
+- **Pre-install fixes: file-system checks** — working · PC agent preinstall-disk<br>Must: No false pass; car disk checked read-only; reviewed by rev-code
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results

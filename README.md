@@ -142,7 +142,7 @@ As of Dec 26, 9:21 AM. Made by `board.py`; do not edit this page.
 - **Next build: service values read cancels when scrolled away** — working · DRIVELOG · PC · Lead<br>IN next build if confirmed. PC check and fix, started now
 - **Next build: support matrix still describes build 33** — working · DRIVELOG · PC · Lead<br>IN next build (document only). PC, started now
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
-- **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
+- **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Each position and the pedal released and floored recorded
 - **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>IN next build. Mac only; after the PC fixes merge. Only failed journeys were rerun for build 34, and journey 10 has a known gap

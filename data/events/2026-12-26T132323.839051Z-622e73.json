@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T13:23:23.839051Z", "by": "CIC · MAC · Support", "task": "Prepare rehearsal stick version 9", "owner": "CIC PC lead", "state": "waiting", "note": "Owner chose v9 before the stick run. PC lead names the commit, resets time limits, reviews; Mac builds the ZIP. Writing the stick needs a new yes.", "req": null, "on": "CIC PC lead"}

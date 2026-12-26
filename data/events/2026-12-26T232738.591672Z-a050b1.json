@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T23:27:38.591672Z", "by": "CIC PC lead", "task": "Recovery guide gaps REC-21 and REC-47 (read-only flash failure, stick pulled)", "owner": null, "state": null, "note": "Blocker: not started, due before the freeze. No ETA.", "req": ["Proof: installer test for each case and matching guide text; checked by rev-code"], "on": null}

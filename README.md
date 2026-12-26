@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 5:03 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 5:04 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -31,6 +31,7 @@ As of Dec 26, 5:03 PM. Made by `board.py`; do not edit this page.
 - **Phase 3: car pack, freeze, checks, install files** — to do · CIC PC lead<br>After phase 2
 - **Phase 4: install visit** — to do · CIC PC lead<br>Backup, rehearsal, install, factory checks; your yes per file
 - **Phase 5: HUD test and drive checks of speed, boost, gear** — to do · CIC PC lead<br>After install; features switch on only after this
+- **Installer and car-data support for the gear selector, and review follow-ups** — to do · CIC PC lead<br>Needed before any install package shows gear; next PC task
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>52 done or cancelled</summary>

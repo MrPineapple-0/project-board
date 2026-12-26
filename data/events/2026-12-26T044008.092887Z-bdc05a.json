@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T04:40:08.092887Z", "by": "CIC PC lead", "task": "Pre-install fixes: pass count, crash files, time limits", "owner": null, "state": "waiting", "note": "46c6206c pushed; partial tests; 1 installer test fails on base too; install-stick programs still have no time limit", "req": null, "on": "rev-code"}

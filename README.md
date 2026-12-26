@@ -87,7 +87,7 @@ As of Dec 25, 11:39 PM. Made by `board.py`; do not edit this page.
 ## Drive Log — F/G resumed; build 34 not made
 
 - **Build 34 to iPhone and Mac** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>On hold for the five survey items (PC lead: owner's words). Audit fixes may also be included. Needs the owner's yes to build
-- **Mac merge and full test of everything** — working · DRIVELOG · MAC · Lead<br>Full run: one Swift guard test failed; fix not pushed yet, its test is running. Journeys running: 16 passed, none failed so far<br>Must: Journey tests as one run
+- **Mac merge and full test of everything** — working · DRIVELOG · MAC · Lead<br>Reviewed survey work merged on the Mac (1601245), not pushed; its checks wait for the full run. Journeys: 39 passed, 1 failed (scan demo walk), to be rerun. Audit still running<br>Must: Journey tests as one run
 - **App audit: what else would enrich it (not generic)** — working · DRIVELOG · MAC · Lead<br>Running (Mac lead reports): Fable alias, exact version not selectable; extra-high, read-only. Then fix valid findings
 - **App audit and enrichment fixes (Fable)** — working · DRIVELOG · MAC · Lead<br>Owner approved audit and fix. Read-only audit running; nothing changed yet<br>Must: Each finding checked before it is changed; behaviour or goal changes go to the owner
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 10:14 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 10:15 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -142,6 +142,7 @@ As of Dec 26, 10:14 AM. Made by `board.py`; do not edit this page.
 - **Next build: units setting ignored in finding text** — waiting on DRIVELOG · MAC · Lead · DRIVELOG · PC · Lead<br>IN next build. claude/fg-batch2 b1471b3 passed combined review, PC tests pass. Waiting on a Mac typecheck, then merge
 - **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless chosen: Demo button on Drive after setup; red for BMW formula; one VIN rule for both share buttons; hex addresses on everyday screens; four names each for two screens. Not yet checked whether since settled
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo
+- **Unchecked BMW-formula readings are sent during drives: keep that?** — needs you · DRIVELOG · PC · Lead<br>Existing behaviour, found in review: readings from the downloaded BMW data, not checked on a car, are read while driving (curated default or when on a gauge). One handbook note says drives send no unverified reads
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: stricter parked check (merged 3c65ad6); four small PC fixes and the support matrix (rows starting 'Next build:'); one journey run on the final version. NOT IN: car checks (need the car and the owner), cable-bench command (Mac tool only), friend build (cancelled). No build or CI run until the owner asks
 - **Next build: cable preview failure can replace an earlier drive failure card** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: service values read cancels when scrolled away** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck

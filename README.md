@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 10:48 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 10:49 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -76,7 +76,6 @@ As of Dec 25, 10:48 PM. Made by `board.py`; do not edit this page.
 ## Drive Log — F/G resumed; build 34 not made
 
 - **Mac merge and full test of everything** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Car check screen pushed (98fbac9); second review running. Typecheck running here on a trial copy. Not merged<br>Must: Journey tests as one run
-- **Car check screen (parked only, with export)** — working · DRIVELOG · PC · Lead<br>Pushed claude/fg-carcheck 98fbac9; Mac reports typecheck and bench build pass. Second review running. Journeys not run, nothing on a car
 - **Build 34 to iPhone and Mac** — to do · DRIVELOG · MAC · Lead<br>After the full test, with the owner's yes. Last install is build 33
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
@@ -88,7 +87,7 @@ As of Dec 25, 10:48 PM. Made by `board.py`; do not edit this page.
 - **Survey 4: seen-on-a-car shown apart from owner-marked** — to do · DRIVELOG · PC · Lead<br>From the Mac lead as the owner's 'do all 5'. Shared DriveCore code; after Car check lands. No car run
 - **Survey 5: use installed BMW data automatically** — to do · DRIVELOG · PC · Lead<br>From the Mac lead as the owner's 'do all 5'. Shared DriveCore code; after Car check lands. No car run
 
-<details><summary>20 done or cancelled</summary>
+<details><summary>21 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done, unchecked · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car
 - **F/G 2: engine matching** — done, unchecked · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car
@@ -108,6 +107,7 @@ As of Dec 25, 10:48 PM. Made by `board.py`; do not edit this page.
 - **F/G 18: review of 11 to 17** — done, unchecked · DRIVELOG · PC · Lead<br>claude/fg-review2 be20f6c. 11, 12, 13, 17 passed; 15 needs one UI test line fixed (sent to Mac lead). No tests rerun; iOS not compiled<br>Must: Verdict per package
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged and pushed; Swift and bench tests, typecheck and a simulated run pass. Report has no VIN per tests. Not run on a car; not reviewed by a second session<br>Must: Tested on the simulated car; report has no VIN
 - **Engine and gearbox signal check on the owner's car** — done, unchecked · ENET read and signal discovery<br>One read-only round done; results in docs/mac-bench.md, merged. Values not checked against a second instrument
+- **Car check screen (parked only, with export)** — done, unchecked · DRIVELOG · PC · Lead<br>Passed second review: claude/fg-carcheck-review 1783085, sent to Mac to merge. Journeys not run, nothing on a car
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
 

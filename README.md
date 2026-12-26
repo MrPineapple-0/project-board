@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:33 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:34 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -181,7 +181,7 @@ As of Dec 26, 9:33 AM. Made by `board.py`; do not edit this page.
 - **Survey 5: use installed BMW data automatically** — done · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car<br>Checked by DriveLog PC checker: Checker: Commit 3be2ea7 and tests on the line. Note outdated: merged at 1601245. Bench command not built here. On f1511c2: PC swift test 1905 core and 100 reader, 1 skip each, 0 fail (stand-ins; 4 test files left out); tools Python 549, only the 2 known failures. iOS app not compiled here; not tried on a car
 - **App audit: what else would enrich it (not generic)** — done, unchecked · DRIVELOG · MAC · Lead<br>Done (Mac lead reports). Findings sent to PC; a second list waits for the owner to choose
 - **Survey 1-5: second review** — done · DRIVELOG · PC · Lead<br>Passed: c8770e5, 3 fixes. Affected tests only; 1 known failure the Mac's fix covers<br>Checked by DriveLog PC checker: Checker: c8770e5 with its review fixes is on the line; the full PC run now passes apart from the 2 known Python failures. On f1511c2: PC swift test 1905 core and 100 reader, 1 skip each, 0 fail (stand-ins; 4 test files left out); tools Python 549, only the 2 known failures. iOS app not compiled here; not tried on a car
-- **Survey 1-5: merge** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged 1601245; Mac reports Swift 1961/0 fail, typecheck, journeys 22 and 18 pass. Not tried on a car
+- **Survey 1-5: merge** — done · DRIVELOG · MAC · Lead<br>Merged 1601245; Mac reports Swift 1961/0 fail, typecheck, journeys 22 and 18 pass. Not tried on a car<br>Checked by DriveLog PC checker: Checker: 1601245 is on the line. Typecheck and journeys 22 and 18: Mac result not re-run. On f1511c2: PC swift test 1905 core and 100 reader, 1 skip each, 0 fail (stand-ins; 4 test files left out); tools Python 549, only the 2 known failures. iOS app not compiled here; not tried on a car
 - **Fix the valid audit findings** — done, unchecked · DRIVELOG · PC · Lead<br>Merged 3fbfd06 after review and Apple typecheck. Not tried on a car
 - **Final full test before build 34** — done, unchecked · DRIVELOG · MAC · Lead<br>PC full run passed on 3fbfd06 apart from 4 known Python failures. Mac reports the failed journeys now pass. Fix merged at 0713dd2
 - **App audit and enrichment fixes (Fable)** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged (3fbfd06) after the PC's second review and the Mac typecheck. Not tried on a car<br>Must: Each finding checked before it is changed; behaviour or goal changes go to the owner

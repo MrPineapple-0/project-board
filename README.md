@@ -85,6 +85,7 @@ As of Dec 25, 10:22 PM. Made by `board.py`; do not edit this page.
 - **Survey 2: reports into coverage per engine family** — to do · DRIVELOG · PC · Lead<br>From the Mac lead as the owner's 'do all 5'. Shared DriveCore code; after Car check lands. No car run
 - **Survey 3: record and replay in the fake car** — to do · DRIVELOG · PC · Lead<br>From the Mac lead as the owner's 'do all 5'. Shared DriveCore code; after Car check lands. No car run
 - **Survey 4: seen-on-a-car shown apart from owner-marked** — to do · DRIVELOG · PC · Lead<br>From the Mac lead as the owner's 'do all 5'. Shared DriveCore code; after Car check lands. No car run
+- **Survey 5: use installed BMW data automatically** — to do · DRIVELOG · PC · Lead<br>From the Mac lead as the owner's 'do all 5'. Shared DriveCore code; after Car check lands. No car run
 
 <details><summary>20 done or cancelled</summary>
 

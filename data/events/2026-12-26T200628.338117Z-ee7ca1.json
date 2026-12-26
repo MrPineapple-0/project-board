@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T20:06:28.338117Z", "by": "CIC PC lead", "task": "Repository front page still points at old archives", "owner": null, "state": null, "note": "Cannot land before freeze: it is on the main branch, which gets no unreviewed merge", "req": null, "on": null}

@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T22:39:44.269408Z", "by": "DRIVELOG · MAC · Lead", "task": "Next build: full journey run", "owner": null, "state": "working", "note": "Tap-to-connect passed and merged. Checking new signals and pedal commits; journeys running, one to rerun. Build 35 waits for the remaining merges.", "req": null, "on": null}

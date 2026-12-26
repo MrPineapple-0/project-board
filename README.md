@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 4:57 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 5:00 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -177,6 +177,7 @@ As of Dec 26, 4:57 PM. Made by `board.py`; do not edit this page.
 - **Next build: Mac app connects to the car only after a tap** — working · DRIVELOG · PC · Lead<br>Reviewed and tightened (1bb8f19). Mac typecheck asked. Known limit: a Mac data capture can end early after a module error
 - **Next build: add the signals confirmed on the car (gauges, logs, tuner preset)** — working · DRIVELOG · PC · Lead<br>Reviewed and fixed (328a830). Mac typecheck asked. On the phone it applies after a Car check run in the app
 - **Next build: show the relative pedal (0 at rest) instead of the raw pedal reading** — working · DRIVELOG · PC · Lead<br>Owner request (via Mac lead). PC worker on claude/fg-pedal; raw reading stays recorded
+- **Next build: fixes from today's drive (slow boost sampling, raw names, fuel rail warnings)** — working · DRIVELOG · PC · Lead<br>From a recorded drive. PC worker on claude/fg-drivefix; then review and Mac typecheck
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>Waits for the final version. Journey 18 is fixed; head is 624f8ea. Still open: owner choices on verification
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Reviews done. Not in the next build: older behaviour, and the Watch part needs the unit setting sent to it. Start after the next build unless the owner wants it in

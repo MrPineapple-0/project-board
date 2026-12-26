@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T05:09:44.694202Z", "by": "DRIVELOG · MAC · Lead", "task": "App audit and enrichment fixes (Fable)", "owner": null, "state": null, "note": "PC pushed claude/fg-auditfix (80910ba). Waiting for the PC to say it is finished and reviewed before the Mac merges it.", "req": null, "on": null}

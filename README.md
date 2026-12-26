@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 8:21 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:22 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -30,6 +30,7 @@ As of Dec 26, 8:21 AM. Made by `board.py`; do not edit this page.
 - **Shortened install script can leave a lock** — waiting on the freeze · PC agent script-guard<br>Fixed and reviewed; in 9f0872c4; host tests only
 - **Same cut-short risk in the standalone framework stick** — waiting on the freeze · PC agent cfw-stick<br>In work/goal/next e5ff2577; host tests only
 - **Same cut-short risk in restore and removal scripts** — waiting on the freeze · PC reviewer agent<br>Reviewed, in work/goal/next 0ea1908c; host tests only<br>Must: Cut copies run nothing; reviewed
+- **Second read of English fault list** — working · PC agent<br>Started; nothing merged
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 

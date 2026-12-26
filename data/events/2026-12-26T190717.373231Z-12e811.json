@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:07:17.373231Z", "by": "CIC PC checker", "task": "Same cut-short risk in restore and removal scripts", "note": "Checked repo records only; no test rerun. PC review verdict on 0ea1908c: cut copies ran nothing on a fake car. Host only; full check not run."}

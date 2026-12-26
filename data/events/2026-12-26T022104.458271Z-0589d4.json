@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T02:21:04.458271Z", "by": "DRIVELOG · PC · Lead", "task": "F/G 16: code and safety audit, support matrix", "owner": null, "state": "done", "note": "claude/fg-audit 3841ae0. 1 medium fix, findings listed; PC tests pass (2 known Python failures). iOS not compiled, nothing on a car.", "req": null, "on": null}

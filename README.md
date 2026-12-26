@@ -70,7 +70,7 @@ As of Dec 26, 2:00 PM. Made by `board.py`; do not edit this page.
 - **Recheck install-day page** — done, unchecked · PC agent<br>Pushed; install still NO-GO
 - **Rehearsal stick version 9** — done, unchecked · PC agent<br>Source and review done; Mac has the write step
 - **Mac build of rehearsal stick version 9** — done, unchecked · CIC Mac support<br>Written to the stick 09:07 ET, 38 files verified after remount, ejected. Not run
-- **Cable tool ready on the Mac for the car visit** — done, unchecked · no owner<br>Gear, report and survey commands build and pass against a fake car. Nothing sent to the car. Cable adapter not yet plugged into the Mac
+- **Cable tool ready on the Mac for the car visit** — done, unchecked · CIC Mac support<br>Gear, report and survey commands build and pass against a fake car. Nothing sent to the car. Cable adapter not yet plugged into the Mac
 - **Prepare rehearsal stick version 9** — cancelled · CIC PC lead<br>Duplicate of the PC lead's row 'Rehearsal stick version 9'
 
 </details>

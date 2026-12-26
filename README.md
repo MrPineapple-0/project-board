@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 5:16 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 5:17 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -190,7 +190,6 @@ As of Dec 26, 5:16 PM. Made by `board.py`; do not edit this page.
 - **Next build: full journey run** — working · DRIVELOG · MAC · Lead<br>Typechecking PC branches: tap-to-connect fails (sent to PC), signals still running. Build 35 waits for the PC's merged commit
 - **Next build: small-window screen problems (bars covering content, overlap, demo date)** — working · DRIVELOG · MAC · Lead<br>Car cable is out. Journeys and Mac screen check follow the current typechecks
 - **Incident: Mac app reached the car during a screen check (Dec 26)** — working · DRIVELOG · MAC · Lead<br>Owner answered: 'Only after tap'. Fix tracked as its own next-build row. No Mac app runs near the car until it is fixed
-- **Next build: Mac app connects to the car only after a tap** — working · DRIVELOG · PC · Lead<br>First priority. Two build errors being fixed by PC worker, ETA 20 minutes, then Mac typecheck and merge
 - **Next build: add the signals confirmed on the car (gauges, logs, tuner preset)** — working · DRIVELOG · PC · Lead<br>Reviewed and fixed (328a830). Mac typecheck asked. On the phone it applies after a Car check run in the app
 - **Next build: show the relative pedal (0 at rest) instead of the raw pedal reading** — working · DRIVELOG · PC · Lead<br>Owner request (via Mac lead). PC worker on claude/fg-pedal; raw reading stays recorded
 - **Next build: fixes from today's drive (slow boost sampling, raw names, fuel rail warnings)** — working · DRIVELOG · PC · Lead<br>From a recorded drive. PC worker on claude/fg-drivefix; then review and Mac typecheck
@@ -200,7 +199,7 @@ As of Dec 26, 5:16 PM. Made by `board.py`; do not edit this page.
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Reviews done. Not in the next build: older behaviour, and the Watch part needs the unit setting sent to it. Start after the next build unless the owner wants it in
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build
 
-<details><summary>58 done or cancelled</summary>
+<details><summary>59 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -257,6 +256,7 @@ As of Dec 26, 5:16 PM. Made by `board.py`; do not edit this page.
 - **Car visit: Mac capture tool built and rehearsed** — done, unchecked · DRIVELOG · MAC · Lead<br>Mac report: built at 3c6b70c; report/survey rehearsed in sim, gear P and pedal against the fake server. In-gear R/N/D not rehearsed. Not run on a car
 - **Mac car report tool: stop, parked check and request limits (CIC review)** — done, unchecked · DRIVELOG · PC · Lead<br>Merged a2eb2c7 after second review and Mac build and rehearsal (their report). Not run on a car; running it needs the owner's word
 - **Car check run on the F30 (Dec 26)** — done, unchecked · DRIVELOG · MAC · Lead<br>Full quick run completed, engine off: 19 confirmed, 405 unproven, 149 refused (Mac report). An earlier run stopped because two testers connected at once. Tuner channels still unmatched
+- **Next build: Mac app connects to the car only after a tap** — done, unchecked · DRIVELOG · PC · Lead<br>Merged d81259f; reviewed, Mac typecheck and tests passed. Not yet tried on screen. Known limit: a Mac data capture can end early after a module error
 - **Use today's car captures as offline replays (with CIC)** — done, unchecked · DRIVELOG · PC · Lead<br>Drive Log: all 3 complete recordings from today replay offline with no differences (Mac lead's report). CIC given location and format; its own use is on CIC's side
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'

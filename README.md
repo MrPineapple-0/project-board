@@ -75,7 +75,7 @@ As of Dec 25, 11:01 PM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 not made
 
-- **Mac merge and full test of everything** — working · DRIVELOG · MAC · Lead<br>Car check passed review, merged and pushed; typecheck and simulated survey pass. Running its new journey tests<br>Must: Journey tests as one run
+- **Mac merge and full test of everything** — working · DRIVELOG · MAC · Lead<br>Final version 6ac232a; the one full test run is going now<br>Must: Journey tests as one run
 - **Build 34 to iPhone and Mac** — to do · DRIVELOG · MAC · Lead<br>After the full test, with the owner's yes. Last install is build 33
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown

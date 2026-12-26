@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T01:52:30.534131Z", "by": "CIC PC lead", "task": "Combined branch and the one full check", "owner": null, "state": "waiting", "note": "fc6185d8 sent to review; partial tests pass, one app test flaky on the base too; full check not run", "req": null, "on": "rev-code, then the freeze"}

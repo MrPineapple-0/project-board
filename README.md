@@ -6,7 +6,6 @@ As of Dec 26, 8:26 AM. Made by `board.py`; do not edit this page.
 
 - **Cable test at the car (Park, then in gear)**<br>Start parked with the engine OFF; have the CIC lead check that output before starting the engine. Stop at any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>About an hour, parked, engine off. Follow the car visit checklist page. Camera is covered up to 17 minutes. Not an install
-- **Jeep loader fix: (a) keep stock loader, fix stays shelved and unflashed (review advises this) or (b) allow an exception to flash it, with an untested write that could brick the radio**
 - **Type /compact in the Jeep lead session (83% full)**
 - **Drive Log: say whether to merge the claude/enet-dynamic branch (Drive Log lead waits for your yes or no)**
 
@@ -164,7 +163,7 @@ As of Dec 26, 8:26 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>33 closed items you were asked for</summary>
+<details><summary>34 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -189,6 +188,7 @@ As of Dec 26, 8:26 AM. Made by `board.py`; do not edit this page.
 - **Jeep USB box test: auto mode blocked the build. Decide whether it is still wanted (it needs you to run the build and give a USB stick that gets erased)**<br>Jeep lead: wireless/live-boot plan abandoned
 - **Jeep: choose how to do the wired CarPlay test (Mac route recommended, or a PC option), and say whether to delete the 6.5GB leftover Ubuntu download**<br>Owner told the box; download deletion asked again later if needed
 - **Jeep USB box: auto mode blocked the lead from passing on its decision. If you want the Mac CarPlay test prepared, type this in the USB box session: Take the Mac route with cars, preparation only**<br>Owner told box and lead
+- **Jeep loader fix: (a) keep stock loader, fix stays shelved and unflashed (review advises this) or (b) allow an exception to flash it, with an untested write that could brick the radio**<br>Owner: stock
 - **Jeep Mac test: say what mfi-local-auth and mfi_local_dist in iCloud Claude File Transfer are and whether they should stay (nothing has read or used them); also OK the cargo build on the Mac**<br>Owner: files are the GitHub repo mocks, ignore; cargo build yes
 - **Jeep Mac test: in a Mac session, type: Run iCloud Claude File Transfer/jeep-carplay-mac-test/MAC-STEPS.md, I OK cargo build**<br>Sent to JEEP MAC Support; it may ask for your yes in its chat
 - **Drive Log: may the Mac build 34 after merge and tests? It is holding and asking you; answer in the Drive Log Mac chat (local build, no CI)**<br>Owner: yes if all pending work is done then yes build 34

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 8:41 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:42 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -115,7 +115,7 @@ As of Dec 26, 8:41 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-## Drive Log — F/G resumed; build 34 not made
+## Drive Log — F/G resumed; build 34 on the iPhone, not tried on a car
 
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown

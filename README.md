@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 10:46 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 10:47 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -101,7 +101,7 @@ As of Dec 25, 10:46 PM. Made by `board.py`; do not edit this page.
 - **F/G 9: tester checklist and support matrix** — done, unchecked · F/G 9: tester checklist and matrix<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car. Matrix still describes build 33
 - **F/G 11: show module reads in the app** — done, unchecked · PC worker A<br>Reviewed and merged by the Mac lead; its Swift tests and typecheck pass (reported). Not tried on a car. Parked only<br>Must: Marked untested on a car; read-only
 - **F/G 12: powertrain gauges and tuner preset** — done, unchecked · PC worker A<br>Reviewed and merged by the Mac lead; its Swift tests and typecheck pass (reported). Not tried on a car<br>Must: Missing channels named
-- **F/G 13: connection and demo gaps** — done, unchecked · PC worker A<br>claude/fg-gaps 3d3e74d. PC tests pass except one known Windows failure. App code not typechecked, not reviewed, not tried on a car<br>Must: A drive with no readings rediscovers
+- **F/G 13: connection and demo gaps** — done, unchecked · PC worker A<br>Reviewed and merged by the Mac lead; its Swift tests and typecheck pass (reported). Not tried on a car<br>Must: A drive with no readings rediscovers
 - **F/G 15: promised items not yet built** — done, unchecked · PC worker B<br>Merged by the Mac lead with the test04 fix; Mac Swift tests and typecheck pass (reported). Journeys still running. Not tried on a car<br>Must: Each built or listed with the reason
 - **F/G 16: code and safety audit, support matrix** — done, unchecked · DRIVELOG · PC · Lead<br>claude/fg-audit 3841ae0. 1 medium fix, findings listed; PC tests pass (2 known Python failures). iOS not compiled, nothing on a car<br>Must: Findings fixed or listed
 - **F/G 17: full test plan and Windows test failures** — done, unchecked · PC worker C<br>claude/fg-finaltest e958a15. Test plan written; the 5 Windows failures handled (4 test fixes, 1 stand-in). New journey tests never compiled or run. Not reviewed. Survey tool sends about 800 requests: do not run on the car without the owner's yes<br>Must: One full run on the final version

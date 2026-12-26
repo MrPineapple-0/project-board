@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T23:11:47.461718Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: show the relative pedal (0 at rest) instead of the raw pedal reading", "owner": null, "state": null, "note": null, "req": ["Tests and typecheck pass and the phone shows 0 with foot off; owner check. ETA: merge today"], "on": null}

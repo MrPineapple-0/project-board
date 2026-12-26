@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 4:55 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 4:56 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -175,7 +175,7 @@ As of Dec 26, 4:55 PM. Made by `board.py`; do not edit this page.
 - **Next build: full journey run** — working · DRIVELOG · MAC · Lead<br>Screen fixes: journeys 17 and 18 pass, 10 failed once then passed. Checking the Mac screens now
 - **Incident: Mac app reached the car during a screen check (Dec 26)** — working · DRIVELOG · MAC · Lead<br>Owner answered: 'Only after tap'. Fix tracked as its own next-build row. No Mac app runs near the car until it is fixed
 - **Next build: Mac app connects to the car only after a tap** — working · DRIVELOG · PC · Lead<br>Reviewed and tightened (1bb8f19). Mac typecheck asked. Known limit: a Mac data capture can end early after a module error
-- **Next build: add the signals confirmed on the car (gauges, logs, tuner preset)** — working · DRIVELOG · PC · Lead<br>Written (2059de0). Second review running; then Mac typecheck. On the phone it applies after a Car check run in the app
+- **Next build: add the signals confirmed on the car (gauges, logs, tuner preset)** — working · DRIVELOG · PC · Lead<br>Reviewed and fixed (328a830). Mac typecheck asked. On the phone it applies after a Car check run in the app
 - **Next build: show the relative pedal (0 at rest) instead of the raw pedal reading** — working · DRIVELOG · PC · Lead<br>Owner request (via Mac lead). PC worker on claude/fg-pedal; raw reading stays recorded
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>Waits for the final version. Journey 18 is fixed; head is 624f8ea. Still open: owner choices on verification

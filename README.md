@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 7:48 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 7:49 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -17,7 +17,6 @@ As of Dec 26, 7:48 AM. Made by `board.py`; do not edit this page.
 - **Before any CIC install: decide what to defer and accept there is no recovery if it will not start**<br>Asked only when the install is close; nothing to decide yet
 - **Say yes or no to the probe stick (needed to confirm engine readings)**<br>It sends read requests to the car, held under D38. Asked after visit 1; nothing to do yet
 - **Before any CIC install: have a proper power supply and save a BimmerCode coding backup**<br>BimmerCode restores settings only; it does not revive a CIC that will not start
-- **Drive Log: tighten the parked check in Car > Modules and the module sweep? Does not hold build 34; answer the Drive Log PC lead**
 
 ## CIC Deck — install NO-GO; nothing running; fixes merged and reviewed, simulator repeat done; freeze and full check wait on the owner: car visit and cable gear test
 
@@ -154,7 +153,7 @@ As of Dec 26, 7:48 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>30 closed items you were asked for</summary>
+<details><summary>31 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -185,6 +184,7 @@ As of Dec 26, 7:48 AM. Made by `board.py`; do not edit this page.
 - **Jeep: the iPhone rejected the development certificate (19 of 19). Real CarPlay needs an Apple-issued accessory identity or chip; Jeep lead is checking whether the radio has one**<br>Lead: no chip on record for this radio; planned routes use a dongle or MFi box for sign-in (72ef84f)
 - **Jeep: say where the MFi certificate used on the Mac came from (MFi programme, or taken from a device or download). Next step with it is on hold**<br>Owner: authorized for personal use; hold lifted
 - **CIC lead session is waiting for your input (likely a permission prompt, not confirmed). Open CIC · PC · Lead**<br>Session is working again; nothing needed
+- **Drive Log: tighten the parked check in Car > Modules and the module sweep? Does not hold build 34; answer the Drive Log PC lead**<br>Made stricter on a branch (owner's go-ahead relayed by Oversight). Merge after build 34
 - **Drive Log: unplug the Mac's wired adapter so the Mac can rerun its journeys before build 34 (Mac lead's report)**<br>Duplicate of the existing unplug-adapter item
 
 </details>

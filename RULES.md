@@ -35,7 +35,7 @@ The owner's words: "instruct all lead sessions pc or mac to update or add schedu
 
 ## How to update the board
 
-The board is the private repository `MrPineapple-0/project-board`; `README.md` there is what the owner reads. PC folder `C:\Users\Bmick\dlw\board`, Mac `~/project-board`. Every command pulls first and pushes each change. Never force-push, reset, rebase by hand or edit `README.md`.
+The board is the PUBLIC repository `MrPineapple-0/project-board`; `README.md` there is what the owner reads. PC folder `C:\Users\Bmick\dlw\board`, Mac `~/project-board`. Every command pulls first and pushes each change. Never force-push, reset, rebase by hand or edit `README.md`.
 
 Run commands in this folder. PC: `python board.py`. Mac: `python3 board.py`. Project is `cic`, `jeep` or `drivelog`.
 

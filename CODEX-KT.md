@@ -7,7 +7,7 @@ Give Codex this file. It says where everything is and how to get at it. It goes 
 - Board (who is doing what): `python C:\Users\Bmick\dlw\board\board.py show`
 
 ## Access
-All repos are private under GitHub account `MrPineapple-0`. On a new machine, sign in yourself with `gh auth login`. No passwords or keys are in this file.
+Repos are under GitHub account `MrPineapple-0`; all are private except the board, which is public. On a new machine, sign in yourself with `gh auth login`. No passwords or keys are in this file.
 
 | What | Repo | PC folder |
 |---|---|---|

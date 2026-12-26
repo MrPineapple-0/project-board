@@ -5,7 +5,7 @@ description: Shared task board for the CIC Deck, Jeep 430N and Drive Log project
 
 # Project board
 
-One board: the private GitHub repository `MrPineapple-0/project-board`. `README.md` there is the board (read it on a phone at github.com, signed in).
+One board: the PUBLIC GitHub repository `MrPineapple-0/project-board`. `README.md` there is the board (read it on a phone at github.com, signed in).
 PC copy: `C:\Users\Bmick\dlw\board`. Mac copy: `~/project-board` (first time: `gh repo clone MrPineapple-0/project-board ~/project-board`).
 Do not use any other copy. The old iCloud folder only forwards to this one.
 

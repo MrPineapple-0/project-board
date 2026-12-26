@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 12:43 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 12:45 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -32,12 +32,11 @@ As of Dec 26, 12:43 AM. Made by `board.py`; do not edit this page.
 - **Leftover old profile files after a cut update** — working · PC agent finding-b<br>work/goal/finding-b
 - **Review: preinstall-guards 46c6206c and preinstall-disk a1235d56** — working · rev-code (Mac)<br>Both read; rebuild and focused tests are next<br>Must: New hashes and fscheck rebuilt by the reviewer; Guards work and broken versions are noticed; The three waiting branches checked for how they merge; Verdict posted with what was not run
 - **Damaged stick files and old app on new CFW** — working · PC agent stick-damage<br>Must: Real check refuses damaged files; old app behaviour known or stated unknown
-- **Install-day checklist and car-dependent slots** — working · PC agent install-prep<br>Must: Checklist with restore steps; car-dependent items off with TODO
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>19 done or cancelled</summary>
+<details><summary>20 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done, unchecked · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -58,6 +57,7 @@ As of Dec 26, 12:43 AM. Made by `board.py`; do not edit this page.
 - **Review: install-lock 47d51057** — done, unchecked · rev-code (Mac)<br>Passed; 135 tests it ran pass; full check and power-cut sweep not run<br>Must: Cut-short Settings locks recover; locks of another run are refused; A finished install is only taken back when no old version is lost; Script hashes and LOCK_COMMIT checked; Verdict posted with what was not run
 - **Simulator power-cut repeat on lock fix 47d51057** — done, unchecked · PC agent sim-repeat<br>7cec473d: A1-A3 and both Settings locks recover, sim only; rev-code to confirm it closes M1<br>Must: A1-A3 and both Settings locks recover
 - **CIC disk file system check for pre-install fixes** — done, unchecked · CIC Mac support<br>QNX6 on all five disk mounts; chkqnx6fs and chkfsys are in the flash copy. Not verified on the running system or whether a read-only check exists. Posted e2f20334
+- **Install-day checklist and car-dependent slots** — done, unchecked · PC agent install-prep<br>INSTALL-DAY.md ff36b3fa (NO-GO); gear slot already in the app; recheck after integration<br>Must: Checklist with restore steps; car-dependent items off with TODO
 
 </details>
 

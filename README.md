@@ -41,6 +41,7 @@ As of Dec 26, 5:57 PM. Made by `board.py`; do not edit this page.
 - **CIC own disk check (not passed)** — to do · CIC PC lead<br>Blocker for install; no safe method proven yet
 - **Recovery guide gaps REC-21 and REC-47 (read-only flash failure, stick pulled)** — to do · CIC PC lead<br>Not proven; installer test and guide text, before freeze
 - **Proposed look-only trial from stick: gauge pages with demo values, 60 s, parked, engine off** — to do · CIC PC lead<br>Needs a small show program, script, review, then your yes. Not started
+- **HUD audit fixes (guidance state, refusals, frame switch, repaint rate)** — to do · CIC PC lead<br>After the HUD drawing work; before any HUD car test
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>57 done or cancelled</summary>

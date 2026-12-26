@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T04:39:59.933358Z", "by": "CIC PC lead", "task": "Pre-install fixes: file-system checks", "owner": null, "state": "waiting", "note": "a1235d56 pushed; 2 test files not run; car disk check NOT PASSED (no check program known)", "req": null, "on": "rev-code"}

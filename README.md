@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:23 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:24 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -28,7 +28,7 @@ As of Dec 26, 6:23 PM. Made by `board.py`; do not edit this page.
 - **Build the temporary stick trial with live rpm and coolant (build and PC tests only)** — working · PC review agent<br>Built and PC tested (14a77bb3); under review, ETA about 20 min. Then Mac build parts. Running it needs your yes<br>Must: Proof: criteria T1 to T12 in TEMP-TRIAL-ACCEPTANCE.md met on host, commit and test log named; independent review. No stick or car; Proof: PC tests per acceptance list pass and an independent PC review says mergeable. Car proof only after your yes
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
-- **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Held for the freeze by Oversight: code changes would move the candidate. ETA with the freeze
+- **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Cannot start: needs the car gear reading first, then a Mac build
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Cannot land before freeze: it is on the main branch, which gets no unreviewed merge
 - **Phase 1: probe stick so the unit reads rpm, coolant, gear itself** — to do · CIC PC lead<br>Blocker: owner's yes to read requests (held) and the Mac build<br>Must: Proof: probe file built, tested and reviewed by rev-code; on the car the unit itself reports rpm, coolant and gear or names what failed. Runs only on the owner's yes for that file; lead checks the result

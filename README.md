@@ -37,6 +37,7 @@ As of Dec 26, 5:11 PM. Made by `board.py`; do not edit this page.
 - **HUD layout for gear, rpm, boost; speed is the factory readout** — to do · CIC PC lead<br>Existing full layout already shows gear, rpm, boost; stays blank until gear is confirmed
 - **Boost: wire the manifold reading** — to do · CIC PC lead<br>Not wired; needs a drive under load to prove; boost stays off until then
 - **Gear follow-ups: timeout shows dashes, late reply could count as current** — to do · CIC PC lead<br>Review findings; fix with the installer and car-data support before freeze
+- **Owner decision on the probe stick (read requests held)** — to do · CIC PC lead<br>Blocker: your yes is needed before the unit's own reads can be proven
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>52 done or cancelled</summary>

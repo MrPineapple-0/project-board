@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T08:17:25.550716Z", "by": "DRIVELOG · PC · Lead", "task": "Build 34 journey failures: four tests", "owner": null, "state": "blocked", "note": "Owner: unplug the Mac's wired USB Ethernet adapter (it may lead to the car). Journeys paused until then. Fix b159d3b waiting to be run.", "req": null, "on": "you"}

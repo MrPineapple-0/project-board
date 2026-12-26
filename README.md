@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:24 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:25 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -36,7 +36,7 @@ As of Dec 26, 6:24 PM. Made by `board.py`; do not edit this page.
 - **Phase 3: car pack, freeze, checks, install files** — to do · CIC PC lead<br>Blocker: Phase 2 results. No date<br>Must: Proof: one frozen commit, one full check with every skip named, SH4 build, ZIPs hashed, rehearsal stick; rev-code re-runs independently
 - **Phase 4: install visit** — to do · CIC PC lead<br>Blocker: Phase 3 and the owner's items. No date<br>Must: Proof: before it, BimmerCode coding backup, power supply, written deferrals and no-recovery acceptance; ISTA fallback stays unproven unless shown. Then rehearsal, backup, install, factory checks, remove and reinstall, each file on the owner's yes. Lead checks reports and photos
 - **Phase 5: HUD test and drive checks of speed, boost, gear** — to do · CIC PC lead<br>Blocker: Phase 4 install. No date<br>Must: Proof: filmed parked and drive checks of speed, boost and gear against the factory cluster; a feature is switched on only after its check passes. Owner and lead check
-- **Installer and car-data support for the gear selector, and review follow-ups** — to do · CIC PC lead<br>Needed before any install package shows gear; next PC task
+- **Installer and car-data support for the gear selector, and review follow-ups** — to do · CIC PC lead<br>Installer and car pack support is in commit 76dd313f (partial tests). Timeout and late-reply fixes not confirmed. Blocker: needed before the freeze; no ETA<br>Must: Proof: installer, final checks and car pack accept only the pinned selector gear profile; a timeout shows dashes and a late reply never counts as current, each with a test; independent review
 - **Fallback if the CIC will not start: prove the ISTA route or find repair or replacement** — to do · CIC PC lead<br>Required before install. PC research, not started; no date. Proof on this unit is not possible without a failure
 - **Boost: wire the manifold reading** — to do · CIC PC lead<br>Not wired; needs a drive under load to prove; boost stays off until then
 - **Gear follow-ups: timeout shows dashes, late reply could count as current** — to do · CIC PC lead<br>Review findings; fix with the installer and car-data support before freeze

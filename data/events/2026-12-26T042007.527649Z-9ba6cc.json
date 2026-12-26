@@ -1,0 +1,1 @@
+{"p": "owner", "kind": "wait", "at": "2026-12-26T04:20:07.527649Z", "by": "CIC PC lead", "what": "Before any CIC install: have a proper power supply and save a BimmerCode coding backup", "note": "BimmerCode restores settings only; it does not revive a CIC that will not start.", "close": null, "when": "later"}

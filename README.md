@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:03 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:04 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -145,11 +145,11 @@ As of Dec 26, 2:03 PM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 on the iPhone, not tried on a car
 
-- **Check the Mac app screens** — needs you · DRIVELOG · MAC · Lead<br>Needs a Mac app build of the current version, which needs your yes. Not a gate for the next build
 - **Cable-bench temporary-list readings: test first, then decide merge** — needs you · DRIVELOG · PC · Lead<br>No car test is worth running: it would stop before writing and the read-only check already reads the same values. Needs your choice: leave unmerged (recommended), or keep working on it
 - **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless chosen: Demo button on Drive after setup; red for BMW formula; one VIN rule for both share buttons; hex addresses on everyday screens; four names each for two screens. Not yet checked whether since settled
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo
 - **Next build: full journey run** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Scan demo walk now fails alone too. Sent to the PC to fix before the final full run
+- **Check the Mac app screens** — working · DRIVELOG · MAC · Lead<br>Owner said yes to a local Mac build (relayed by Oversight). Mac lead asked, after the journey 18 runs. No CI, no phone build
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: parked checks, small PC fixes, log verification and unverified marks (all merged); journey 18 explained; one full PC run and one journey run on the final version. NOT IN: car checks, cable-bench command, friend build. No build or CI run until the owner asks
 - **Next build: journey tests as one run on the final version** — working · DRIVELOG · MAC · Lead<br>Full run on 3c6b70c (Mac report): 36 pass, 5 with known gaps, 1 fail (journey 18, the module scan demo). Rerun of 18 only, after the 11:00 car visit
 - **Next build: journey 18 (module scan demo) failed in the full run** — working · DRIVELOG · PC · Lead<br>Intermittent: failed 3 runs today, passed 1. Likely a tap while the list was still moving (not proven). Test fix pushed; Mac to run it 3 times

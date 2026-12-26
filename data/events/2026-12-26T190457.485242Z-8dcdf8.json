@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:04:57.485242Z", "by": "CIC PC checker", "task": "Review: combined branch fc6185d8", "note": "Checked repo records only; no test rerun. rev-code verdict and evidence meet all three points. Limit: it later proved to break installer test_retry_gate (fixed afterwards). Full check not run."}

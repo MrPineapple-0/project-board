@@ -103,7 +103,9 @@ def lock():
 
 def pull():
     git("config", "merge.ours.driver", "true")
-    r = git("pull", "--rebase", "--quiet")
+    # fetch then rebase: a plain pull breaks when someone else fetches in the same folder at the same moment
+    r = git("fetch", "--quiet", "origin")
+    if not r.returncode: r = git("rebase", "--quiet", "origin/main")
     if r.returncode:
         git("rebase", "--abort"); print("WARNING: could not get the latest board:", r.stderr.strip()[:300], file=sys.stderr)
 

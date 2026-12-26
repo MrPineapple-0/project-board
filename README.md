@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:58 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:59 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -15,6 +15,7 @@ As of Dec 26, 6:58 PM. Made by `board.py`; do not edit this page.
 - **Second gear pass at the car, parked: P, R, N, D once more**<br>Confirms today's candidate value before it is made final. One tool connected at a time. No date; nothing to do until asked
 - **Drive Log: tuner-channel car test (parked Car check, one normal log, a traffic capture)**<br>Confirms tuner channels on the car. Only at a car visit, with your yes
 - **Drive Log: supervised car check of the cable module scan**<br>Needs the car and you
+- **J4 live-phone Mac test: sign in to developer.apple.com, cable the iPhone, grant Screen Recording**<br>Not needed now. This captures a real CarPlay Simulator screen via the Mac bridge demo - useful background evidence (reference-picture counts, real screen layout) but nothing on the no-dongle M-series path or any other open row is waiting on it. Ask when there is a quiet moment, not before
 
 ## CIC Deck — Car visit done: gear P N R D read. Stick install blocker fixed in code, not yet built or run on the car. Install stays NO-GO
 

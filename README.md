@@ -133,7 +133,6 @@ As of Dec 26, 9:26 AM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 on the iPhone, not tried on a car
 
-- **Module page single reads: apply the stricter parked check too?** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless the owner says yes: it changes behaviour. Module scan and Car > Modules already use the stricter check
 - **Cable-bench temporary-list readings: test first, then decide merge** — working · DRIVELOG · PC · Lead<br>NOT in next build: Mac tool only, not the app. Four review findings being fixed on its branch (cable connection, send after error, failed final clear, weak fake server); fresh review follows. Unmerged, no car
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: stricter parked check (merged 3c65ad6); four small PC fixes and the support matrix (rows starting 'Next build:'); one journey run on the final version. NOT IN: car checks (need the car and the owner), cable-bench command (Mac tool only), friend build (cancelled). No build or CI run until the owner asks
 - **Next build: journal shows negative error values after fuel alerts** — working · DRIVELOG · PC · Lead<br>IN next build. PC fix, started now. Fuel rail and fuel trim alert recovery
@@ -141,6 +140,7 @@ As of Dec 26, 9:26 AM. Made by `board.py`; do not edit this page.
 - **Next build: cable preview failure can replace an earlier drive failure card** — working · DRIVELOG · PC · Lead<br>IN next build. PC fix, started now. Readers other than the cable
 - **Next build: service values read cancels when scrolled away** — working · DRIVELOG · PC · Lead<br>IN next build if confirmed. PC check and fix, started now
 - **Next build: support matrix still describes build 33** — working · DRIVELOG · PC · Lead<br>IN next build (document only). PC, started now
+- **Module page single reads: apply the stricter parked check too?** — working · DRIVELOG · PC · Lead<br>Owner said yes (PC chat). IN next build. Being added by the PC worker
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>NOT a gate for the next build: offered, not run. Mac only; when the owner asks

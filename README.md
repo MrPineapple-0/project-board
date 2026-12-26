@@ -39,6 +39,7 @@ As of Dec 26, 5:11 PM. Made by `board.py`; do not edit this page.
 - **Gear follow-ups: timeout shows dashes, late reply could count as current** — to do · CIC PC lead<br>Review findings; fix with the installer and car-data support before freeze
 - **Owner decision on the probe stick (read requests held)** — to do · CIC PC lead<br>Blocker: your yes is needed before the unit's own reads can be proven
 - **CIC own disk check (not passed)** — to do · CIC PC lead<br>Blocker for install; no safe method proven yet
+- **Recovery guide gaps REC-21 and REC-47 (read-only flash failure, stick pulled)** — to do · CIC PC lead<br>Not proven; installer test and guide text, before freeze
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>52 done or cancelled</summary>

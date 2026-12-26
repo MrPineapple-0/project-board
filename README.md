@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 5:51 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:15 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -72,10 +72,10 @@ As of Dec 26, 5:51 AM. Made by `board.py`; do not edit this page.
 ## Jeep 430N — flash NO-GO
 
 - **Boot blank-backup fix** — blocked on owner (gate decision, board item 10) · Loader / Review / Hardware<br>chk2.s now has two independent source-code reviews (loader's earlier read-through, hardware's 03:26 deep review): no coding fault, right on both paths. 2 real MEDIUM findings, neither new harm vs stock: the code's own comment overclaims ('can never lose an entry' isn't quite true - narrow unmeasured power-cut window); 'result 1' means addresses known not boots (confirmed for cases 1-9, not yet power-cut sweep). All of Track 1's technical work is now about as complete as it gets tonight. Still blocked purely on the owner's gate-exception decision<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
+- **Build a USB mass-storage device model for the emulator (unblocks proven-recovery exit-checklist items 1-4)** — blocked on still running past oversight's own 6:00 cutoff for this item - no result · Loader<br>NOT DONE, final as of 06:15 per oversight's own 6:00 cutoff. Diagnostic (resumed from idle-worker pickup) confirmed still actively running - live process check, CPU time tracking elapsed time almost 1:1 since 03:05 start, not a stale label. No result to record; going into the 6:30 verdict as not done rather than open
 - **Check-before-write (exit-checklist item 4, corrupted-image case)** — blocked on mode-4's sender: needs the sub-CPU firmware, which we don't have - no owner can resolve this · Update images (done with its part; mode-4 sender blocked on sub-CPU firmware)<br>0x18EAEA2E resolved 04:40: 4 callers, none reads the stick, no pre-check can ever affect this path - confirms the refused-stick-stays-in-update-mode finding. Mode-4 sender genuinely blocked, not just untraced: chain ends at the sub-CPU, firmware not in our files. New risk found and already closed: CPU0 can start the same rewrite itself via LOADMOD.LST, media_check.py refuses it. Worse power-cut picture: Boot Info rewritten several times per attempt, power must hold from Yes onwards. One untested possible way out: restart update program without a download
 - **Live CarPlay on emulated screen** — waiting on flash-verdict tracks 1-3 to finish first · Mac support<br>Hold lifted by owner. Capture-to-emulator work in progress, sequenced behind tonight's flash-verdict work
 - **Review: assembled SLOADER image with chk2** — waiting on hardware (chk2.s source review, review can't check its own code) · JEEP review<br>Finding 1 and 3 both closed by review's own direct tests. Loader independently reconfirmed finding 3 with a second, different test method and found the normal update path never writes SLOADER at all. chk2.s source itself still needs a reader other than its author - assigned to hardware<br>Must: every byte that differs from stock is explained; build process checked and reproduced; final full run checked against its raw logs
-- **Build a USB mass-storage device model for the emulator (unblocks proven-recovery exit-checklist items 1-4)** — working · Loader<br>Confirmed still actively running 05:21 (live process, not just a stale session label - CPU time tracking elapsed time almost 1:1 since 03:05 start). No result yet. If it hasn't returned by 6:00, this item goes into the verdict as not done, with this as the stated reason
 
 <details><summary>22 done or cancelled</summary>
 

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 10:38 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 10:39 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -74,7 +74,7 @@ As of Dec 25, 10:38 PM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 not made
 
-- **Mac merge and full test of everything** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Journey run had 2 failures; both pass when rerun alone, so treated as flaky. Waiting for the Car check screen and its review<br>Must: Journey tests as one run
+- **Mac merge and full test of everything** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Car check screen pushed by the PC (364e85d). Waiting for its review; app code not yet typechecked<br>Must: Journey tests as one run
 - **Car check screen (parked only, with export)** — working · DRIVELOG · PC · Lead<br>Owner approved Dec 25. PC worker building on claude/fg-carcheck. No car run
 - **Build 34 to iPhone and Mac** — to do · DRIVELOG · MAC · Lead<br>After the full test, with the owner's yes. Last install is build 33
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (branch claude/enet-gear). Not run yet

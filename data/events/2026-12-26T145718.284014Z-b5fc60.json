@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T14:57:18.284014Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: units setting ignored in finding text", "owner": null, "state": "working", "note": "Fixed on claude/fg-units (ba6d59a), PC tests pass. One combined review with the other new changes, then Mac typecheck and merge.", "req": null, "on": null}

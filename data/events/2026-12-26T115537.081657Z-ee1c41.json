@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T11:55:37.081657Z", "by": "DRIVELOG · PC · Lead", "task": "Build 34 to iPhone and Mac", "owner": null, "state": "waiting", "note": "Audit fixes are merged. Journey fix b159d3b is not merged; it waits for the owner to unplug the Mac's wired adapter. No new tests. Build 34 not installed.", "req": null, "on": "you"}

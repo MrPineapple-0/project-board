@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 3:04 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 3:05 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -166,7 +166,7 @@ As of Dec 26, 3:04 PM. Made by `board.py`; do not edit this page.
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Each position and the pedal released and floored recorded
 - **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>Waits for the final version. Journey 18 is fixed; head is 624f8ea. Still open: owner choices on verification
-- **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Found by the units worker. NOT yet in next build: decide after the combined review
+- **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Reviews done. Not in the next build: older behaviour, and the Watch part needs the unit setting sent to it. Start after the next build unless the owner wants it in
 
 <details><summary>55 done or cancelled</summary>
 

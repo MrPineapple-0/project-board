@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T14:35:48.741159Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: cable preview failure can replace an earlier drive failure card", "owner": null, "state": "working", "note": "IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck.", "req": null, "on": null}

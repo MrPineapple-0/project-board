@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T04:22:18.287283Z", "by": "DRIVELOG · PC · Lead", "task": "App audit: what else would enrich it (not generic)", "owner": null, "state": "working", "note": "Running (Mac lead reports): Fable alias, exact version not selectable; extra-high, read-only. Then fix valid findings.", "req": null, "on": null}

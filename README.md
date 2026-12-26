@@ -92,6 +92,7 @@ As of Dec 26, 8:45 AM. Made by `board.py`; do not edit this page.
 - **Audit F: shrink gate to one page, history to logs, strike superseded claims, in-car rules** — working · Jeep lead<br>Starting
 - **Audit G: no complete CarPlay image exists - owner and first step** — working · Jeep lead<br>Starting
 - **Audit H: pause decoder speed work pending RAM size/bus width** — working · Jeep lead<br>Starting
+- **Review: pre-check version 3 code and stick checker, items 8 and 9** — working · JEEP review<br>Finishing<br>Must: Item 8: no other caller or path in the update program acts on the list file; Item 9: stick checker retested, and who reads the list file
 
 <details><summary>25 done or cancelled</summary>
 

@@ -28,6 +28,7 @@ As of Dec 26, 1:49 AM. Made by `board.py`; do not edit this page.
 - **Fault list English translation** — working · PC agent fault-list<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Integrate lock fix and safety fixes (work/goal/next)** — working · PC agent integrate<br>All four branches merged and pushed (59d446a2); agent finishing tests; PC review next<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
 - **Shortened install script can leave a lock** — working · PC agent script-guard<br>Fix copie_scr.sh after the integration; then rev-code
+- **Review: signal labels** — working · PC reviewer agent<br>Must: Unconfirmed signals never look confirmed
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 

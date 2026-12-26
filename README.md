@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:15 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:20 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -201,7 +201,7 @@ As of Dec 26, 6:15 PM. Made by `board.py`; do not edit this page.
 - **Next build: full-pedal pulls may never register on this car** — needs you · DRIVELOG · PC · Lead<br>Still open. About the pull rules (need 95%), not the pedal reading itself. Needs the owner's yes to use this car's floored value, then one floored reading<br>Must: A test shows a pull counted at this car's floored value; checked by second reviewer. Blocker: owner
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — working · DRIVELOG · MAC · Lead<br>Full run Dec 26 read the whole list; no new confirmed readings, more answer with unknown meaning. Waiting on the PC's changes<br>Must: Tested on the simulated car; report has no VIN; Recording replays offline with no differences; Mac lead. ETA: next car session
 - **Next build: full journey run** — working · DRIVELOG · MAC · Lead<br>Signals and pedal commits passed. Checking the combined branch, then journey 10 rerun and Mac screen check. Build 35 waits for the PC's merge<br>Must: All journeys pass or are listed as known gaps on the final commit; Mac lead. ETA: after the merges, today
-- **Next build: small-window screen problems (bars covering content, overlap, demo date)** — working · DRIVELOG · MAC · Lead<br>Car cable is out. Journeys and Mac screen check follow the current typechecks<br>Must: Journeys 10/17/18 pass and the 288x545 window shows no covered content; Mac lead. ETA: today
+- **Next build: small-window screen problems (bars covering content, overlap, demo date)** — working · DRIVELOG · MAC · Lead<br>Journeys 17 and 18 pass; 10 rerunning after a runner crash; screen check next, then PC merges. ETA today 19:30<br>Must: Journeys 10/17/18 pass and the 288x545 window shows no covered content; Mac lead. ETA: today
 - **Next build: add the signals confirmed on the car (gauges, logs, tuner preset)** — working · DRIVELOG · PC · Lead<br>Reviewed and fixed (328a830). Mac typecheck asked. On the phone it applies after a Car check run in the app<br>Must: Tests and typecheck pass on the combined commit, then merged; Mac and PC leads. ETA: today
 - **Next build: show the relative pedal (0 at rest) instead of the raw pedal reading** — working · DRIVELOG · PC · Lead<br>Written and reviewed (38368b7): calculated 0-at-rest value. Mac typecheck asked<br>Must: Tests and typecheck pass and the phone shows 0 with foot off; owner check. ETA: merge today
 - **Next build: fixes from today's drive (slow boost sampling, raw names, fuel rail warnings)** — working · DRIVELOG · PC · Lead<br>Reviewed; all next-build work combined (bac2890). Mac typecheck asked, then merge<br>Must: Next drive log samples boost about once a second and names no raw codes; PC lead. ETA: merge today

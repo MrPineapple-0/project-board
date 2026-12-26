@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T22:10:56.440543Z", "by": "CIC PC lead", "task": "Boost: wire the manifold reading", "owner": "CIC PC lead", "state": "todo", "note": "Not wired; needs a drive under load to prove; boost stays off until then", "req": null, "on": null}

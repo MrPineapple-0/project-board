@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T03:44:34.040881Z", "by": "rev-code (Mac)", "task": "Review: install-lock 672b82ae", "owner": null, "state": "done", "note": "Verdict given: not mergeable, one must-fix (req 1, 2 and 3 checked and posted in docs/lead/chat/rev-code.md). Replaced by 47d51057, which has its own row.", "req": null, "on": null}

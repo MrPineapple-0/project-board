@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 8:32 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:33 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -33,7 +33,7 @@ As of Dec 26, 8:32 AM. Made by `board.py`; do not edit this page.
 - **PC build of stick ZIP matches Mac** — working · PC agent<br>Checking; host only
 - **Fix minor review findings** — working · PC agent<br>Started; needs separate review
 - **Recheck install-day page** — working · PC agent<br>Against current candidate; install stays NO-GO
-- **Rehearsal stick version 9** — working · PC agent<br>New time limits; needs review, then Mac builds; no stick write yet
+- **Rehearsal stick version 9** — working · PC agent<br>Built twice by Mac, identical; in PC review; write needs your yes
 - **Mac build of rehearsal stick version 9** — working · CIC Mac support<br>Built twice, identical: 8dcadb6b. Waiting for the PC review; then ask the owner for the write yes
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results

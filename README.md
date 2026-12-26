@@ -34,6 +34,7 @@ As of Dec 26, 5:10 PM. Made by `board.py`; do not edit this page.
 - **Installer and car-data support for the gear selector, and review follow-ups** — to do · CIC PC lead<br>Needed before any install package shows gear; next PC task
 - **Fallback if the CIC will not start: prove the ISTA route or find repair or replacement** — to do · CIC PC lead<br>Required before install. PC research, not started; no date. Proof on this unit is not possible without a failure
 - **Freeze list: stick-v9, tmp-verify, p3-fix, app-signals, fault-list-read** — to do · CIC PC lead<br>Listed in the plan; merged at freeze after the second car pass
+- **HUD layout for gear, rpm, boost; speed is the factory readout** — to do · CIC PC lead<br>Existing full layout already shows gear, rpm, boost; stays blank until gear is confirmed
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>52 done or cancelled</summary>

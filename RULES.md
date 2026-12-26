@@ -24,6 +24,15 @@ The owner's words: "once task is added cannot be removed only cancelled with mes
 ## How it is enforced, and the limit
 `board.py` refuses: closing without a note, verifying your own work, reopening without a reason. Oversight runs `board.py audit` every check against a copy kept outside this repository, which reports removed items, rewritten history, removed requirements and hand edits, and tells the owner. This catches cheating; it cannot make it impossible, and `--by` is taken on trust.
 
+## Every 30 minutes (owner, Dec 25)
+
+The owner's words: "instruct all lead sessions pc or mac to update or add schedule to update the github board every 30 mins while session is active otherwise don't act".
+
+- Lead sessions, PC and Mac: keep one 30-minute timer (CronCreate or the app's equivalent) while you have work running. Each time, put your project's tasks, owners, states and header right.
+- Active means you or your workers are doing work. If not, do nothing: no board write, no checks, no waking workers, and remove the timer. Set it again when work starts.
+- Nothing changed: write nothing.
+- The timer only updates the board. It approves and starts nothing.
+
 ## How to update the board
 
 The board is the private repository `MrPineapple-0/project-board`; `README.md` there is what the owner reads. PC folder `C:\Users\Bmick\dlw\board`, Mac `~/project-board`. Every command pulls first and pushes each change. Never force-push, reset, rebase by hand or edit `README.md`.

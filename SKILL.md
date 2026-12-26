@@ -17,6 +17,15 @@ Every command gets the latest board first and pushes every change. Read `RULES.m
 4. Something only the owner can do: tell your lead or oversight; they run `board.py wait "..."`.
 5. If a command warns "NOT on GitHub", run `python board.py sync` when online. Never `git push --force`, reset or rewrite this repository.
 
+## Every 30 minutes (owner, Dec 25)
+
+The owner's words: "instruct all lead sessions pc or mac to update or add schedule to update the github board every 30 mins while session is active otherwise don't act".
+
+- Lead sessions, PC and Mac: keep one 30-minute timer (CronCreate or the app's equivalent) while you have work running. Each time, put your project's tasks, owners, states and header right.
+- Active means you or your workers are doing work. If not, do nothing: no board write, no checks, no waking workers, and remove the timer. Set it again when work starts.
+- Nothing changed: write nothing.
+- The timer only updates the board. It approves and starts nothing.
+
 Rules
 - Plain short words; no secrets, personal data, firmware or vehicle data.
 - "done" means checked. Say in the note if it is not reviewed.

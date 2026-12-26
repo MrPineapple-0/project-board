@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:32 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:34 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -160,14 +160,13 @@ As of Dec 26, 2:32 PM. Made by `board.py`; do not edit this page.
 - **Next build: full journey run** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Scan demo walk fails only sometimes. Testing the PC's fix three times now; then a Mac app screen check. Full run after the final merge
 - **Next build: small-window screen problems (bars covering content, overlap, demo date)** — waiting on car visit on the Mac to end · DRIVELOG · PC · Lead<br>Mac typecheck passed (6daf4de). Screen check and journeys 10/17/18 wait until the car cable is unplugged. PC review running
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: parked checks, small PC fixes, log verification and unverified marks (all merged); journey 18 explained; one full PC run and one journey run on the final version. NOT IN: car checks, cable-bench command, friend build. No build or CI run until the owner asks
-- **Mac car report tool: stop, parked check and request limits (CIC review)** — working · DRIVELOG · PC · Lead<br>Fix pushed (c809d21), affected PC tests pass. Second review and Mac build and rehearsal running. Do not run it on the car yet
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Each position and the pedal released and floored recorded
 - **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>Waits for the final version. Journey 18 is fixed; head is 624f8ea. Still open: owner choices on verification
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Found by the units worker. NOT yet in next build: decide after the combined review
 
-<details><summary>54 done or cancelled</summary>
+<details><summary>55 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -221,6 +220,7 @@ As of Dec 26, 2:32 PM. Made by `board.py`; do not edit this page.
 - **Next build: verify readings from drive logs** — done, unchecked · DRIVELOG · PC · Lead<br>Merged f3d48a7 after second review, affected tests and Mac typecheck. Full run waits for the final version. Not built, not tried on a car
 - **Next build: unverified mark in saved trips and exports** — done, unchecked · DRIVELOG · PC · Lead<br>Merged f3d48a7 after second review, affected tests and Mac typecheck. Full run waits for the final version. Not built, not tried on a car
 - **Car visit: Mac capture tool built and rehearsed** — done, unchecked · DRIVELOG · MAC · Lead<br>Mac report: built at 3c6b70c; report/survey rehearsed in sim, gear P and pedal against the fake server. In-gear R/N/D not rehearsed. Not run on a car
+- **Mac car report tool: stop, parked check and request limits (CIC review)** — done, unchecked · DRIVELOG · PC · Lead<br>Merged a2eb2c7 after second review and Mac build and rehearsal (their report). Not run on a car; running it needs the owner's word
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
 

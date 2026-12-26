@@ -152,6 +152,7 @@ As of Dec 26, 9:57 AM. Made by `board.py`; do not edit this page.
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Each position and the pedal released and floored recorded
 - **Cable-bench temporary-list readings: test first, then decide merge** — to do · DRIVELOG · PC · Lead<br>NOT in next build. Fixes on 91fac54 passed a fresh review. Do NOT take to this car: it would stop before writing, and the read-only check already reads the same five values. One minor record-decoding bug left open. Recommendation: leave unmerged
 - **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>IN next build. Mac only; after the PC fixes merge. Only failed journeys were rerun for build 34, and journey 10 has a known gap
+- **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Found by the units worker. NOT yet in next build: decide after the combined review
 
 <details><summary>41 done or cancelled</summary>
 

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 8:54 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:56 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -32,7 +32,7 @@ As of Dec 26, 8:54 AM. Made by `board.py`; do not edit this page.
 - **Same cut-short risk in restore and removal scripts** — waiting on the freeze · PC reviewer agent<br>Reviewed, in work/goal/next 0ea1908c; host tests only<br>Must: Cut copies run nothing; reviewed
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos** — needs you · owner<br>Stick run waits for version 9 (owner's choice). HUD photos can be taken any time, parked. Not an install
 - **Fix minor review findings** — working · PC agent<br>Started; needs separate review
-- **Rehearsal stick version 9** — working · PC agent<br>Built twice by Mac, identical; in PC review; write needs your yes
+- **Rehearsal stick version 9** — working · PC agent<br>Review passed; Mac matching files, then asks you to approve the write
 - **Mac build of rehearsal stick version 9** — working · CIC Mac support<br>Built twice, identical: 8dcadb6b. Waiting for the PC review; then ask the owner for the write yes
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results

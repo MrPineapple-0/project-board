@@ -94,7 +94,7 @@ As of Dec 25, 11:39 PM. Made by `board.py`; do not edit this page.
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
-- **Survey 1-5: merge** — to do · DRIVELOG · MAC · Lead<br>After the second review passes
+- **Survey 1-5: merge** — to do · DRIVELOG · MAC · Lead<br>Sent c8770e5 to Mac lead; delivery not confirmed
 - **Fix the valid audit findings** — to do · DRIVELOG · PC · Lead<br>Owner: every valid one, small too; ask if it changes goal or behaviour. Split with Mac after the audit
 - **Final full test before build 34** — to do · DRIVELOG · MAC · Lead<br>One full run on the final version, after survey merge and audit fixes. Build 34 needs the owner's yes
 

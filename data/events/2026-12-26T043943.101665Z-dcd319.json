@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T04:39:43.101665Z", "by": "DRIVELOG · PC · Lead", "task": "Survey 1-5: second review", "owner": null, "state": "done", "note": "Passed: c8770e5, 3 fixes. Affected tests only; 1 known failure the Mac's fix covers.", "req": null, "on": null}

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T22:12:52.837283Z", "by": "CIC PC lead", "task": "HUD layout for gear, rpm, boost; speed is the factory readout", "owner": "PC agent hud-signals", "state": "working", "note": "Owner said start: gear, rpm, speed, boost; also installer gear support and gear follow-ups. ETA about 1 h for code; car proof later", "req": null, "on": null}

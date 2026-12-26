@@ -1,0 +1,1 @@
+{"p": "owner", "kind": "wait", "at": "2026-12-26T04:20:00.027673Z", "by": "CIC PC lead", "what": "Say yes or no to the probe stick (needed to confirm engine readings)", "note": "It sends read requests to the car, held under D38. Asked after visit 1; nothing to do yet.", "close": null, "when": "later"}

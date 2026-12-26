@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T02:40:03.322379Z", "by": "DRIVELOG · MAC · Lead", "task": "Mac merge and full test of everything", "owner": null, "state": "working", "note": "All reviewed packages merged and pushed (f5e0ce1); unit tests and typecheck pass. Journey tests running now.", "req": null, "on": null}

@@ -17,7 +17,7 @@ As of Dec 25, 9:40 PM. Made by `board.py`; do not edit this page.
 ## CIC Deck — install NO-GO
 
 - **Gear reading** — needs you · CIC PC lead<br>Needs your cable test first<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final
-- **Combined branch and the one full check** — waiting on rev-code, then the freeze · PC agent combined<br>fc6185d8 sent to review; partial tests pass, one app test flaky on the base too; full check not run<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
+- **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>rev-code: fc6185d8 mergeable once the one full check passes on the final version; not a yes for install, stick or car<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
 - **Fix permanent lock after a cut update or removal** — working · PC agent install-lock<br>Named cuts fixed, 672b82ae, sent to rev-code (partial tests). Two more locks on a cut Settings update found; agent on them<br>Must: the three lock cuts named in sim-repeat-01570c8e.md recover, with tests; reviewed by rev-code
 - **Review: install-lock 672b82ae** — working · rev-code (Mac)<br>Read; tests running one at a time<br>Must: Shortened records recover; other text is still refused; Damaged parked app case checked, also with a bad copy on the stick; Pins checked

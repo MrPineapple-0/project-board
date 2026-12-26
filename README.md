@@ -1,10 +1,6 @@
 # Project board
 
-As of Dec 26, 1:14 AM. Made by `board.py`; do not edit this page.
-
-## Warning
-
-- **Jeep: the iPhone rejected the development certificate (19 of 19). Real CarPlay needs an Apple-issued accessory identity or chip; Jeep lead is checking whether the radio has one**
+As of Dec 26, 1:15 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -142,7 +138,7 @@ As of Dec 26, 1:14 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>23 closed items you were asked for</summary>
+<details><summary>24 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -167,5 +163,6 @@ As of Dec 26, 1:14 AM. Made by `board.py`; do not edit this page.
 - **Jeep Mac test: say what mfi-local-auth and mfi_local_dist in iCloud Claude File Transfer are and whether they should stay (nothing has read or used them); also OK the cargo build on the Mac**<br>Owner: files are the GitHub repo mocks, ignore; cargo build yes
 - **Jeep Mac test: in a Mac session, type: Run iCloud Claude File Transfer/jeep-carplay-mac-test/MAC-STEPS.md, I OK cargo build**<br>Sent to JEEP MAC Support; it may ask for your yes in its chat
 - **Drive Log: may the Mac build 34 after merge and tests? It is holding and asking you; answer in the Drive Log Mac chat (local build, no CI)**<br>Owner: yes if all pending work is done then yes build 34
+- **Jeep: the iPhone rejected the development certificate (19 of 19). Real CarPlay needs an Apple-issued accessory identity or chip; Jeep lead is checking whether the radio has one**<br>Lead: no chip on record for this radio; planned routes use a dongle or MFi box for sign-in (72ef84f)
 
 </details>

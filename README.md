@@ -17,6 +17,7 @@ As of Dec 26, 8:33 AM. Made by `board.py`; do not edit this page.
 
 ## CIC Deck — car visit 11:00 ET: v9 stick in preparation (go/no-go 10:00, else written v8); cable P test check with Mac pending; install NO-GO
 
+- **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Mac stays builder; does not affect the visit
 - **Gear reading** — needs you · CIC PC lead<br>Needs your cable test first<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>rev-code: fc6185d8 mergeable once the one full check passes on the final version; not a yes for install, stick or car<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
@@ -30,7 +31,6 @@ As of Dec 26, 8:33 AM. Made by `board.py`; do not edit this page.
 - **Same cut-short risk in restore and removal scripts** — waiting on the freeze · PC reviewer agent<br>Reviewed, in work/goal/next 0ea1908c; host tests only<br>Must: Cut copies run nothing; reviewed
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos** — needs you · owner<br>Stick run waits for version 9 (owner's choice). HUD photos can be taken any time, parked. Not an install
 - **Second read of English fault list** — working · PC agent<br>Started; nothing merged
-- **PC build of stick ZIP matches Mac** — working · PC agent<br>Checking; host only
 - **Fix minor review findings** — working · PC agent<br>Started; needs separate review
 - **Rehearsal stick version 9** — working · PC agent<br>Built twice by Mac, identical; in PC review; write needs your yes
 - **Mac build of rehearsal stick version 9** — working · CIC Mac support<br>Built twice, identical: 8dcadb6b. Waiting for the PC review; then ask the owner for the write yes

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T23:10:35.555962Z", "by": "CIC PC lead", "task": "Phase 3: car pack, freeze, checks, install files", "owner": null, "state": null, "note": "Blocker: Phase 2 results. No date.", "req": ["Proof: one frozen commit, one full check with every skip named, SH4 build, ZIPs hashed, rehearsal stick; rev-code re-runs independently"], "on": null}

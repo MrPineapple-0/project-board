@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 4:43 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 4:44 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -20,7 +20,7 @@ As of Dec 26, 4:43 PM. Made by `board.py`; do not edit this page.
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>Candidate 0ea1908c (+ v9 wait text); the one full check runs on the frozen version<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Car capture list for CIC and Drive Log** — needs you · Owner at car; CIC Mac support runs<br>Updated after review: no car report; quick check engine computer only. Mac now sees the Ethernet adapter (15:41 ET); Mac battery low
 - **Gear reading** — working · CIC PC lead<br>Candidate found for P, R, N, D; second pass and the car route still needed<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final
-- **Fix the temporary-file check the car failed** — working · PC agent tmp-verify<br>Install would refuse at its first check; nothing changes on the car. Fix on its own branch
+- **Fix the temporary-file check the car failed** — working · PC agent tmp-verify<br>Fix pushed (f01011ab), focused tests pass; under review. Needs a new unit build before the next rehearsal stick
 - **Phase 1: gear, HUD layout and performance page** — working · PC agent app-signals<br>Unconfirmed values stay off or marked
 - **Offline replay of today's car captures for testing** — working · CIC PC lead with Drive Log PC lead<br>Recorded gear replies feed host tests; no car use. Drive Log gathering its list
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md

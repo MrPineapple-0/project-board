@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T23:26:22.658383Z", "by": "CIC PC lead", "task": "CIC own disk check (not passed)", "owner": null, "state": null, "note": "Blocker: no safe method proven. No ETA.", "req": ["Proof: a read-only file system check of the unit's disk with no errors, or a written owner deferral; checked by rev-code"], "on": null}

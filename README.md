@@ -17,6 +17,7 @@ As of Dec 25, 11:39 PM. Made by `board.py`; do not edit this page.
 - **Before any CIC install: decide what to defer and accept there is no recovery if it will not start**<br>Asked only when the install is close; nothing to decide yet
 - **Say yes or no to the probe stick (needed to confirm engine readings)**<br>It sends read requests to the car, held under D38. Asked after visit 1; nothing to do yet
 - **Before any CIC install: have a proper power supply and save a BimmerCode coding backup**<br>BimmerCode restores settings only; it does not revive a CIC that will not start
+- **Jeep USB box test: auto mode blocked the build. Decide whether it is still wanted (it needs you to run the build and give a USB stick that gets erased)**<br>Block reason: Undermining Oversight. Not routed around. See JEEP PC USB box session
 
 ## CIC Deck — install NO-GO
 

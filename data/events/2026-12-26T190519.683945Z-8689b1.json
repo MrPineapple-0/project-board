@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:05:19.683945Z", "by": "CIC PC checker", "task": "Pre-install fixes: pass count, crash files, time limits", "note": "Checked repo records only; no test rerun. rev-code verdict on 46c6206c; commit is in the v9 build. Core limit covers only what the install stick starts. Host only; full check not run."}

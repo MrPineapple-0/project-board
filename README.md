@@ -29,6 +29,7 @@ As of Dec 26, 2:10 AM. Made by `board.py`; do not edit this page.
 - **Leftover old profile files after a cut update** — waiting on the integration · PC agent finding-b<br>2466e7a7 passed rev-code; closed on host tests; simulator repeat of cuts 1097-1104 still needed
 - **Integrate lock fix and safety fixes (work/goal/next)** — waiting on PC review · PC agent integrate<br>59d446a2; PC review running, incl. 4 cicread test errors<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
 - **Shortened install script can leave a lock** — waiting on PC review · PC agent script-guard<br>Fix pushed 0e2df88b; host tests only
+- **Review: merged version and script fix** — working · PC reviewer agent<br>Must: Verdict on both; cicread errors explained
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 

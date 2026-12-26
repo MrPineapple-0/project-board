@@ -70,8 +70,8 @@ As of Dec 25, 9:21 PM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 not made
 
-- **F/G 18: review of 11 to 17** — waiting on F/G 16 · DRIVELOG · PC · Lead<br>Starts after 16, by a second reviewer<br>Must: Verdict per package
 - **Mac merge and full test of everything** — waiting on DriveLog PC Linker · DRIVELOG · MAC · Lead<br>All PC packages are pushed and being audited. Checks of packages 15 and 17 still running here; nothing merged until reviewed<br>Must: Journey tests as one run
+- **F/G 18: review of 11 to 17** — working · DRIVELOG · PC · Lead<br>Second reviewer started on claude/fg-review2<br>Must: Verdict per package
 - **Build 34 to iPhone and Mac** — to do · DRIVELOG · MAC · Lead<br>After the full test, with the owner's yes. Last install is build 33
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (branch claude/enet-gear). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown

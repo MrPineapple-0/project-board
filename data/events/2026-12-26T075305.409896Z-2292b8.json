@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "verify", "at": "2026-12-26T07:53:05.409896Z", "by": "DRIVELOG · PC · Lead", "task": "F/G 5: gearbox, battery, motor reads", "note": "Reviewed, merged eee0cdd; later wired into screens. Simulated only. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car."}

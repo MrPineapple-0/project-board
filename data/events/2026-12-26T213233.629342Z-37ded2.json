@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T21:32:33.629342Z", "by": "CIC PC lead", "task": "Phase 1: probe stick so the unit reads rpm, coolant, gear itself", "owner": "CIC PC lead", "state": "todo", "note": "Mac build step; running it needs your yes", "req": null, "on": null}

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:07 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:08 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -194,7 +194,7 @@ As of Dec 26, 6:07 PM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 on the iPhone, not tried on a car
 
-- **Cable-bench temporary-list readings: test first, then decide merge** — needs you · DRIVELOG · PC · Lead<br>No car test is worth running: it would stop before writing and the read-only check already reads the same values. Needs your choice: leave unmerged (recommended), or keep working on it
+- **Cable-bench temporary-list readings: test first, then decide merge** — needs you · DRIVELOG · PC · Lead<br>No car test is worth running: it would stop before writing and the read-only check already reads the same values. Needs your choice: leave unmerged (recommended), or keep working on it<br>Must: Owner says merge or leave; checked by PC lead. Blocker: owner
 - **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless chosen: Demo button on Drive after setup; red for BMW formula; one VIN rule for both share buttons; hex addresses on everyday screens; four names each for two screens. Not yet checked whether since settled
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo
 - **Build 35 to iPhone (after the next-build merges)** — waiting on PC merges of the next-build work · DRIVELOG · MAC · Lead<br>Owner's words as relayed by the Mac lead: 'add the signals and push to app'. Not said to the PC session directly. No build or CI run yet; Mac app stays closed with a car cable in until tap-to-connect is merged

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T21:11:53.391472Z", "by": "CIC PC lead", "task": "Fix the temporary-file check the car failed", "owner": "PC agent tmp-verify", "state": "working", "note": "Install would refuse at its first check; nothing changes on the car. Fix on its own branch", "req": null, "on": null}

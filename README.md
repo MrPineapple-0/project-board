@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:06 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:07 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -131,11 +131,11 @@ As of Dec 26, 9:06 AM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 on the iPhone, not tried on a car
 
+- **Cable-bench temporary-list readings: test first, then decide merge** — working · DRIVELOG · PC · Lead<br>Fixing the four review findings on its branch; fresh review to follow. Unmerged, no car
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
-- **Cable-bench temporary-list readings: test first, then decide merge** — to do · DRIVELOG · PC · Lead<br>PC review done: NOT ready for a car. Needs the base cable fix, a drain before each request and a better fake server. Unit tests pass; the command itself can't build on Windows, so the Mac must rehearse it after fixes. Unmerged
 
 <details><summary>38 done or cancelled</summary>
 

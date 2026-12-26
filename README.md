@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:24 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:25 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -158,7 +158,6 @@ As of Dec 26, 2:24 PM. Made by `board.py`; do not edit this page.
 - **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless chosen: Demo button on Drive after setup; red for BMW formula; one VIN rule for both share buttons; hex addresses on everyday screens; four names each for two screens. Not yet checked whether since settled
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo
 - **Next build: full journey run** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Scan demo walk fails only sometimes. Testing the PC's fix three times now; then a Mac app screen check. Full run after the final merge
-- **Check the Mac app screens** — working · DRIVELOG · MAC · Lead<br>Owner said yes to a local Mac build (relayed by Oversight). Mac lead asked, after the journey 18 runs. No CI, no phone build
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: parked checks, small PC fixes, log verification and unverified marks (all merged); journey 18 explained; one full PC run and one journey run on the final version. NOT IN: car checks, cable-bench command, friend build. No build or CI run until the owner asks
 - **Mac car report tool: stop, parked check and request limits (CIC review)** — working · DRIVELOG · PC · Lead<br>Review says do not run the report command on the car until fixed. PC worker fixing; then review and Mac build. Car check (engine only) unaffected
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
@@ -167,7 +166,7 @@ As of Dec 26, 2:24 PM. Made by `board.py`; do not edit this page.
 - **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>Waits for the final version. Journey 18 is fixed; head is 624f8ea. Still open: owner choices on verification
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Found by the units worker. NOT yet in next build: decide after the combined review
 
-<details><summary>53 done or cancelled</summary>
+<details><summary>54 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -189,6 +188,7 @@ As of Dec 26, 2:24 PM. Made by `board.py`; do not edit this page.
 - **Mac merge and full test of everything** — done, unchecked · DRIVELOG · MAC · Lead<br>Build 34 merged, tested and installed. Journeys that failed were rerun after the fix; the rest were not rerun on the final head<br>Must: Journey tests as one run
 - **Build 34 to iPhone and Mac** — done, unchecked · DRIVELOG · MAC · Lead<br>Owner confirmed it opens on the iPhone. Not tried on a car
 - **Engine and gearbox signal check on the owner's car** — done · ENET read and signal discovery<br>One read-only round done; results in docs/mac-bench.md, merged. Values not checked against a second instrument<br>Checked by DriveLog PC checker: Checker: docs/mac-bench.md on the line records the read-only round (178 answered, 21 refused). The car results themselves cannot be re-checked here; values not confirmed by a second instrument
+- **Check the Mac app screens** — done, unchecked · DRIVELOG · MAC · Lead<br>Checked in demo at the default window: 4 problems found (Mac report). Not checked: resize, Live data, Gauges, Modules, Car check, Advanced, verification screens
 - **Car check screen (parked only, with export)** — done · DRIVELOG · PC · Lead<br>Merged 6ac232a after second review; typecheck and journeys 22-26 pass on the Mac. Not tried on a car<br>Checked by DriveLog PC checker: Checker: Merge 6ac232a is on the line; screen, parked rule and report tests are there and pass. Typecheck and journeys 22-26: Mac result not re-run. On f1511c2: PC swift test 1905 core and 100 reader, 1 skip each, 0 fail (stand-ins; 4 test files left out); tools Python 549, only the 2 known failures. iOS app not compiled here; not tried on a car
 - **Survey 1: quick run by default, full run on request** — done · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car<br>Checked by DriveLog PC checker: Checker: Commit 46c0f91 and tests on the line. Note outdated: merged at 1601245. Typecheck: Mac result not re-run. On f1511c2: PC swift test 1905 core and 100 reader, 1 skip each, 0 fail (stand-ins; 4 test files left out); tools Python 549, only the 2 known failures. iOS app not compiled here; not tried on a car
 - **Survey 2: reports into coverage per engine family** — done · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car<br>Checked by DriveLog PC checker: Checker: tools/survey_coverage.py and its test on the line. Note outdated: merged at 1601245. No real report counted. On f1511c2: PC swift test 1905 core and 100 reader, 1 skip each, 0 fail (stand-ins; 4 test files left out); tools Python 549, only the 2 known failures. iOS app not compiled here; not tried on a car

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T22:10:21.037296Z", "by": "CIC PC lead", "task": "HUD layout for gear, rpm, boost; speed is the factory readout", "owner": "CIC PC lead", "state": "todo", "note": "Existing full layout already shows gear, rpm, boost; stays blank until gear is confirmed", "req": null, "on": null}

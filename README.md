@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 10:05 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 10:06 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -22,7 +22,7 @@ As of Dec 25, 10:05 PM. Made by `board.py`; do not edit this page.
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>rev-code: fc6185d8 mergeable once the one full check passes on the final version; not a yes for install, stick or car<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
 - **Review: install-lock 672b82ae** — waiting on PC agent install-lock · rev-code (Mac)<br>Not yet mergeable. Shortened records and pins are fine (req 1 and 3 met). Damaged-app rule needs one fix (req 2 checked): a changed copy on the stick locks a car whose app is healthy. A way to fix it is posted in docs/lead/chat/rev-code.md<br>Must: Shortened records recover; other text is still refused; Damaged parked app case checked, also with a bad copy on the stick; Pins checked
-- **Fix permanent lock after a cut update or removal** — working · PC agent install-lock<br>rev-code: 672b82ae not mergeable, one must-fix (healthy app can stay locked); finding A fine. Agent fixing it with the two extra lock cases<br>Must: the three lock cuts named in sim-repeat-01570c8e.md recover, with tests; reviewed by rev-code
+- **Fix permanent lock after a cut update or removal** — working · PC agent install-lock<br>Owner: drop the damaged-app change, keep the lock fix, try the two Settings-update locks once, then decide the best course<br>Must: the three lock cuts named in sim-repeat-01570c8e.md recover, with tests; reviewed by rev-code
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results

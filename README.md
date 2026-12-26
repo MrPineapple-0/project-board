@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:42 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:47 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -75,7 +75,7 @@ As of Dec 26, 9:42 AM. Made by `board.py`; do not edit this page.
 ## Jeep 430N — flash NO-GO
 
 - **Live CarPlay on emulated screen** — working · Mac support<br>Stays with Mac - PC genuinely cannot do this one. It uses Apple's CarPlay Simulator (docs/carplay.md 'Wired CarPlay on this Mac'), a macOS-only Apple developer tool bundled with Xcode's Additional Tools; there is no Windows/PC equivalent. ETA: not started yet, held under the 3-worker cap behind tonight's flash-verdict work (PLAN-TO-DONE.md 7a)
-- **Boot blank-backup fix** — working · Update-map + Loader (built, in final test)<br>Version 8 built (0a877be1...). 121/121 on 4 scripts incl. the audit's exact scenario. Final full run (bad sticks + full stock comparison) was going as of 09:00; ETA: next status check, run started ~09:00, comparable past full runs took 20-40 min - check again at 09:30-09:45 cycle. Then to review (independent, wrote none of it)<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
+- **Boot blank-backup fix** — working · Review (independent check, wrote none of it)<br>Built, version 8 (0a877be1...). Final full run PASSED 14/14 (check.py, 17 min) - every acceptance criterion now verified, including bad sticks, full stock comparison, a 212-cut sweep, and the audit's exact main-blank/backup-good scenario. Commit 947f3c2. ETA: ready for review now; review's own ETA not yet given, ask them directly<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
 - **Two-cut write-order fix (SetLoadingInfo)** — working · Update-map<br>35/35+32/32+48/48 passed incl. audit's exact scenario. Final full run going as of 09:00, same run as 'Boot blank-backup fix' row - see that row for ETA. Nothing more needed from loader on this specific item
 - **USB mass-storage dispatcher trace** — working · Loader<br>Root cause found: not an instruction-budget issue - loader's own test device descriptor (ms_cfg[]) was missing bNumEndpoints, so bInterfaceClass read as 6 not 8; the real firmware correctly rejected it as 'Not found Mass Storage Interface Descriptor' every run. Own test-harness bug, not a firmware or model gap. Fixed, rebuilt, retest running since 09:29. ETA: ~09:44
 - **Audit B: does MAIN program's own SetLoadingInfo (0x1998B332) have the same hole** — working · Loader + Update-map<br>Owner, 2026-12-26: 'carry on closing gaps, finish full work' covers this - in scope, no longer a separate scope question. Assigned to the same team doing the update-program fix, since it's the identical routine in a different file (MAIN_APL_CPU0.mbi). ETA: design this week, after v8 review clears (same people, sequenced)

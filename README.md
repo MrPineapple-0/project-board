@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 8:40 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:41 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -144,7 +144,7 @@ As of Dec 26, 8:40 AM. Made by `board.py`; do not edit this page.
 - **F/G 18: review of 11 to 17** — done, unchecked · DRIVELOG · PC · Lead<br>claude/fg-review2 be20f6c. 11, 12, 13, 17 passed; 15 needs one UI test line fixed (sent to Mac lead). No tests rerun; iOS not compiled<br>Must: Verdict per package
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged and pushed; Swift and bench tests, typecheck and a simulated run pass. Report has no VIN per tests. Not run on a car; not reviewed by a second session<br>Must: Tested on the simulated car; report has no VIN
 - **Mac merge and full test of everything** — done, unchecked · DRIVELOG · MAC · Lead<br>Build 34 merged, tested and installed. Journeys that failed were rerun after the fix; the rest were not rerun on the final head<br>Must: Journey tests as one run
-- **Build 34 to iPhone and Mac** — done, unchecked · DRIVELOG · MAC · Lead<br>Installed on the iPhone and built on the Mac from the merged head. Not opened or checked yet; not tried on a car
+- **Build 34 to iPhone and Mac** — done, unchecked · DRIVELOG · MAC · Lead<br>Mac reports 0.1.7 build 34 installed on the iPhone, version confirmed; not opened yet (phone was locked). Not tried on a car
 - **Engine and gearbox signal check on the owner's car** — done, unchecked · ENET read and signal discovery<br>One read-only round done; results in docs/mac-bench.md, merged. Values not checked against a second instrument
 - **Car check screen (parked only, with export)** — done, unchecked · DRIVELOG · PC · Lead<br>Merged 6ac232a after second review; typecheck and journeys 22-26 pass on the Mac. Not tried on a car
 - **Survey 1: quick run by default, full run on request** — done, unchecked · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car

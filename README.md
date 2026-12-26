@@ -25,10 +25,10 @@ As of Dec 26, 1:49 AM. Made by `board.py`; do not edit this page.
 - **Pre-install fixes: file-system checks** — waiting on the integration · PC agent preinstall-disk<br>a1235d56 passed rev-code; car disk check stays NO-GO<br>Must: No false pass; car disk checked read-only; reviewed by rev-code
 - **Pre-install fixes: pass count, crash files, time limits** — waiting on the integration · PC agent preinstall-guards<br>46c6206c passed rev-code<br>Must: PASS needs 30 parts; no core files; time limits; reviewed by rev-code
 - **Leftover old profile files after a cut update** — waiting on the integration · PC agent finding-b<br>2466e7a7 passed rev-code; closed on host tests; simulator repeat of cuts 1097-1104 still needed
+- **Fault list English translation** — working · PC agent fault-list<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Integrate lock fix and safety fixes (work/goal/next)** — working · PC agent integrate<br>All four branches merged and pushed (59d446a2); agent finishing tests; PC review next<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
 - **Shortened install script can leave a lock** — working · PC agent script-guard<br>Fix copie_scr.sh after the integration; then rev-code
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
-- **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>24 done or cancelled</summary>

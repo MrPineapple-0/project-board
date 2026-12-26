@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 9:21 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 9:25 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -71,14 +71,13 @@ As of Dec 25, 9:21 PM. Made by `board.py`; do not edit this page.
 ## Drive Log — F/G resumed; build 34 not made
 
 - **Mac merge and full test of everything** — waiting on DriveLog PC Linker · DRIVELOG · MAC · Lead<br>All PC packages are pushed and being audited. Checks of packages 15 and 17 still running here; nothing merged until reviewed<br>Must: Journey tests as one run
-- **F/G 18: review of 11 to 17** — working · DRIVELOG · PC · Lead<br>Second reviewer started on claude/fg-review2<br>Must: Verdict per package
 - **Build 34 to iPhone and Mac** — to do · DRIVELOG · MAC · Lead<br>After the full test, with the owner's yes. Last install is build 33
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (branch claude/enet-gear). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool built (claude/enet-gear 4de6ef4), not merged; gear runs not done in every position<br>Must: Each position and the pedal released and floored recorded
 
-<details><summary>19 done or cancelled</summary>
+<details><summary>20 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done, unchecked · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car
 - **F/G 2: engine matching** — done, unchecked · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car
@@ -95,6 +94,7 @@ As of Dec 25, 9:21 PM. Made by `board.py`; do not edit this page.
 - **F/G 15: promised items not yet built** — done, unchecked · PC worker B<br>claude/fg-leftovers 5fd4c67. 9 built, 3 listed with reasons. PC tests: no new failures. App code not typechecked, not reviewed, not tried on a car<br>Must: Each built or listed with the reason
 - **F/G 16: code and safety audit, support matrix** — done, unchecked · DRIVELOG · PC · Lead<br>claude/fg-audit 3841ae0. 1 medium fix, findings listed; PC tests pass (2 known Python failures). iOS not compiled, nothing on a car<br>Must: Findings fixed or listed
 - **F/G 17: full test plan and Windows test failures** — done, unchecked · PC worker C<br>claude/fg-finaltest e958a15. Test plan written; the 5 Windows failures handled (4 test fixes, 1 stand-in). New journey tests never compiled or run. Not reviewed. Survey tool sends about 800 requests: do not run on the car without the owner's yes<br>Must: One full run on the final version
+- **F/G 18: review of 11 to 17** — done, unchecked · DRIVELOG · PC · Lead<br>claude/fg-review2 be20f6c. 11, 12, 13, 17 passed; 15 needs one UI test line fixed (sent to Mac lead). No tests rerun; iOS not compiled<br>Must: Verdict per package
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged and pushed; Swift and bench tests, typecheck and a simulated run pass. Report has no VIN per tests. Not run on a car; not reviewed by a second session<br>Must: Tested on the simulated car; report has no VIN
 - **Engine and gearbox signal check on the owner's car** — done, unchecked · ENET read and signal discovery<br>One read-only round done; results in docs/mac-bench.md, merged. Values not checked against a second instrument
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed

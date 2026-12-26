@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 3:19 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 3:29 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -74,6 +74,7 @@ As of Dec 26, 3:19 AM. Made by `board.py`; do not edit this page.
 - **Check-before-write (exit-checklist item 4, corrupted-image case)** — waiting on review (independent check of v2) · Update images<br>V2 implements both of review's hard checks plus a third of its own (reject writes outside flash 0x0C0000-0xFFFFFF). New media_check.py covers the one gap the radio-side code can't see (is SWDL_RHB_APL.lst itself present). Tested against review's own rename-dodge case plus 6 variants, the good stock set, the real joined pair, 8 bad-file sets - all refused or passed as designed. Hardware's note: a pass here tests the write path only, never the decoder - don't call it CarPlay-validated
 - **Sound/call hooks in dg_task and CarPlay screen plane with rear-camera yield** — working · Radio USB<br>Hardware's file breakdown (02:28): decoder is a separate file in neither .mbi, CPU1 needs a manual console command to start, dongle jump to 0x24000000 unchecked (radio-usb building a guard now, commit f825c8d). No owner yet for the decoder-into-real-RAM design - leading reason Track 3 stays NO-GO<br>Must: dg_task calls au_write on AudioData, au_poll at least every 100 ms (also while a picture decodes), au_stop on unplug, error and exit; Viewer polls the rear-camera state (0x1C29F80C, 7 = active) and yields the screen whenever the camera is active
 - **Build a USB mass-storage device model for the emulator (unblocks proven-recovery exit-checklist items 1-4)** — working · Loader<br>Resumed: owner asked idle workers to pick up open to-dos while usage allows. Investigating why Map Update dispatch never triggers with the model present, at two different attach timings
+- **Review: media pre-check version 2 and stick checker** — working · JEEP review<br>Reviewing<br>Must: loader refused under any name; bad media refused before any write; stick checker tested with bad sticks
 
 <details><summary>18 done or cancelled</summary>
 

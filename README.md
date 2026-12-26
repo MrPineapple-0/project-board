@@ -94,7 +94,7 @@ As of Dec 26, 1:10 AM. Made by `board.py`; do not edit this page.
 ## Drive Log — F/G resumed; build 34 not made
 
 - **Mac merge and full test of everything** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Car check and survey work merged and pushed (1601245): Swift, typecheck, bench, simulated survey and both rerun journeys pass. Next: audit fixes<br>Must: Journey tests as one run
-- **Build 34 to iPhone and Mac** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>On hold for the five survey items (PC lead: owner's words). Audit fixes may also be included. Needs the owner's yes to build
+- **Build 34 to iPhone and Mac** — waiting on audit fixes, review, merge and final full test · DRIVELOG · MAC · Lead<br>Oversight relays owner: 'yes if all pending work is done then yes build 34'. Mac lead builds locally after that
 - **App audit and enrichment fixes (Fable)** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>PC has 19 commits on claude/fg-auditfix (ffcaa8c), not yet reported reviewed. Watch compile error found in a trial, not retested. Build 34 needs the owner's yes<br>Must: Each finding checked before it is changed; behaviour or goal changes go to the owner
 - **Fix the valid audit findings** — working · DRIVELOG · PC · Lead<br>PC worker on claude/fg-auditfix from 9f8892a, pushes after each finding. No car, no build
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet

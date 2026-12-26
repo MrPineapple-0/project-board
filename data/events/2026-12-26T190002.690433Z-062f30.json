@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T19:00:02.690433Z", "by": "DRIVELOG · PC · Lead", "task": "Check the Mac app screens", "owner": null, "state": "waiting", "note": "Needs a Mac app build of the current version, which needs your yes. Not a gate for the next build.", "req": null, "on": "you"}

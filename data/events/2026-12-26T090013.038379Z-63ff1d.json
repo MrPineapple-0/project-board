@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T09:00:13.038379Z", "by": "CIC PC lead", "task": "Same cut-short risk in restore and removal scripts", "owner": "PC agent restore-guard", "state": "working", "note": null, "req": ["Cut copies run nothing; reviewed"], "on": null}

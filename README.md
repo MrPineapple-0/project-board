@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 1:32 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:39 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -143,7 +143,7 @@ As of Dec 26, 1:32 PM. Made by `board.py`; do not edit this page.
 
 - **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless chosen: Demo button on Drive after setup; red for BMW formula; one VIN rule for both share buttons; hex addresses on everyday screens; four names each for two screens. Not yet checked whether since settled
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo
-- **Next build: full journey run** — waiting on the owner · DRIVELOG · MAC · Lead<br>Car visit not done as far as known. Mac bench tool built and rehearsed on the fake car. Rerun of the one failed journey still waits; it will come with the next full run
+- **Next build: full journey run** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Log verification fix typechecks on the Mac. The one full journey run comes after the PC merges it
 - **Next build: verify readings from drive logs** — waiting on Jeep test on the PC, then PC full run · DRIVELOG · PC · Lead<br>Mac typecheck passed at 2422a9c. PC full test run queued behind the Jeep test; then merge and Mac journey run. Not built
 - **Next build: unverified mark in saved trips and exports** — waiting on Jeep test on the PC, then PC full run · DRIVELOG · PC · Lead<br>Mac typecheck passed at 2422a9c. PC full test run queued behind the Jeep test; then merge and Mac journey run. Not built
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: parked checks and small PC fixes (merged); log verification and unverified marks (building); one journey run on the final version. NOT IN: car checks, cable-bench command, friend build. No build or CI run until the owner asks

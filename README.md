@@ -20,12 +20,11 @@ As of Dec 25, 9:40 PM. Made by `board.py`; do not edit this page.
 - **Combined branch and the one full check** — waiting on rev-code, then the freeze · PC agent combined<br>fc6185d8 sent to review; partial tests pass, one app test flaky on the base too; full check not run<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
 - **Fix permanent lock after a cut update or removal** — working · PC agent install-lock<br>Named cuts fixed, 672b82ae, sent to rev-code (partial tests). Two more locks on a cut Settings update found; agent on them<br>Must: the three lock cuts named in sim-repeat-01570c8e.md recover, with tests; reviewed by rev-code
-- **Review: combined branch fc6185d8** — working · rev-code (Mac)<br>Must: All six branches contained at the reviewed commits, merges read; SH4 compile and focused tests with their results; Verdict posted with what was not run
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>14 done or cancelled</summary>
+<details><summary>15 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done, unchecked · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -41,6 +40,7 @@ As of Dec 25, 9:40 PM. Made by `board.py`; do not edit this page.
 - **Check of the finished rehearsal ZIP 8b81b5a3** — done, unchecked · rev-code (Mac)<br>OK. Rebuilt from caaf6bfc with my own compiled programs: byte for byte the same (req 1 met). Scripts and all 20 program files match (req 2 met). Posted in docs/lead/chat/rev-code.md. Not run: full check, anything on the car. The owner's yes to the SHA-256 is still needed<br>Must: Same file from an independent rebuild; Every file in the ZIP matches the reviewed commit caaf6bfc
 - **Final fresh review of the written rehearsal stick** — done, unchecked · CIC Mac support<br>Fresh Opus agent, requirement met: no must-fix; safe to plug in parked. Crash files could be more than one. 9 tests rerun, full check not run, nothing tried on the car<br>Must: Independent review of the code and evidence before the owner plugs the stick in
 - **Review: page rule in the installer's release check** — done, unchecked · rev-code (Mac)<br>822b3b3e mergeable, posted in docs/lead/chat/rev-code.md. Real files: the withdrawn libraries are refused, all current ones accepted (req 1 met). 22 of 22 tests, 6 broken versions noticed. Not run: whole installer suite, mksh, full check (req 2 met). One merge conflict with caaf6bfc in the test counts file<br>Must: Withdrawn libraries refused, current ones accepted, tried with real files; Verdict posted with what was not run
+- **Review: combined branch fc6185d8** — done, unchecked · rev-code (Mac)<br>Mergeable after the one full check on the final version. All six branches in, merges read (req 1 met). Car compile 51 of 51 steps; focused tests all pass (req 2 met). Posted in docs/lead/chat/rev-code.md with what was not run: full check, gate, full mksh, remaining suites (req 3 met)<br>Must: All six branches contained at the reviewed commits, merges read; SH4 compile and focused tests with their results; Verdict posted with what was not run
 
 </details>
 

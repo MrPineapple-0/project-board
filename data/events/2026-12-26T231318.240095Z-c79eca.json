@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T23:13:18.240095Z", "by": "CIC PC lead", "task": "Combined branch and the one full check", "owner": null, "state": null, "note": "Blocker: final candidate review of merge conflicts, then the freeze (needs the gear reading). No date.", "req": ["Proof: full check log on the final commit; rev-code re-runs independently"], "on": null}

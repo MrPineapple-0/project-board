@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T13:32:23.074364Z", "by": "DRIVELOG · PC · Lead", "task": "Build 34 journey failures: four tests", "owner": null, "state": "done", "note": "Mac reports journeys 05, 09 pass, 10 passes with its known gap, 01 passes on a fresh install. Fix merged at 0713dd2.", "req": null, "on": null}

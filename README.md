@@ -39,7 +39,6 @@ As of Dec 26, 6:30 PM. Made by `board.py`; do not edit this page.
 - **Installer and car-data support for the gear selector, and review follow-ups** — to do · CIC PC lead<br>Installer and car pack support is in commit 76dd313f (partial tests). Timeout and late-reply fixes not confirmed. Blocker: needed before the freeze; no ETA<br>Must: Proof: installer, final checks and car pack accept only the pinned selector gear profile; a timeout shows dashes and a late reply never counts as current, each with a test; independent review
 - **Boost: wire the manifold reading** — to do · CIC PC lead<br>Manifold candidate is in commit f83ec3ce, unconfirmed. Blocker: a drive after install. No date<br>Must: Proof: host test of the manifold value, reviewed; then a drive under load against a plausible reference. Lead and a reviewer check. Off until then
 - **Gear follow-ups: timeout shows dashes, late reply could count as current** — to do · CIC PC lead<br>Review findings; fix with the installer and car-data support before freeze
-- **Owner decision on the probe stick (read requests held)** — to do · CIC PC lead<br>Blocker: your yes is needed before the unit's own reads can be proven
 - **CIC own disk check (not passed)** — to do · CIC PC lead<br>Blocker: no safe method proven. No ETA<br>Must: Proof: a read-only file system check of the unit's disk with no errors, or a written owner deferral; checked by rev-code
 - **Recovery guide gaps REC-21 and REC-47 (read-only flash failure, stick pulled)** — to do · CIC PC lead<br>Blocker: not started, due before the freeze. No ETA<br>Must: Proof: installer test for each case and matching guide text; checked by rev-code
 - **Proposed look-only trial from stick: gauge pages with demo values, 60 s, parked, engine off** — to do · CIC PC lead<br>Needs a small show program, script, review, then your yes. Not started
@@ -48,7 +47,7 @@ As of Dec 26, 6:30 PM. Made by `board.py`; do not edit this page.
 - **Performance gauge screen matches the mock (PC render and car)** — to do · CIC PC lead<br>Blocker: no recorded side-by-side render review of this screen; the car half needs the install. No ETA<br>Must: Proof: PC render beside the mock, differences listed, checked by a reviewer who did not build it; then a car photo beside the same mock, checked by the owner. Unconfirmed values show as unavailable
 - **HUD proof on the car, including rpm** — to do · CIC PC lead<br>Blocker: gear not confirmed (the HUD draws nothing until it is), no install, no HUD run on the car<br>Must: Proof: car photos or film showing gear, rpm and boost in the HUD following the car, parked day and night then a drive; speed stays the factory readout; factory arrows and warnings intact. Checked by the owner and a reviewer of the photos
 
-<details><summary>61 done or cancelled</summary>
+<details><summary>62 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -111,6 +110,7 @@ As of Dec 26, 6:30 PM. Made by `board.py`; do not edit this page.
 - **Audit HUD code and method against the reference projects** — done, unchecked · PC agent hud-audit<br>Method follows upstream; 7 differences, top: we may clear BMW's arrow when guidance state is unknown; refused HUD messages look sent. verification/HUD-AUDIT-20261226.md
 - **Probe stick, value reads, car data lists** — cancelled · CIC PC lead<br>Duplicate. Probe stick is kept in 'Phase 1: probe stick so the unit reads rpm, coolant, gear itself'; value reads and car data lists are kept in that row and 'Phase 3: car pack, freeze, checks, install files'
 - **Prepare rehearsal stick version 9** — cancelled · CIC PC lead<br>Duplicate of the PC lead's row 'Rehearsal stick version 9'
+- **Owner decision on the probe stick (read requests held)** — cancelled · CIC PC lead<br>Duplicate. The yes is kept in 'Phase 1: probe stick so the unit reads rpm, coolant, gear itself' and in the owner waiting list
 
 </details>
 

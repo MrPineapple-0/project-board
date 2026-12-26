@@ -205,7 +205,6 @@ As of Dec 26, 6:36 PM. Made by `board.py`; do not edit this page.
 ## Drive Log — F/G resumed; build 34 on the iPhone, not tried on a car
 
 - **Older leftover: cause of one gearbox sweep error on the Mac bench tool unknown** — blocked on a car session · DRIVELOG · PC · Lead<br>Cannot be found without the car. Bench tool only, not the app; not in build 35<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
-- **Cable-bench temporary-list readings: test first, then decide merge** — needs you · DRIVELOG · PC · Lead<br>No car test is worth running: it would stop before writing and the read-only check already reads the same values. Needs your choice: leave unmerged (recommended), or keep working on it<br>Must: Owner says merge or leave; checked by PC lead. Blocker: owner
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo<br>Must: Log and capture exist and channels are compared; checked by PC lead. Blocker: car visit and owner
 - **Build 35 to iPhone (after the next-build merges)** — waiting on PC merges of the next-build work · DRIVELOG · MAC · Lead<br>Owner's words as relayed by the Mac lead: 'add the signals and push to app'. Not said to the PC session directly. No build or CI run yet; Mac app stays closed with a car cable in until tap-to-connect is merged<br>Must: Installed build opens on the phone, checked by the owner. Blocker: merges, journeys
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — working · DRIVELOG · MAC · Lead<br>Full run Dec 26 read the whole list; no new confirmed readings, more answer with unknown meaning. Waiting on the PC's changes<br>Must: Tested on the simulated car; report has no VIN; Recording replays offline with no differences; Mac lead. ETA: next car session
@@ -226,7 +225,7 @@ As of Dec 26, 6:36 PM. Made by `board.py`; do not edit this page.
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
 
-<details><summary>62 done or cancelled</summary>
+<details><summary>63 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -288,6 +287,7 @@ As of Dec 26, 6:36 PM. Made by `board.py`; do not edit this page.
 - **Use today's car captures as offline replays (with CIC)** — done, unchecked · DRIVELOG · PC · Lead<br>Drive Log: all 3 complete recordings from today replay offline with no differences (Mac lead's report). CIC given location and format; its own use is on CIC's side
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
+- **Cable-bench temporary-list readings: test first, then decide merge** — cancelled · DRIVELOG · PC · Lead<br>Decided Dec 26 by Oversight on the owner's delegation: stays unmerged. Can be merged later<br>Must: Owner says merge or leave; checked by PC lead. Blocker: owner
 - **Next build list (not a build request)** — cancelled · DRIVELOG · PC · Lead<br>Duplicate. Kept in the row 'One current next-build list'
 - **Next build: journey tests as one run on the final version** — cancelled · DRIVELOG · MAC · Lead<br>Duplicate. Kept in the row 'Next build: full journey run'
 

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 11:43 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 11:45 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -89,7 +89,6 @@ As of Dec 25, 11:43 PM. Made by `board.py`; do not edit this page.
 - **Build 34 to iPhone and Mac** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>On hold for the five survey items (PC lead: owner's words). Audit fixes may also be included. Needs the owner's yes to build
 - **Fix the valid audit findings** — waiting on Mac pushing the survey merge (1601245) · DRIVELOG · PC · Lead<br>PC builds on claude/fg-auditfix; each verified with a failing test first. No car, no build
 - **App audit and enrichment fixes (Fable)** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Audit done; owner said build every valid finding. Sent to PC lead; it starts after the survey merge is pushed, not before 12:30am<br>Must: Each finding checked before it is changed; behaviour or goal changes go to the owner
-- **Audit ideas for the owner to choose** — needs you · DRIVELOG · PC · Lead<br>Pedal source, boost floor/span, reconnect limit, keep cable fault codes, compare by map, extra lambda-target read, Watch haptic/demo, engine upkeep readings
 - **Mac merge and full test of everything** — working · DRIVELOG · MAC · Lead<br>Reviewed survey work merged on the Mac (1601245), not pushed; its checks wait for the full run. Journeys: 39 passed, 1 failed (scan demo walk), to be rerun. Audit still running<br>Must: Journey tests as one run
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
@@ -97,6 +96,7 @@ As of Dec 25, 11:43 PM. Made by `board.py`; do not edit this page.
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
 - **Survey 1-5: merge** — to do · DRIVELOG · MAC · Lead<br>Sent c8770e5 to Mac lead; delivery not confirmed
 - **Final full test before build 34** — to do · DRIVELOG · MAC · Lead<br>One full run on the final version, after survey merge and audit fixes. Build 34 needs the owner's yes
+- **Audit ideas for the owner to choose** — to do · DRIVELOG · PC · Lead<br>Owner approved all, with the Mac lead's choices. Built with the audit fixes on claude/fg-auditfix
 
 <details><summary>28 done or cancelled</summary>
 

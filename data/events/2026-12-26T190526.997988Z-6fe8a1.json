@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:05:26.997988Z", "by": "CIC PC checker", "task": "Simulator power-cut repeat on lock fix 47d51057", "note": "Checked repo records only; no test rerun. Report sim-repeat-47d51057.md: A1-A3 and both Settings locks recover. Simulator only; did not close M1."}

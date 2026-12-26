@@ -31,11 +31,10 @@ As of Dec 26, 9:07 AM. Made by `board.py`; do not edit this page.
 - **Same cut-short risk in restore and removal scripts** — waiting on the freeze · PC reviewer agent<br>Reviewed, in work/goal/next 0ea1908c; host tests only<br>Must: Cut copies run nothing; reviewed
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos** — needs you · owner<br>Stick run waits for version 9 (owner's choice). HUD photos can be taken any time, parked. Not an install
 - **Fix minor review findings** — working · PC agent<br>Started; needs separate review
-- **Mac build of rehearsal stick version 9** — working · CIC Mac support<br>Built twice; PC review passed. Matching files, then ask owner for the write yes
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>33 done or cancelled</summary>
+<details><summary>34 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done, unchecked · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -69,6 +68,7 @@ As of Dec 26, 9:07 AM. Made by `board.py`; do not edit this page.
 - **Second read of English fault list** — done, unchecked · PC agent<br>Pushed, not merged; 73 rows still marked unsure
 - **Recheck install-day page** — done, unchecked · PC agent<br>Pushed; install still NO-GO
 - **Rehearsal stick version 9** — done, unchecked · PC agent<br>Source and review done; Mac has the write step
+- **Mac build of rehearsal stick version 9** — done, unchecked · CIC Mac support<br>Written to the stick 09:07 ET, 38 files verified after remount, ejected. Not run
 - **Prepare rehearsal stick version 9** — cancelled · CIC PC lead<br>Duplicate of the PC lead's row 'Rehearsal stick version 9'
 
 </details>

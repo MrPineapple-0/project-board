@@ -99,6 +99,7 @@ As of Dec 25, 11:20 PM. Made by `board.py`; do not edit this page.
 - **Survey 1-5: second review** — to do · DRIVELOG · PC · Lead<br>After the PC worker finishes claude/fg-survey5
 - **Survey 1-5: merge** — to do · DRIVELOG · MAC · Lead<br>After the second review passes
 - **Fix the valid audit findings** — to do · DRIVELOG · PC · Lead<br>Owner: every valid one, small too; ask if it changes goal or behaviour. Split with Mac after the audit
+- **Final full test before build 34** — to do · DRIVELOG · MAC · Lead<br>One full run on the final version, after survey merge and audit fixes. Build 34 needs the owner's yes
 
 <details><summary>21 done or cancelled</summary>
 

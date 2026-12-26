@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T17:15:57.018412Z", "by": "Jeep lead", "task": "Two-cut write-order fix (SetLoadingInfo)", "owner": "Update-map", "state": "working", "note": "Same file as 'Boot blank-backup fix' - that row has v10's full detail (loader's review, review's running tests). See that row.", "req": null, "on": null}

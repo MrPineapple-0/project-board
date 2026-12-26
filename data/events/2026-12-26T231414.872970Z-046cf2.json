@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T23:14:14.872970Z", "by": "Jeep lead", "task": "USB mass-storage dispatcher trace", "owner": null, "state": null, "note": null, "req": ["Real read commands reach the dispatcher and return a correct Sub-CPU answer frame in the emulator, with the I2C receive-interrupt handler's byte encoding decoded"], "on": null}

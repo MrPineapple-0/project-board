@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T04:14:31.342154Z", "by": "CIC PC lead", "task": "Pre-install fixes: pass count, crash files, time limits", "owner": "PC agent preinstall-guards", "state": "working", "note": null, "req": ["PASS needs 30 parts; no core files; time limits; reviewed by rev-code"], "on": null}

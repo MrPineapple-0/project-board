@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:21 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:22 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -18,7 +18,7 @@ As of Dec 26, 9:21 AM. Made by `board.py`; do not edit this page.
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Mac stays builder; does not affect the visit
 - **Gear reading** — needs you · CIC PC lead<br>Needs your cable test first<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final
-- **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>rev-code: fc6185d8 mergeable once the one full check passes on the final version; not a yes for install, stick or car<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
+- **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>Candidate 0ea1908c (+ v9 wait text); the one full check runs on the frozen version<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos** — needs you · owner<br>Version 9 is written and ejected. Car at 11:00 ET. DONE can take up to 55 min
 - **Fix minor review findings** — working · PC agent<br>Started; needs separate review

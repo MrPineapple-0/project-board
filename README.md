@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 11:57 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 12:05 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -91,11 +91,11 @@ As of Dec 25, 11:57 PM. Made by `board.py`; do not edit this page.
 - **Mac merge and full test of everything** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Car check and survey work merged and pushed (1601245): Swift, typecheck, bench, simulated survey and both rerun journeys pass. Next: audit fixes<br>Must: Journey tests as one run
 - **Build 34 to iPhone and Mac** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>On hold for the five survey items (PC lead: owner's words). Audit fixes may also be included. Needs the owner's yes to build
 - **App audit and enrichment fixes (Fable)** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Audit done; owner said build every valid finding. Sent to PC lead; it starts after the survey merge is pushed, not before 12:30am<br>Must: Each finding checked before it is changed; behaviour or goal changes go to the owner
+- **Fix the valid audit findings** — working · DRIVELOG · PC · Lead<br>PC worker on claude/fg-auditfix from 9f8892a, pushes after each finding. No car, no build
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
-- **Fix the valid audit findings** — to do · DRIVELOG · PC · Lead<br>Starts after the 12:30am usage reset, from 1601245, on claude/fg-auditfix. No car, no build
 - **Final full test before build 34** — to do · DRIVELOG · MAC · Lead<br>One full run on the final version, after survey merge and audit fixes. Build 34 needs the owner's yes
 - **Audit ideas for the owner to choose** — to do · DRIVELOG · PC · Lead<br>Owner approved all, with the Mac lead's choices. Built with the audit fixes on claude/fg-auditfix
 

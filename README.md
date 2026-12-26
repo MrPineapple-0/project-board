@@ -84,7 +84,7 @@ As of Dec 25, 11:20 PM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 not made
 
-- **Build 34 to iPhone and Mac** — waiting on five survey items and the audit fixes · DRIVELOG · MAC · Lead<br>Owner (PC chat): build 34 includes both. Then build with the owner's yes. Last install is build 33
+- **Build 34 to iPhone and Mac** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>On hold for the five survey items (PC lead: owner's words). Audit fixes may also be included. Needs the owner's yes to build
 - **Mac merge and full test of everything** — working · DRIVELOG · MAC · Lead<br>Full run: one Swift guard test failed, fixed and pushed; typecheck and generation pass; journeys still running. Survey improvements started on the PC<br>Must: Journey tests as one run
 - **Survey 1: quick run by default, full run on request** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Survey 2: reports into coverage per engine family** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run

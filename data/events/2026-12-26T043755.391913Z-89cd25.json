@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T04:37:55.391913Z", "by": "CIC PC lead", "task": "Simulator power-cut repeat on lock fix 47d51057", "owner": null, "state": "done", "note": "7cec473d: A1-A3 and both Settings locks recover, sim only; rev-code to confirm it closes M1", "req": null, "on": null}

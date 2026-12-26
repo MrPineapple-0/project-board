@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:57 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:58 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -28,7 +28,7 @@ As of Dec 26, 2:57 AM. Made by `board.py`; do not edit this page.
 - **Pre-install fixes: pass count, crash files, time limits** — waiting on the freeze · PC agent preinstall-guards<br>46c6206c passed rev-code<br>Must: PASS needs 30 parts; no core files; time limits; reviewed by rev-code
 - **Leftover old profile files after a cut update** — waiting on the freeze · PC agent finding-b<br>2466e7a7 passed rev-code; closed on host tests; simulator repeat of cuts 1097-1104 still needed
 - **Integrate lock fix and safety fixes (work/goal/next)** — waiting on the freeze · PC agent integrate<br>9f0872c4: reviewed, all fixes in; full check and simulator repeat not run<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
-- **Shortened install script can leave a lock** — waiting on the freeze · PC agent script-guard<br>Fix pushed 0e2df88b; host tests only
+- **Shortened install script can leave a lock** — waiting on the freeze · PC agent script-guard<br>Fixed and reviewed; in 9f0872c4; host tests only
 - **Same cut-short risk in the standalone framework stick** — working · PC agent cfw-stick<br>Unchecked script that writes flash; after the review
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results

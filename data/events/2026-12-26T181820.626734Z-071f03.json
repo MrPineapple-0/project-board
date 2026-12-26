@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T18:18:20.626734Z", "by": "JEEP review", "task": "Boot blank-backup fix", "owner": null, "state": "working", "note": "Version 10 under review. Good so far; one long power-cut test was stopped by a memory shortage on the PC and is running again. Verdict ETA moved from 13:25 to 14:20.", "req": null, "on": null}

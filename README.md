@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 4:31 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 4:32 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -27,6 +27,7 @@ As of Dec 26, 4:31 PM. Made by `board.py`; do not edit this page.
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Held for the freeze by Oversight: code changes would move the candidate. ETA with the freeze
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Cannot start: needs the car gear reading first, then a Mac build
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Cannot land before freeze: it is on the main branch, which gets no unreviewed merge
+- **Phase 1: probe stick so the unit reads rpm, coolant, gear itself** — to do · CIC PC lead<br>Mac build step; running it needs your yes
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>50 done or cancelled</summary>

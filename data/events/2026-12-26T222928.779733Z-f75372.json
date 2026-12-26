@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T22:29:28.779733Z", "by": "Jeep lead", "task": "Emulator flash-layout bug (0x7F0000/0x800000)", "owner": "Fixed 307385c; confirmed", "state": "done", "note": "Older version 10 power-cut results checked against the corrected emulator on seven cases: unaffected. Not rerun in full. Emulator only.", "req": null, "on": null}

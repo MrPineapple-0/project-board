@@ -1,0 +1,1 @@
+{"p": "owner", "kind": "wait", "at": "2026-12-26T23:04:14.986061Z", "by": "DRIVELOG · PC · Lead", "what": "Drive Log: use your car's own floored pedal reading for full-throttle rules? Yes or no", "note": "Rules need 95% pedal; this car may top out about 90%. Without it, pulls may never register.", "close": null, "when": "now"}

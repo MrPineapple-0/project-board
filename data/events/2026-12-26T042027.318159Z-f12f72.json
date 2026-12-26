@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T04:20:27.318159Z", "by": "DRIVELOG · MAC · Lead", "task": "Mac merge and full test of everything", "owner": null, "state": null, "note": "Full run: one Swift guard test failed; fix not pushed yet, its test is running. Journeys running: 16 passed, none failed so far.", "req": null, "on": null}

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:43 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:44 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -10,7 +10,6 @@ As of Dec 26, 6:43 PM. Made by `board.py`; do not edit this page.
 
 - **Drive Log: parked pedal check at the car**<br>Part of the later capture with the cable tool, with the gear positions
 - **Before any CIC install: decide what to defer and accept there is no recovery if it will not start**<br>Asked only when the install is close; nothing to decide yet
-- **Say yes or no to the probe stick (needed to confirm engine readings)**<br>It sends read requests to the car, held under D38. Asked after visit 1; nothing to do yet
 - **Before any CIC install: have a proper power supply and save a BimmerCode coding backup**<br>BimmerCode restores settings only; it does not revive a CIC that will not start
 - **Second gear pass at the car, parked: P, R, N, D once more**<br>Confirms today's candidate value before it is made final. One tool connected at a time. No date; nothing to do until asked
 - **Drive Log: tuner-channel car test (parked Car check, one normal log, a traffic capture)**<br>Confirms tuner channels on the car. Only at a car visit, with your yes
@@ -300,7 +299,7 @@ As of Dec 26, 6:43 PM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>47 closed items you were asked for</summary>
+<details><summary>48 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Cable test at the car (Park, then in gear)**<br>Done 26 December: P, N, R, D read with cluster confirmed, no warnings
@@ -324,6 +323,7 @@ As of Dec 26, 6:43 PM. Made by `board.py`; do not edit this page.
 - **How to handle loader's chk2.s (blank-backup fix) independent-verification writeup: a permission classifier has twice blocked it (escalating severity, 'Deception' then 'Undermining Oversight'), even though loader says it is a plain pass/fail code review with no issue. Loader refused to retry, reword or route around it and is holding in its own session for your direction**<br>Superseded: Review did its own independent build/image check instead (log 20261226-0043), which found real issues (gate conflict, untested flash-write, stale run). See item 11 for the owner's actual remaining decision
 - **Type /compact in the Jeep lead and Drive Log lead sessions**<br>Drive Log lead is at 56% now; Jeep lead still needs it, listed separately
 - **Jeep: is published evidence enough on whether iPhone video refers back to older pictures?**<br>Owner: "spend minimal effort on 1 if its seems not worth go with 2" (1 = try recording on the Mac, 2 = accept published evidence). Passed to Jeep lead
+- **Say yes or no to the probe stick (needed to confirm engine readings)**<br>Owner said yes to the read requests. The exact file is shown before any run
 - **Jeep USB box test: auto mode blocked the build. Decide whether it is still wanted (it needs you to run the build and give a USB stick that gets erased)**<br>Jeep lead: wireless/live-boot plan abandoned
 - **Jeep: choose how to do the wired CarPlay test (Mac route recommended, or a PC option), and say whether to delete the 6.5GB leftover Ubuntu download**<br>Owner told the box; download deletion asked again later if needed
 - **Jeep USB box: auto mode blocked the lead from passing on its decision. If you want the Mac CarPlay test prepared, type this in the USB box session: Take the Mac route with cars, preparation only**<br>Owner told box and lead

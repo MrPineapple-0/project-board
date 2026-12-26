@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 12:45 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 12:48 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -146,6 +146,7 @@ As of Dec 26, 12:45 PM. Made by `board.py`; do not edit this page.
 - **Next build: journey tests as one run on the final version** — working · DRIVELOG · MAC · Lead<br>Full run on 3c6b70c (Mac report): 36 pass, 5 with known gaps, 1 fail (journey 18, the module scan demo). Rerun of 18 only, after the 11:00 car visit
 - **Next build: verify readings from drive logs** — working · DRIVELOG · PC · Lead<br>Owner said yes (relayed by Oversight). PC worker building; then PC review and Mac typecheck. ETA ready for Mac about 2 h from start. No build
 - **Next build: unverified mark in saved trips and exports** — working · DRIVELOG · PC · Lead<br>Owner said yes (relayed by Oversight). PC worker building; then PC review and Mac typecheck. ETA ready for Mac about 2 h from start. No build
+- **Car visit: Mac capture tool built and rehearsed** — working · DRIVELOG · MAC · Lead<br>Asked Mac lead for a local build and rehearsal at 3c6b70c, 12:47. ETA about 15 min if the Mac is free. No new iPhone build needed for cable capture. No car action
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>NOT a gate for the next build: offered, not run. Mac only; when the owner asks

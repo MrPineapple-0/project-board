@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:27 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:28 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -44,7 +44,7 @@ As of Dec 26, 6:27 PM. Made by `board.py`; do not edit this page.
 - **CIC own disk check (not passed)** — to do · CIC PC lead<br>Blocker: no safe method proven. No ETA<br>Must: Proof: a read-only file system check of the unit's disk with no errors, or a written owner deferral; checked by rev-code
 - **Recovery guide gaps REC-21 and REC-47 (read-only flash failure, stick pulled)** — to do · CIC PC lead<br>Blocker: not started, due before the freeze. No ETA<br>Must: Proof: installer test for each case and matching guide text; checked by rev-code
 - **Proposed look-only trial from stick: gauge pages with demo values, 60 s, parked, engine off** — to do · CIC PC lead<br>Needs a small show program, script, review, then your yes. Not started
-- **HUD audit fixes (guidance state, refusals, frame switch, repaint rate)** — to do · CIC PC lead<br>After the HUD drawing work; before any HUD car test
+- **HUD audit fixes (guidance state, refusals, frame switch, repaint rate)** — to do · CIC PC lead<br>Blocker: follows the HUD drawing merge and its review. No ETA<br>Must: Proof: each of the four fixed with a test, or shown not needed with evidence, BMW arrow not cleared on unknown guidance state; independent review before any HUD car test
 - **Install proof M1: power cuts, damaged stick files, repeat on the final code** — to do · CIC PC lead<br>Not closed. Partial repeat on 0ea1908c recovered every case it ran; damaged stick files, finding C and most second cuts not run there. Blocker: no frozen version yet<br>Must: Proof: simulator report on the frozen commit covering update, removal and Settings cuts, second cuts and damaged stick files, every skip named. Checked by rev-code (Mac), who records whether M1 is closed
 - **Performance gauge screen matches the mock (PC render and car)** — to do · CIC PC lead<br>Blocker: no recorded side-by-side render review of this screen; the car half needs the install. No ETA<br>Must: Proof: PC render beside the mock, differences listed, checked by a reviewer who did not build it; then a car photo beside the same mock, checked by the owner. Unconfirmed values show as unavailable
 - **HUD proof on the car, including rpm** — to do · CIC PC lead<br>Blocker: gear not confirmed (the HUD draws nothing until it is), no install, no HUD run on the car<br>Must: Proof: car photos or film showing gear, rpm and boost in the HUD following the car, parked day and night then a drive; speed stays the factory readout; factory arrows and warnings intact. Checked by the owner and a reviewer of the photos

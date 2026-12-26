@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T23:01:09.571325Z", "by": "CIC PC lead", "task": "HUD closer to your mocks: build and PC render beside the mock", "owner": null, "state": "done", "note": "32f91002 reviewed mergeable, PC tests only, being merged. Never run on the unit", "req": null, "on": null}

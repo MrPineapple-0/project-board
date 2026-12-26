@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 3:16 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 3:17 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -99,10 +99,10 @@ As of Dec 26, 3:16 AM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 not made
 
+- **Build 34 journey failures: four tests** — needs you · DRIVELOG · MAC · Lead<br>Owner: unplug the Mac's wired USB Ethernet adapter (it may lead to the car). Journeys paused until then. Fix b159d3b waiting to be run
 - **Mac merge and full test of everything** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Car check and survey work merged and pushed (1601245): Swift, typecheck, bench, simulated survey and both rerun journeys pass. Next: audit fixes<br>Must: Journey tests as one run
 - **Build 34 to iPhone and Mac** — waiting on journey failures to be fixed · DRIVELOG · MAC · Lead<br>Owner said yes. Built but not installed; 4 journeys fail
 - **Final full test before build 34** — working · DRIVELOG · MAC · Lead<br>PC run on 3fbfd06 passed: Swift 0 failures; Python 4 known failures unrelated to this change. Mac journeys and remaining tests running
-- **Build 34 journey failures: four tests** — working · DRIVELOG · MAC · Lead<br>Fix pushed (b159d3b), not UI tested. Mac to typecheck and rerun the four
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run

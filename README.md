@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 3:58 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 4:00 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -22,7 +22,6 @@ As of Dec 26, 3:58 PM. Made by `board.py`; do not edit this page.
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>Candidate 0ea1908c (+ v9 wait text); the one full check runs on the frozen version<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos** — needs you · owner<br>Version 9 is written and ejected, not run. Visit not done yet, no new time. DONE can take up to 55 min
 - **Car capture list for CIC and Drive Log** — needs you · Owner at car; CIC Mac support runs<br>Updated after review: no car report; quick check engine computer only. Mac now sees the Ethernet adapter (15:41 ET); Mac battery low
-- **Parked cable gear test** — working · owner<br>No dash warnings after the other app connected (app confirmed closed). Park clean repeat done; N done; Mac runs R and D. Raw values, not yet proof of gear decoding<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Cannot start: changes pinned code and counts set at freeze. Owner CIC PC lead
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Held for the freeze by Oversight: code changes would move the candidate. ETA with the freeze
@@ -30,12 +29,13 @@ As of Dec 26, 3:58 PM. Made by `board.py`; do not edit this page.
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Cannot land before freeze: it is on the main branch, which gets no unreviewed merge
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>48 done or cancelled</summary>
+<details><summary>49 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
 - **Camera priority, library link fix, signal labels** — done · CIC PC agents<br>Built; partial tests only. Camera and link fix reviewed; labels not; none merged<br>Checked by CIC PC checker: Checked repo records only; no test rerun. Verdicts for camera and link fix logged; labels reviewed later (e74dbfeb). All in work/goal/next, not in the integration branch. Partial tests only
 - **Simulator repeat** — done · PC agent sim-repeat<br>sim-repeat-01570c8e.md (89138df0): install finding M1 not closed; permanent-lock case and damaged-app case remain. Sampled, sim only<br>Must: report written in docs/lead/verification<br>Checked by CIC PC checker: Checked repo records only; no test rerun. Report sim-repeat-01570c8e.md exists (89138df0). It says M1 not closed; sampled, simulator only
+- **Parked cable gear test** — done, unchecked · owner<br>P, N, R, D read with cluster confirmed, no warnings. Candidate selector value found; needs a second pass before final. Gears above 1st not covered<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
 - **Gear stick logger test fixes** — done · PC agent gear-fix<br>Reviewed mergeable; not merged<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on d932052f (mergeable). Since merged into work/goal/next, not the integration branch. No build or car run
 - **Compiler question (3.3.5 vs ours)** — done · session qnx-gcc, then rev-code<br>Decided: move to 3.3.5 later. 1aad316f mergeable as a trial tool only; rev-code's four conditions before its files go near a car. Not used in any car file<br>Must: CPU flags and startup code explained or fixed, and independent review, before switching<br>Checked by CIC PC checker: Checked repo records only; no test rerun. D70 and 1aad316f flag/startup fixes on record; independent rev-code verdict: trial tool only. No switch made; its four conditions stay open
 - **Review: link fix, gear fix, camera fix** — done · rev-code (Mac)<br>All mergeable as reviewed; full check not run; not merged by us<br>Checked by CIC PC checker: Checked repo records only; no test rerun. Three rev-code verdicts logged (50f3d4b5, d932052f, be400be2). Full check not run; not in the integration branch

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:34 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:35 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -219,9 +219,9 @@ As of Dec 26, 6:34 PM. Made by `board.py`; do not edit this page.
 - **Next build: full-pedal pulls may never register on this car** — working · DRIVELOG · PC · Lead<br>Owner said yes. PC worker building it on claude/fg-floor, then review and Mac typecheck. ETA 20:45. One floored reading is taken in the app after install<br>Must: A test shows a pull counted at this car's floored value; checked by second reviewer. Blocker: owner; A test shows a pull counted at this car's floored value; second reviewer checks; owner takes the floored reading in the app
 - **Older leftover: permission screen moves on while the location prompt is up** — working · DRIVELOG · PC · Lead<br>IN next build (Oversight, deciding on the owner's delegation). PC worker on claude/fg-leftovers. ETA 22:00, then review and typecheck<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Older leftover: last Health check is not kept after quitting** — working · DRIVELOG · PC · Lead<br>IN next build (Oversight, deciding on the owner's delegation). PC worker on claude/fg-leftovers. ETA 22:00, then review and typecheck<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
+- **Older leftover: no 'delete all my data' in Settings** — working · DRIVELOG · PC · Lead<br>IN next build (Oversight, deciding on the owner's delegation). PC worker on claude/fg-leftovers. ETA 22:00, then review and typecheck<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
-- **Older leftover: no 'delete all my data' in Settings** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. From Dec 23 test; no such action found in code<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Older leftover: doubled punctuation in VoiceOver text for a finding** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. From Dec 23 test; not rechecked<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Older leftover: wording (other makes show BMW text; two different 'self tests')** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. From handoff notes; not rechecked<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Older leftover: cause of one gearbox sweep error on the Mac bench tool unknown** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. Bench tool only, not the app<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead

@@ -29,6 +29,7 @@ As of Dec 25, 11:53 PM. Made by `board.py`; do not edit this page.
 - **Pre-install fixes: pass count, crash files, time limits** — waiting on rev-code · PC agent preinstall-guards<br>46c6206c pushed; partial tests; 1 installer test fails on base too; install-stick programs still have no time limit<br>Must: PASS needs 30 parts; no core files; time limits; reviewed by rev-code
 - **Review: pre-install safety fixes** — waiting on rev-code · rev-code (Mac)<br>46c6206c + a1235d56, one batch<br>Must: Both branches reviewed as one batch
 - **Review: preinstall-guards 46c6206c and preinstall-disk a1235d56** — working · rev-code (Mac)<br>Both read; rebuild and focused tests are next<br>Must: New hashes and fscheck rebuilt by the reviewer; Guards work and broken versions are noticed; The three waiting branches checked for how they merge; Verdict posted with what was not run
+- **CIC disk file system check for pre-install fixes** — working · CIC Mac support<br>PC lead asked; reading private survey and flash copy, names only
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Leftover old profile files after a cut update** — to do · CIC PC lead<br>Finding B: undecided; decide before the freeze

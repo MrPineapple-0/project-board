@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T06:42:38.464729Z", "by": "Jeep lead", "task": "Live CarPlay on emulated screen", "owner": "Mac support", "state": "waiting", "note": "Hold lifted by owner. Capture-to-emulator work in progress, sequenced behind tonight's flash-verdict work.", "req": null, "on": "flash-verdict tracks 1-3 to finish first"}

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 11:45 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 11:50 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -58,9 +58,9 @@ As of Dec 25, 11:45 PM. Made by `board.py`; do not edit this page.
 
 ## Jeep 430N — flash NO-GO
 
+- **Boot blank-backup fix** — working · Loader<br>Owner greenlit (2026-12-26): build chk2.s into an actual flashable SLOADER.mbi image for exhaustive emulator testing. NOT a flash approval - real-radio flash still gated on full checklist + separate owner yes<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
 - **Build a USB mass-storage device model for the emulator (unblocks proven-recovery exit-checklist items 1-4)** — working · Loader<br>Real boot path reaches USB enumeration during recovery dispatch then stalls - no device model exists, not a firmware bug. Lead's call: worth building, assigned 2026-12-26
 - **Sound/call hooks and CarPlay screen plane with rear-camera yield** — working · Radio USB<br>Review (log 20261225-2336): guard() logic is right, but NOT safe to build on - stuck decoder (priority 14) outranks camera-switch tasks (21,24), so reverse can go unprocessed and CarPlay stays over the camera. Two fixes assigned: drop decoder to priority 28, add 1s unanswered-picture timeout. Sound hooks still separately unreviewed
-- **Boot blank-backup fix** — paused · Jeep lead<br>Correction: a real fix (chk2.s) exists, emulator-tested, not loader's earlier dead end as previously noted here. Not implemented in a flashable binary. Full status, including review state: FLASH-GO-NO-GO.md<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
 
 <details><summary>17 done or cancelled</summary>
 

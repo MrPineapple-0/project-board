@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T03:41:24.221286Z", "by": "DRIVELOG · PC · Lead", "task": "Car check screen (parked only, with export)", "owner": null, "state": "working", "note": "Pushed claude/fg-carcheck 98fbac9. Second review running. App not compiled, journeys not run, nothing on a car.", "req": null, "on": null}

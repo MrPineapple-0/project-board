@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 8:36 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 8:37 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -76,14 +76,13 @@ As of Dec 25, 8:36 PM. Made by `board.py`; do not edit this page.
 - **Mac merge and full test of everything** — waiting on DriveLog PC Linker · DRIVELOG · MAC · Lead<br>Gear capture tool merged and pushed; rest waits on packages<br>Must: Journey tests as one run
 - **F/G 13: connection and demo gaps** — working · PC worker A<br>Worker A: 14 files changed, not yet committed or tested<br>Must: A drive with no readings rediscovers
 - **F/G 15: promised items not yet built** — working · PC worker B<br>Worker B: 19 files changed, not yet committed<br>Must: Each built or listed with the reason
-- **F/G 17: full test plan and Windows test failures** — working · PC worker C<br>Worker C: 8 files changed, not yet committed; waiting on its own test run<br>Must: One full run on the final version
 - **Build 34 to iPhone and Mac** — to do · DRIVELOG · MAC · Lead<br>After the full test, with the owner's yes. Last install is build 33
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (branch claude/enet-gear). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool built (claude/enet-gear 4de6ef4), not merged; gear runs not done in every position<br>Must: Each position and the pedal released and floored recorded
 
-<details><summary>13 done or cancelled</summary>
+<details><summary>14 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done, unchecked · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car
 - **F/G 2: engine matching** — done, unchecked · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car
@@ -94,6 +93,7 @@ As of Dec 25, 8:36 PM. Made by `board.py`; do not edit this page.
 - **F/G 7: diesel, hybrid, electric, M** — done, unchecked · F/G 7: diesel, hybrid, electric, M<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car. Gauges not used by any screen
 - **F/G 8: friend-safe plan and mockups** — done, unchecked · F/G 8: friend-safe plan and mockups<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car. Plan only
 - **F/G 9: tester checklist and support matrix** — done, unchecked · F/G 9: tester checklist and matrix<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car. Matrix still describes build 33
+- **F/G 17: full test plan and Windows test failures** — done, unchecked · PC worker C<br>claude/fg-finaltest e958a15. Test plan written; the 5 Windows failures handled (4 test fixes, 1 stand-in). New journey tests never compiled or run. Not reviewed. Survey tool sends about 800 requests: do not run on the car without the owner's yes<br>Must: One full run on the final version
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged and pushed; Swift and bench tests, typecheck and a simulated run pass. Report has no VIN per tests. Not run on a car; not reviewed by a second session<br>Must: Tested on the simulated car; report has no VIN
 - **Engine and gearbox signal check on the owner's car** — done, unchecked · ENET read and signal discovery<br>One read-only round done; results in docs/mac-bench.md, merged. Values not checked against a second instrument
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed

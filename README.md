@@ -7,6 +7,7 @@ As of Dec 25, 9:52 PM. Made by `board.py`; do not edit this page.
 - **Cable test at the car (Park, then in gear)**<br>Start parked with the engine OFF; have the CIC lead check that output before starting the engine. Stop at any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>About an hour, parked, engine off. Follow the car visit checklist page. Camera is covered up to 17 minutes. Not an install
 - **Drive Log: keep or remove the BMW data on the public feed**<br>From the method review
+- **Context compaction needed: this session is at 82% context, owner's rule compacts at 70%. The lead session cannot trigger it itself - needs the owner to do it from the app**
 
 ## Yours later, not yet
 

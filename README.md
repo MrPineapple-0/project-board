@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:28 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:29 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -83,6 +83,7 @@ As of Dec 26, 9:28 AM. Made by `board.py`; do not edit this page.
 - **Audit K: one continuous loader+update+installer+reboot test, power cuts every write** — working · Loader<br>Blocker: depends on Audit E above, which depends on the USB dispatcher trace. ETA: sequenced behind both; no independent estimate, check at next cycle once E lands
 - **CarPlay image design (audit G): decoder + installer + screen guard into a real radio's RAM** — working · Update-map (lead design); Hardware + Radio USB (contribute)<br>Hold lifted 2026-12-26: no spare radio ($150 to replace, accepted); goal is a flash that is safe, tested, confirmed. Must work without debug console commands. Just assigned - ETA: design sketch by next 30-min cycle; full design is open-ended scope, no total-time estimate yet
 - **USB mass-storage dispatcher gap** — working · loader<br>Root cause of no SCSI traffic found: my own ms_cfg[] descriptor was missing bNumEndpoints, shifting bytes so bInterfaceClass read as 6 not 8 - firmware correctly rejected it as unknown, every time, regardless of instruction budget. Fixed, rebuilt, retest running now with 8B instructions. ETA: ~15 min for this run; will report pass/fail right after
+- **Task B: main app's own SetLoadingInfo** — to do · loader+update-map<br>Confirmed in scope by owner (relayed). Writeup already done (docs/lead/log/20261226-0900-...md): same hole, different file, needs a scope decision. Sequenced after v8 clears review. ETA: no reliable estimate yet, depends on v8 timeline - check back in 30
 
 <details><summary>43 done or cancelled</summary>
 

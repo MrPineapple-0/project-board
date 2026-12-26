@@ -86,6 +86,7 @@ As of Dec 26, 8:44 AM. Made by `board.py`; do not edit this page.
 - **USB mass-storage dispatcher trace** — working · Loader<br>Real progress: root cause was a too-short instruction budget in loader's own test runs, not the USB model. At full budget, real USB enumeration now happens (reset, descriptors, address, configuration). Rerunning at 8B instructions to see if actual read commands reach the storage model - this is what would prove recovery from a stick with no one pressing Yes
 - **Audit A: combined write-order patch on v3; quarantine v1/v2** — working · Update-map + Loader (build); Review (check)<br>v1/v2 pre-check mbi files quarantined (moved, not deleted) to 430n-work/emureal/precheck/superseded/ by lead. Combined SetLoadingInfo patch itself is steps 1-2 of the ordered plan in FLASH-GO-NO-GO.md
 - **Audit B: does MAIN program's own SetLoadingInfo (0x1998B332) have the same hole** — working · Loader<br>Separate copy of SetLoadingInfo in the normal-running application, not yet independently traced. Does the combined fix (step 1-2 above) need to cover it too?
+- **Audit D: does a refused stick leave update requested set - is there an exit** — working · Review<br>A refused stick currently leaves the radio in update mode per update-start.md. Show the actual exit path, or confirm there is none
 
 <details><summary>25 done or cancelled</summary>
 

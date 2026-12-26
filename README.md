@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 11:14 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 11:15 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -90,7 +90,7 @@ As of Dec 25, 11:14 PM. Made by `board.py`; do not edit this page.
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
-- **App audit: what else would enrich it (not generic)** — to do · DRIVELOG · MAC · Lead<br>Owner asked (PC chat): Fable 5.1, extra-high effort. Proposals only; owner picks. Sent to Mac lead, not confirmed
+- **App audit: what else would enrich it (not generic)** — to do · DRIVELOG · MAC · Lead<br>Owner (PC chat): Fable 5.1, extra-high. Implement or fix every valid finding, small too; ask if it changes goal or behaviour. Sent to Mac, unconfirmed
 
 <details><summary>21 done or cancelled</summary>
 

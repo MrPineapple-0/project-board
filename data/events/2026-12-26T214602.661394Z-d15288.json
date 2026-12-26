@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T21:46:02.661394Z", "by": "CIC PC lead", "task": "Fix the temporary-file check the car failed", "owner": null, "state": "done", "note": "f01011ab reviewed mergeable; focused tests pass; not run on the car. Needs the unit build at freeze before the next stick", "req": null, "on": null}

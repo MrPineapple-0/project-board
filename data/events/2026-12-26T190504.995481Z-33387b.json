@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:05:04.995481Z", "by": "CIC PC checker", "task": "Review: install-lock 672b82ae", "note": "Checked repo records only; no test rerun. rev-code log: not mergeable verdict with findings; shortened-record and other-text tests present; bad-copy cases tried; pins checked. Superseded by 47d51057."}

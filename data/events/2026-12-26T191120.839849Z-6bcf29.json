@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T19:11:20.839849Z", "by": "CIC PC lead", "task": "Refresh outdated visit and plan documents", "owner": null, "state": "done", "note": "Finish plan and cable page updated. Old 15-minute wait text sits on code branches; the v9 branch already says 55 and lands at freeze", "req": null, "on": null}

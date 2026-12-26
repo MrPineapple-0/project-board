@@ -1,0 +1,1 @@
+{"p": "owner", "kind": "wait", "at": "2026-12-26T12:49:01.522026Z", "by": "DRIVELOG · PC · Lead", "what": "Drive Log: tighten the parked check in Car > Modules and the module sweep? Does not hold build 34; answer the Drive Log PC lead", "note": "", "close": "Made stricter on a branch (owner's go-ahead relayed by Oversight). Merge after build 34.", "when": null}

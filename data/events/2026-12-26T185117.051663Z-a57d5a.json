@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T18:51:17.051663Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: unverified mark in saved trips and exports", "owner": null, "state": "done", "note": "Merged f3d48a7 after second review, affected tests and Mac typecheck. Full run waits for the final version. Not built, not tried on a car.", "req": null, "on": ""}

@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T23:09:25.487372Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: full-pedal pulls may never register on this car", "owner": null, "state": null, "note": null, "req": ["A test shows a pull counted at this car's floored value; checked by second reviewer. Blocker: owner"], "on": null}

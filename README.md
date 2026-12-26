@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 5:52 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 5:54 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -22,6 +22,7 @@ As of Dec 26, 5:52 PM. Made by `board.py`; do not edit this page.
 - **Offline replay of today's car captures for testing** — working · CIC PC lead with Drive Log PC lead<br>Recorded gear replies feed host tests; no car use. Drive Log gathering its list
 - **Freeze list: stick-v9, tmp-verify, p3-fix, app-signals, fault-list-read** — working · PC agent final-candidate<br>Owner said start: merging now, partial tests; one full check on the final version. ETA about 1 h for the merge
 - **HUD closer to your mocks: build and PC render beside the mock** — working · PC agent hud-mock<br>Owner said yes. All gates stay. ETA about 45 min
+- **Temporary trial with live values, and HUD without a permanent install if possible** — working · PC agent temp-trial-2<br>Owner asked. Design only; no stick or car. ETA about 20 min
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Cannot start: changes pinned code and counts set at freeze. Owner CIC PC lead
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Held for the freeze by Oversight: code changes would move the candidate. ETA with the freeze

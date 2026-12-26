@@ -97,12 +97,12 @@ As of Dec 26, 1:50 AM. Made by `board.py`; do not edit this page.
 - **Build 34 to iPhone and Mac** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Owner said yes. Builds once the audit fixes are finished, reviewed, checked on the Mac and merged. Plug in the iPhone for the install
 - **App audit and enrichment fixes (Fable)** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>All items but B7 on claude/fg-auditfix (7d2772a). Mac typecheck and tool build running; second review and B7 still to come on the PC<br>Must: Each finding checked before it is changed; behaviour or goal changes go to the owner
 - **Fix the valid audit findings** — working · DRIVELOG · PC · Lead<br>B7 being built; second review of the rest running in parallel. Then Apple typecheck and merge
+- **Audit ideas for the owner to choose** — working · DRIVELOG PC worker: B7<br>Owner approved all. Built except the engine upkeep readings (B7), being built now
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
 - **Final full test before build 34** — to do · DRIVELOG · MAC · Lead<br>One full run on the final version, after survey merge and audit fixes. Build 34 needs the owner's yes
-- **Audit ideas for the owner to choose** — to do · DRIVELOG · PC · Lead<br>Owner approved all, with the Mac lead's choices. Built with the audit fixes on claude/fg-auditfix
 
 <details><summary>29 done or cancelled</summary>
 

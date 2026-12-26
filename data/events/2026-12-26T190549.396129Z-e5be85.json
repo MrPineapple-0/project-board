@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:05:49.396129Z", "by": "CIC PC checker", "task": "Review: preinstall-guards 46c6206c and preinstall-disk a1235d56", "note": "Checked repo records only; no test rerun. rev-code log meets all four points. Full check and car not run."}

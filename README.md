@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:48 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:49 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -142,7 +142,6 @@ As of Dec 26, 9:48 AM. Made by `board.py`; do not edit this page.
 - **Next build: cable preview failure can replace an earlier drive failure card** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: service values read cancels when scrolled away** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: support matrix still describes build 33** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
-- **Module page single reads: apply the stricter parked check too?** — working · DRIVELOG · PC · Lead<br>Owner: yes. IN next build. Done on claude/fg-next34, passed second review, PC tests pass (December 26). Waiting on a Mac typecheck, then merge. Not tried on a car
 - **Requested tuner-log channels: candidates only, not yet readable** — working · DRIVELOG · PC · Lead<br>Owner: add to the next-build plan and test. PC is checking which can be read with definitions already usable and writing the car test plan. No guessed requests; no unverified reads while driving
 - **Next build: units setting ignored in finding text** — working · DRIVELOG · PC · Lead<br>IN next build. Found by the checker: some findings always show psi and C. PC fix started
 - **Next build: stale planning documents** — working · DRIVELOG · PC · Lead<br>Documents only. PC, started now
@@ -153,7 +152,7 @@ As of Dec 26, 9:48 AM. Made by `board.py`; do not edit this page.
 - **Cable-bench temporary-list readings: test first, then decide merge** — to do · DRIVELOG · PC · Lead<br>NOT in next build. Fixes on 91fac54 passed a fresh review. Do NOT take to this car: it would stop before writing, and the read-only check already reads the same five values. One minor record-decoding bug left open. Recommendation: leave unmerged
 - **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>IN next build. Mac only; after the PC fixes merge. Only failed journeys were rerun for build 34, and journey 10 has a known gap
 
-<details><summary>40 done or cancelled</summary>
+<details><summary>41 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -193,6 +192,7 @@ As of Dec 26, 9:48 AM. Made by `board.py`; do not edit this page.
 - **Stricter parked check: Car > Modules and module sweep** — done · DRIVELOG · PC · Lead<br>Merged at 3c65ad6 after build 34, so not in build 34. Affected tests pass on PC. Not tried on a car<br>Checked by DriveLog PC checker: Checker: 3c65ad6 and 77f76ee on the line; rule needs an answered road speed 0; ScanStartRules and sweep tests pass. App lines not compiled here; not in build 34. On f1511c2: PC swift test 1905 core and 100 reader, 1 skip each, 0 fail (stand-ins; 4 test files left out); tools Python 549, only the 2 known failures. iOS app not compiled here; not tried on a car
 - **Next build: journal shows negative error values after fuel alerts** — done, unchecked · DRIVELOG · PC · Lead<br>IN next build. Merged at d6bb577 after second review and Mac typecheck (their report). Not built, not tried on a car
 - **Next build: clearer message when a module scan has no road speed** — done, unchecked · DRIVELOG · PC · Lead<br>IN next build. Merged at d6bb577 after second review and Mac typecheck (their report). Not built, not tried on a car
+- **Module page single reads: apply the stricter parked check too?** — done, unchecked · DRIVELOG · PC · Lead<br>IN next build. Merged at d6bb577 after second review and Mac typecheck (their report). Not built, not tried on a car
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
 

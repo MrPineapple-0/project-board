@@ -85,7 +85,7 @@ As of Dec 26, 4:55 PM. Made by `board.py`; do not edit this page.
 - **Refresh outdated visit and plan documents** — done, unchecked · CIC PC lead<br>Finish plan and cable page updated. Old 15-minute wait text sits on code branches; the v9 branch already says 55 and lands at freeze
 - **Post two missing stick safety review reports** — done, unchecked · CIC Mac support<br>Both in git (Mac one 0bfe2c1e). Both cover version 8; version 9 changes were reviewed piece by piece, no whole-stick re-review
 - **Whole-stick review of version 9 before the car visit** — done, unchecked · PC reviewer agent<br>No must-fix; OK to plug in, parked. Source review only, stick file bytes not inspected (6cf12e0e)
-- **Fix the temporary-file check the car failed** — done, unchecked · PC agent tmp-verify<br>f01011ab reviewed mergeable; focused tests pass; not run on the car. Needs the unit build at freeze before the next stick
+- **Fix the temporary-file check the car failed** — done, unchecked · PC agent tmp-verify<br>Fix done and reviewed; no blocker. Unit build and car proof come with the freeze and next stick; no date yet
 - **Prepare rehearsal stick version 9** — cancelled · CIC PC lead<br>Duplicate of the PC lead's row 'Rehearsal stick version 9'
 
 </details>

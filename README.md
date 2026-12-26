@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:01 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:02 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -83,6 +83,7 @@ As of Dec 26, 2:01 PM. Made by `board.py`; do not edit this page.
 - **CarPlay image design (audit G): decoder + installer + screen guard into a real radio's RAM** — working · Hardware (holding, queued); Update-map (holding, queued, ETA ~15:40 at earliest for the final pair); Review (label-retry/decoder verdicts, then media_check.py v10 check)<br>Hardware's 6 flash-start cases done (6/6, then 5/5). media_check.py moved to accept only v10 (update-map, 233+33 cases pass) - held uncommitted until review checks it, as update-map asked. CarPlay pair ETA pushed to ~15:40 at earliest (1hr after the last of: decoder review, hardware's full run, release) - update-map's own correction to the earlier ~14:40 estimate. Still open: decoder payload not independently reviewed; physical RAM chip size; dongle code space
 - **Move dongle code off the USB debug texts** — working · Review (queued after v10, ~14:10-14:25)<br>Reviewed and accepted for emulator use: video, sound, reverse-camera and replug tests pass. Retry fix (739337c) queued for review's verdict right after v10 finishes - roughly 14:10-14:25
 - **T11: keys, touch and return button in the current CarPlay build** — working · Audio and controls<br>Old-viewer version proven Dec 25; not yet in the current build. Working on copies<br>Must: In the emulator with the current join build: keys and touch leave as dongle messages only while our picture is shown; one key returns to the factory screen; factory input unchanged otherwise
+- **Fake-dongle frames shown on the radio screen (T10)** — working · Radio-usb (rerunning on current source, ETA ~14:00)<br>Built Dec 25 (log 20261225-0030, radio/run_screen.py, 0 of 93600 pixels wrong) but never reviewed (0920 log missed it) and not rerun since. Separate from the dongle-code relocation work. Radio-usb rerunning on current source to confirm, then needs review
 - **USB mass-storage dispatcher trace** — paused · Loader<br>Descriptor fix confirmed real: the firmware no longer rejects the device (was read as class 6, not 8 - exactly as found). New, separate problem found: once accepted, something hangs deeper in the protocol - even a tiny 5M-instruction run times out, not a budget issue. Ruled out one cause (max-packet-size config comes from real register writes, not a hardcoded offset in the descriptor array). Paused, not abandoned: this is best-effort 'finish full work' scope (the demoted proven-recovery fallback), not gate-blocking - loader is moving to Task E/K, which are directly on the audit's list and don't actually depend on this landing. Will return to it after
 
 <details><summary>51 done or cancelled</summary>

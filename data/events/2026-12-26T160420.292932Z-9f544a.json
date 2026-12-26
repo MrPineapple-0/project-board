@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T16:04:20.292932Z", "by": "Jeep lead", "task": "Two-cut write-order fix (SetLoadingInfo)", "owner": "Update-map", "state": "working", "note": "Same file as 'Boot blank-backup fix' - version 9 (built, committed, with review now) fixes the MEDIUM gap this row tracked. See that row for status.", "req": null, "on": null}

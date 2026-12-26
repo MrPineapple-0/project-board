@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 1:47 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:48 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -12,7 +12,6 @@ As of Dec 26, 1:47 AM. Made by `board.py`; do not edit this page.
 ## Yours later, not yet
 
 - **Drive Log: parked pedal check at the car**<br>Part of the later capture with the cable tool, with the gear positions
-- **Have a battery support charger for visit 1, or tell the CIC lead you have none**<br>The visit keeps ignition on for most of an hour with the engine off
 - **Before any CIC install: decide what to defer and accept there is no recovery if it will not start**<br>Asked only when the install is close; nothing to decide yet
 - **Say yes or no to the probe stick (needed to confirm engine readings)**<br>It sends read requests to the car, held under D38. Asked after visit 1; nothing to do yet
 - **Before any CIC install: have a proper power supply and save a BimmerCode coding backup**<br>BimmerCode restores settings only; it does not revive a CIC that will not start
@@ -138,7 +137,7 @@ As of Dec 26, 1:47 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>27 closed items you were asked for</summary>
+<details><summary>28 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -150,6 +149,7 @@ As of Dec 26, 1:47 AM. Made by `board.py`; do not edit this page.
 - **Drive Log: say 'resume F/G' to restart the paused work**<br>Owner's words, December 25: 'resume F/G after reviewing our methodolgy'
 - **Drive Log: friend contact address and BMW data sharing**<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
 - **Write or allow one sentence in AGENTS.md: chk2.s has been tested only by its author, no independent review is recorded**<br>Done: the sentence is in AGENTS.md on main (lines 35-36), seen Dec 25 7:54 PM
+- **Have a battery support charger for visit 1, or tell the CIC lead you have none**<br>Owner: I have one
 - **Decide: accept a narrower V5 rule (exact for clips within the build's reference-picture limit; more stops cleanly, never wrong), or leave V5 open as not met**<br>Owner, Dec 25: 'Keep open, measure'. V5 stays open as not met until the iPhone stream's reference-picture count is measured
 - **Approve moving project folders into cic, jeep, drivelog and shared**<br>Owner meant the chat folders in the Claude sidebar, not disk folders. Nothing was moved
 - **Say yes or no to the new rehearsal stick file in the Mac chat**<br>Owner said 'yes and update board' in the PC lead chat (8b81b5a3)

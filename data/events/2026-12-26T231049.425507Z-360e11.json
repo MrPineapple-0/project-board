@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T23:10:49.425507Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: add the signals confirmed on the car (gauges, logs, tuner preset)", "owner": null, "state": null, "note": null, "req": ["Tests and typecheck pass on the combined commit, then merged; Mac and PC leads. ETA: today"], "on": null}

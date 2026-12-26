@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "verify", "at": "2026-12-26T02:18:40.990358Z", "by": "Jeep lead", "task": "Fix: 800x480 decoder runs out of memory on some undamaged video", "note": "Checked the full run: 28/32 undamaged 800x480 clips exact, 4 stop cleanly (exit 9, need an older picture), 0 wrong pictures, no old cache read. Reviewed (logs 2059, 2103) before the run. Committed f41d78b."}

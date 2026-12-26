@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 8:28 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 8:29 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -72,7 +72,7 @@ As of Dec 25, 8:28 PM. Made by `board.py`; do not edit this page.
 - **F/G 18: review of 11 to 17** — waiting on F/G 16 · DRIVELOG · PC · Lead<br>Starts after 16, by a second reviewer<br>Must: Verdict per package
 - **Mac merge and full test of everything** — waiting on DriveLog PC Linker · DRIVELOG · MAC · Lead<br>Gear capture tool merged and pushed; rest waits on packages<br>Must: Journey tests as one run
 - **F/G 13: connection and demo gaps** — working · PC worker A<br>Worker A: 14 files changed, not yet committed or tested<br>Must: A drive with no readings rediscovers
-- **F/G 15: promised items not yet built** — working · PC worker B<br>No pushed branch yet<br>Must: Each built or listed with the reason
+- **F/G 15: promised items not yet built** — working · PC worker B<br>Worker B: 19 files changed, not yet committed<br>Must: Each built or listed with the reason
 - **F/G 17: full test plan and Windows test failures** — working · PC worker C<br>No pushed branch yet<br>Must: One full run on the final version
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — working · DRIVELOG · MAC · Lead<br>In progress: code changes in the agent's folder, not committed or tested yet<br>Must: Tested on the simulated car; report has no VIN
 - **Build 34 to iPhone and Mac** — to do · DRIVELOG · MAC · Lead<br>After the full test, with the owner's yes. Last install is build 33

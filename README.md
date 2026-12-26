@@ -22,7 +22,7 @@ As of Dec 26, 6:13 PM. Made by `board.py`; do not edit this page.
 ## CIC Deck — Car visit done: gear P N R D read. Stick install blocker fixed in code, not yet built or run on the car. Install stays NO-GO
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
-- **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>Candidate 0ea1908c (+ v9 wait text); the one full check runs on the frozen version<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
+- **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>Blocker: final candidate review of merge conflicts, then the freeze (needs the gear reading). No date<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named; Proof: full check log on the final commit; rev-code re-runs independently
 - **Gear reading** — working · CIC PC lead<br>Candidate found for P, R, N, D; second pass and the car route still needed<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final
 - **Offline replay of today's car captures for testing** — working · CIC PC lead with Drive Log PC lead<br>Recorded gear replies feed host tests; no car use. Drive Log gathering its list
 - **Freeze list: stick-v9, tmp-verify, p3-fix, app-signals, fault-list-read** — working · PC agent final-candidate<br>Owner said start: merging now, partial tests; one full check on the final version. ETA about 1 h for the merge

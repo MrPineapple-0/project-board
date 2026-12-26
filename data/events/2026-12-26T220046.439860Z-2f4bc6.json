@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T22:00:46.439860Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: fixes from today's drive (slow boost sampling, raw names, fuel rail warnings)", "owner": "DRIVELOG · PC · Lead", "state": "working", "note": "From a recorded drive. PC worker on claude/fg-drivefix; then review and Mac typecheck.", "req": null, "on": null}

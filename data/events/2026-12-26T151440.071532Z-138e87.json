@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T15:14:40.071532Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: units setting ignored in finding text", "owner": null, "state": "waiting", "note": "IN next build. claude/fg-batch2 b1471b3 passed combined review, PC tests pass. Waiting on a Mac typecheck, then merge.", "req": null, "on": "DRIVELOG · MAC · Lead"}

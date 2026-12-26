@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:13 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:14 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -159,6 +159,7 @@ As of Dec 26, 2:13 PM. Made by `board.py`; do not edit this page.
 - **Next build: full journey run** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Scan demo walk fails only sometimes. Testing the PC's fix three times now; then a Mac app screen check. Full run after the final merge
 - **Check the Mac app screens** — working · DRIVELOG · MAC · Lead<br>Owner said yes to a local Mac build (relayed by Oversight). Mac lead asked, after the journey 18 runs. No CI, no phone build
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: parked checks, small PC fixes, log verification and unverified marks (all merged); journey 18 explained; one full PC run and one journey run on the final version. NOT IN: car checks, cable-bench command, friend build. No build or CI run until the owner asks
+- **Mac car report tool: stop, parked check and request limits (CIC review)** — working · DRIVELOG · PC · Lead<br>Review says do not run the report command on the car until fixed. PC worker fixing; then review and Mac build. Car check (engine only) unaffected
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Each position and the pedal released and floored recorded

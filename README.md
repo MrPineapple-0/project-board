@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:15 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:21 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -19,7 +19,7 @@ As of Dec 26, 6:15 AM. Made by `board.py`; do not edit this page.
 - **Before any CIC install: have a proper power supply and save a BimmerCode coding backup**<br>BimmerCode restores settings only; it does not revive a CIC that will not start
 - **Drive Log: tighten the parked check in Car > Modules and the module sweep? Does not hold build 34; answer the Drive Log PC lead**
 
-## CIC Deck — install NO-GO
+## CIC Deck — install NO-GO; nothing running; fixes merged and reviewed, simulator repeat done; freeze and full check wait on the owner: car visit and cable gear test
 
 - **Gear reading** — needs you · CIC PC lead<br>Needs your cable test first<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>rev-code: fc6185d8 mergeable once the one full check passes on the final version; not a yes for install, stick or car<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named

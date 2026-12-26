@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:04:16.515739Z", "by": "CIC PC checker", "task": "Fault list English translation", "note": "Checked repo records only; no test rerun. 67450c99 exists; counted 2596 rows in the two CSVs, 170 marked uncertain. Translation accuracy not judged; not merged."}

@@ -10,6 +10,7 @@ As of Dec 26, 12:47 AM. Made by `board.py`; do not edit this page.
 - **How to handle loader's chk2.s (blank-backup fix) independent-verification writeup: a permission classifier has twice blocked it (escalating severity, 'Deception' then 'Undermining Oversight'), even though loader says it is a plain pass/fail code review with no issue. Loader refused to retry, reword or route around it and is holding in its own session for your direction**
 - **Type /compact in the Jeep lead and Drive Log lead sessions**<br>Both are past your 70% rule and cannot do it themselves. Nothing is lost; notes are saved
 - **Jeep USB box: auto mode blocked the lead from passing on its decision. If you want the Mac CarPlay test prepared, type this in the USB box session: Take the Mac route with cars, preparation only**
+- **Jeep loader fix: (a) keep stock loader, fix stays shelved and unflashed (review advises this) or (b) allow an exception to flash it, with an untested write that could brick the radio**
 
 ## Yours later, not yet
 

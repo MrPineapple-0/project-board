@@ -137,6 +137,7 @@ As of Dec 26, 10:14 AM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 on the iPhone, not tried on a car
 
+- **Requested tuner-log channels: candidates only, not yet readable** — waiting on DRIVELOG · MAC · Lead · DRIVELOG · PC · Lead<br>IN next build. claude/fg-batch2 b1471b3 passed combined review, PC tests pass. Waiting on a Mac typecheck, then merge
 - **Engine fault re-read on Faults page: stricter parked check too?** — waiting on DRIVELOG · MAC · Lead · DRIVELOG · PC · Lead<br>IN next build. claude/fg-batch2 b1471b3 passed combined review, PC tests pass. Waiting on a Mac typecheck, then merge
 - **Next build: units setting ignored in finding text** — waiting on DRIVELOG · MAC · Lead · DRIVELOG · PC · Lead<br>IN next build. claude/fg-batch2 b1471b3 passed combined review, PC tests pass. Waiting on a Mac typecheck, then merge
 - **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless chosen: Demo button on Drive after setup; red for BMW formula; one VIN rule for both share buttons; hex addresses on everyday screens; four names each for two screens. Not yet checked whether since settled
@@ -145,7 +146,6 @@ As of Dec 26, 10:14 AM. Made by `board.py`; do not edit this page.
 - **Next build: cable preview failure can replace an earlier drive failure card** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: service values read cancels when scrolled away** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: support matrix still describes build 33** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
-- **Requested tuner-log channels: candidates only, not yet readable** — working · DRIVELOG · PC · Lead<br>IN next build. Built and combined on claude/fg-batch2; combined second review running, then Mac typecheck and merge. Not tried on a car
 - **Next build: stale planning documents** — working · DRIVELOG · PC · Lead<br>Fixed on claude/fg-units (ba6d59a). Merges with the units fix
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked

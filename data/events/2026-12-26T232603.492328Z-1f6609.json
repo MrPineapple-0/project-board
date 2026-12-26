@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T23:26:03.492328Z", "by": "Jeep lead", "task": "M5: MFi authentication wiring", "owner": "box (after M4)", "state": "todo", "note": "Not started", "req": ["mfi-local-auth's sign(digest)->signature call wired into the AUTHENTICATION_CERTIFICATE/FAILED/SUCCEEDED flow, proven against a fake phone with a throwaway key"], "on": null}

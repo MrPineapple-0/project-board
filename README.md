@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 11:51 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 11:52 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -60,8 +60,8 @@ As of Dec 25, 11:51 PM. Made by `board.py`; do not edit this page.
 
 - **Boot blank-backup fix** — working · Loader<br>Owner greenlit (2026-12-26): build chk2.s into an actual flashable SLOADER.mbi image for exhaustive emulator testing. NOT a flash approval - real-radio flash still gated on full checklist + separate owner yes<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
 - **Build a USB mass-storage device model for the emulator (unblocks proven-recovery exit-checklist items 1-4)** — working · Loader<br>Real boot path reaches USB enumeration during recovery dispatch then stalls - no device model exists, not a firmware bug. Lead's call: worth building, assigned 2026-12-26
-- **Sound/call hooks and CarPlay screen plane with rear-camera yield** — working · Radio USB<br>Review (log 20261225-2336): guard() logic is right, but NOT safe to build on - stuck decoder (priority 14) outranks camera-switch tasks (21,24), so reverse can go unprocessed and CarPlay stays over the camera. Two fixes assigned: drop decoder to priority 28, add 1s unanswered-picture timeout. Sound hooks still separately unreviewed
 - **Sound/call hooks in dg_task and CarPlay screen plane with rear-camera yield** — paused · Radio USB<br>Reopened after Review found two blocking faults. Both fixed; real-reverse tests pass in emulator. Repeat checks at priority 28 not run; then back to Review<br>Must: dg_task calls au_write on AudioData, au_poll at least every 100 ms (also while a picture decodes), au_stop on unplug, error and exit; Viewer polls the rear-camera state (0x1C29F80C, 7 = active) and yields the screen whenever the camera is active
+- **Sound/call hooks and CarPlay screen plane with rear-camera yield** — paused · Radio USB<br>All 3 blocking fixes applied (commit cf91a36): decoder priority 28, 1s unanswered-picture yield, old-picture-on-replug cleared. Both real-reverse-message tests pass: normal decoder and deliberately-stuck decoder, 24/24 frames, camera selected correctly either way. Paused at 90% usage per oversight; remaining before re-review: repeat checks at new priority (silence/reset, decoder error 9, cache evictions, settings-only msg, decoder-off), timing impact of factory tasks now running first. Not approved for a radio
 
 <details><summary>16 done or cancelled</summary>
 

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:08:01.255709Z", "by": "CIC PC checker", "task": "Cable tool ready on the Mac for the car visit", "note": "Checked repo records only; no test rerun. Mac log 17:53Z: commands build and pass on a loopback fake car. Tool commits are not visible from the PC; adapter not seen at 18:38Z; report and survey not reviewed."}

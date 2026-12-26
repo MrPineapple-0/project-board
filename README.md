@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:39 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:40 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -144,7 +144,7 @@ As of Dec 26, 9:39 AM. Made by `board.py`; do not edit this page.
 - **Next build: cable preview failure can replace an earlier drive failure card** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: service values read cancels when scrolled away** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: support matrix still describes build 33** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
-- **Module page single reads: apply the stricter parked check too?** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
+- **Module page single reads: apply the stricter parked check too?** — working · DRIVELOG · PC · Lead<br>Owner: yes. IN next build. Done on claude/fg-next34, passed second review, PC tests pass (December 26). Waiting on a Mac typecheck, then merge. Not tried on a car
 - **Requested tuner-log channels: candidates only, not yet readable** — working · DRIVELOG · PC · Lead<br>Owner: add to the next-build plan and test. PC is checking which can be read with definitions already usable and writing the car test plan. No guessed requests; no unverified reads while driving
 - **Next build: units setting ignored in finding text** — working · DRIVELOG · PC · Lead<br>IN next build. Found by the checker: some findings always show psi and C. PC fix started
 - **Next build: stale planning documents** — working · DRIVELOG · PC · Lead<br>Documents only. PC, started now

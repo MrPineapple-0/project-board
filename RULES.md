@@ -77,3 +77,5 @@ A refused command, a missing row or an audit message: stop and tell your lead or
 Project headers (the line beside each project name): `python board.py gate PROJECT "text" --by "YOU"`. Leads and oversight only. Added Dec 25 at the owner's word ("Add it"). Keep the header true when a pause, resume or go/no-go changes.
 
 - Mac work (owner, Dec 26): only work that absolutely cannot be done on the PC is done on the Mac. PC leads keep or take back the rest.
+
+- THE BOARD IS PUBLIC (owner, Dec 26). Every entry is world-readable: no keys, certificates, account details, VINs, serials, names, emails, addresses, local paths or passwords. Status only.

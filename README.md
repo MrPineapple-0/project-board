@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 10:44 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 10:46 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -99,7 +99,7 @@ As of Dec 25, 10:44 PM. Made by `board.py`; do not edit this page.
 - **F/G 7: diesel, hybrid, electric, M** — done, unchecked · F/G 7: diesel, hybrid, electric, M<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car. Gauges not used by any screen
 - **F/G 8: friend-safe plan and mockups** — done, unchecked · F/G 8: friend-safe plan and mockups<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car. Plan only
 - **F/G 9: tester checklist and support matrix** — done, unchecked · F/G 9: tester checklist and matrix<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car. Matrix still describes build 33
-- **F/G 11: show module reads in the app** — done, unchecked · PC worker A<br>claude/fg-wire-modules 0419628. Simulated car only. App code not typechecked, not reviewed<br>Must: Marked untested on a car; read-only
+- **F/G 11: show module reads in the app** — done, unchecked · PC worker A<br>Reviewed and merged by the Mac lead; its Swift tests and typecheck pass (reported). Not tried on a car. Parked only<br>Must: Marked untested on a car; read-only
 - **F/G 12: powertrain gauges and tuner preset** — done, unchecked · PC worker A<br>claude/fg-wire-gauges dd14340. Nine channels need the BMW data download. App code not typechecked, not reviewed<br>Must: Missing channels named
 - **F/G 13: connection and demo gaps** — done, unchecked · PC worker A<br>claude/fg-gaps 3d3e74d. PC tests pass except one known Windows failure. App code not typechecked, not reviewed, not tried on a car<br>Must: A drive with no readings rediscovers
 - **F/G 15: promised items not yet built** — done, unchecked · PC worker B<br>Merged by the Mac lead with the test04 fix; Mac Swift tests and typecheck pass (reported). Journeys still running. Not tried on a car<br>Must: Each built or listed with the reason

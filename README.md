@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 4:35 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 4:40 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -167,9 +167,9 @@ As of Dec 26, 4:35 PM. Made by `board.py`; do not edit this page.
 - **Cable-bench temporary-list readings: test first, then decide merge** — needs you · DRIVELOG · PC · Lead<br>No car test is worth running: it would stop before writing and the read-only check already reads the same values. Needs your choice: leave unmerged (recommended), or keep working on it
 - **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless chosen: Demo button on Drive after setup; red for BMW formula; one VIN rule for both share buttons; hex addresses on everyday screens; four names each for two screens. Not yet checked whether since settled
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo
-- **Next build: small-window screen problems (bars covering content, overlap, demo date)** — waiting on car visit on the Mac to end · DRIVELOG · MAC · Lead<br>Screen checks wait: the Mac stays connected to the car by the owner's choice
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: parked checks, small PC fixes, log verification and unverified marks (all merged); journey 18 explained; one full PC run and one journey run on the final version. NOT IN: car checks, cable-bench command, friend build. No build or CI run until the owner asks
 - **Next build: full journey run** — working · DRIVELOG · MAC · Lead<br>Screen fixes: journeys 17 and 18 pass, 10 failed once then passed. Checking the Mac screens now
+- **Next build: small-window screen problems (bars covering content, overlap, demo date)** — working · DRIVELOG · MAC · Lead<br>Car cable is out; journeys 10, 17, 18 running now, then the Mac screen check
 - **Incident: Mac app reached the car during a screen check (Dec 26)** — working · DRIVELOG · MAC · Lead<br>Owner answered: 'Only after tap'. Fix tracked as its own next-build row. No Mac app runs near the car until it is fixed
 - **Next build: Mac app connects to the car only after a tap** — working · DRIVELOG · PC · Lead<br>Owner: 'Only after tap'. PC worker on claude/fg-mactap; code ETA about 1 hour with review. Mac check after the car cable is unplugged
 - **Next build: add the signals confirmed on the car (gauges, logs, tuner preset)** — working · DRIVELOG · PC · Lead<br>Written (2059de0). Second review running; then Mac typecheck. On the phone it applies after a Car check run in the app

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T23:42:56.556183Z", "by": "CIC PC lead", "task": "Fallback if the CIC will not start: prove the ISTA route or find repair or replacement", "owner": null, "state": "done", "note": "No proven recovery; best fallback (inference) used unit, programmed and coded; docs/lead/NO-START-FALLBACK.md", "req": null, "on": null}

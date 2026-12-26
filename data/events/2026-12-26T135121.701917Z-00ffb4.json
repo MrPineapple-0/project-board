@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T13:51:21.701917Z", "by": "Jeep lead", "task": "Audit J: which routine erases main in the installer (command 6 at 0x8000)", "owner": "Loader", "state": "working", "note": "Checking.", "req": null, "on": null}

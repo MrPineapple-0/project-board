@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 1:30 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:31 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -30,6 +30,7 @@ As of Dec 26, 1:30 AM. Made by `board.py`; do not edit this page.
 - **Integrate lock fix and safety fixes (work/goal/next)** — working · PC agent integrate<br>Now all four branches, one new merge commit as LOCK_COMMIT<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
+- **Shortened install script can leave a lock** — to do · CIC PC lead<br>Fix copie_scr.sh after the integration; then rev-code
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>24 done or cancelled</summary>

@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T23:07:45.637343Z", "by": "DRIVELOG · PC · Lead", "task": "Incident: Mac app reached the car during a screen check (Dec 26)", "owner": null, "state": "done", "note": "Cause: app connected by itself. Fix merged d81259f (tap first), reviewed, Mac typecheck and tests passed. Not yet tried on screen.", "req": null, "on": null}

@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T15:59:55.143225Z", "by": "DRIVELOG · MAC · Lead", "task": "Next build: full journey run", "owner": null, "state": "waiting", "note": "36 passed, 5 known gaps, 1 failed (scan demo walk, passed alone last time). Its rerun waits until the 11:00 car test is over.", "req": null, "on": "the owner"}

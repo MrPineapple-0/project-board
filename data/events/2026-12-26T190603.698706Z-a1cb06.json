@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:06:03.698706Z", "by": "CIC PC checker", "task": "Install-day checklist and car-dependent slots", "note": "Checked repo records only; no test rerun. INSTALL-DAY.md has restore steps and car-dependent TODOs, rechecked against 0ea1908c. Install still NO-GO."}

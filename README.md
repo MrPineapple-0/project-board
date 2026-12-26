@@ -69,11 +69,11 @@ As of Dec 25, 8:45 PM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 not made
 
-- **F/G 11: show module reads in the app** — waiting on PC worker A, F/G 13 · PC worker A<br>No pushed branch yet<br>Must: Marked untested on a car; read-only
 - **F/G 12: powertrain gauges and tuner preset** — waiting on PC worker A, F/G 11 · PC worker A<br>No pushed branch yet<br>Must: Missing channels named
 - **F/G 16: code and safety audit, support matrix** — waiting on PC workers A, B, C · DRIVELOG · PC · Lead<br>Starts when A, B and C have pushed<br>Must: Findings fixed or listed
 - **F/G 18: review of 11 to 17** — waiting on F/G 16 · DRIVELOG · PC · Lead<br>Starts after 16, by a second reviewer<br>Must: Verdict per package
 - **Mac merge and full test of everything** — waiting on DriveLog PC Linker · DRIVELOG · MAC · Lead<br>Survey and gear tools merged. PC package 17 pushed; its journey tests are running here on a trial copy. Waits on the other packages and reviews<br>Must: Journey tests as one run
+- **F/G 11: show module reads in the app** — working · PC worker A<br>Pushed claude/fg-wire-modules 55ed9d6; worker A has not reported yet. Not reviewed<br>Must: Marked untested on a car; read-only
 - **F/G 13: connection and demo gaps** — working · PC worker A<br>Pushed claude/fg-gaps 8e81ada; worker A still has uncommitted changes there. Not reviewed<br>Must: A drive with no readings rediscovers
 - **Build 34 to iPhone and Mac** — to do · DRIVELOG · MAC · Lead<br>After the full test, with the owner's yes. Last install is build 33
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (branch claude/enet-gear). Not run yet

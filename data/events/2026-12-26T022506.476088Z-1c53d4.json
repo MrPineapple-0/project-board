@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T02:25:06.476088Z", "by": "DRIVELOG · PC · Lead", "task": "F/G 15: promised items not yet built", "owner": null, "state": "blocked", "note": "Review: one journey test query must change (OwnerJourneyUITests line 153) before merge.", "req": null, "on": "Drive Log Mac handoff"}

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:07:48.929767Z", "by": "CIC PC checker", "task": "Rehearsal stick version 9", "note": "Checked repo records only; no test rerun. PC review verdict on 6e342b71 and ZIP 8dcadb6b; Mac hash match recorded in STATUS.md. Partial tests only."}

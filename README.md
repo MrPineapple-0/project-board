@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 4:40 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 4:41 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -174,6 +174,7 @@ As of Dec 26, 4:40 PM. Made by `board.py`; do not edit this page.
 - **Incident: Mac app reached the car during a screen check (Dec 26)** — working · DRIVELOG · MAC · Lead<br>Owner answered: 'Only after tap'. Fix tracked as its own next-build row. No Mac app runs near the car until it is fixed
 - **Next build: Mac app connects to the car only after a tap** — working · DRIVELOG · PC · Lead<br>Owner: 'Only after tap'. PC worker on claude/fg-mactap; code ETA about 1 hour with review. Mac check after the car cable is unplugged
 - **Next build: add the signals confirmed on the car (gauges, logs, tuner preset)** — working · DRIVELOG · PC · Lead<br>Written (2059de0). Second review running; then Mac typecheck. On the phone it applies after a Car check run in the app
+- **Use today's car captures as offline replays (with CIC)** — working · DRIVELOG · PC · Lead<br>Owner request. Inventory asked from Mac lead and CIC; count of replays not yet confirmed. Offline only. ETA: inventory today, first replay test after current reviews
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>Waits for the final version. Journey 18 is fixed; head is 624f8ea. Still open: owner choices on verification
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Reviews done. Not in the next build: older behaviour, and the Watch part needs the unit setting sent to it. Start after the next build unless the owner wants it in

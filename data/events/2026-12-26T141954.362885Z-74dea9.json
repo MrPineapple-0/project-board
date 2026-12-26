@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T14:19:54.362885Z", "by": "CIC PC lead", "task": "Leftover old profile files after a cut update", "owner": null, "state": "done", "note": "Reviewed, in v9; host tests only; one full check at the freeze; simulator repeat on 0ea1908c recovered", "req": null, "on": null}

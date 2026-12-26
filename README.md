@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 12:31 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 12:32 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -28,10 +28,10 @@ As of Dec 26, 12:31 AM. Made by `board.py`; do not edit this page.
 - **Pre-install fixes: file-system checks** — waiting on rev-code · PC agent preinstall-disk<br>a1235d56 pushed; 2 test files not run; car disk check NOT PASSED (no check program known)<br>Must: No false pass; car disk checked read-only; reviewed by rev-code
 - **Pre-install fixes: pass count, crash files, time limits** — waiting on rev-code · PC agent preinstall-guards<br>46c6206c pushed; partial tests; 1 installer test fails on base too; install-stick programs still have no time limit<br>Must: PASS needs 30 parts; no core files; time limits; reviewed by rev-code
 - **Review: pre-install safety fixes** — waiting on rev-code · rev-code (Mac)<br>46c6206c + a1235d56, one batch<br>Must: Both branches reviewed as one batch
+- **Leftover old profile files after a cut update** — working · PC agent finding-b<br>work/goal/finding-b
 - **Review: preinstall-guards 46c6206c and preinstall-disk a1235d56** — working · rev-code (Mac)<br>Both read; rebuild and focused tests are next<br>Must: New hashes and fscheck rebuilt by the reviewer; Guards work and broken versions are noticed; The three waiting branches checked for how they merge; Verdict posted with what was not run
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
-- **Leftover old profile files after a cut update** — to do · CIC PC lead<br>Finding B: undecided; decide before the freeze
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>19 done or cancelled</summary>

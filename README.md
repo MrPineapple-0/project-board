@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:10 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:13 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -101,14 +101,13 @@ As of Dec 26, 2:10 AM. Made by `board.py`; do not edit this page.
 - **Build 34 to iPhone and Mac** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Owner said yes. Builds once the audit fixes are finished, reviewed, checked on the Mac and merged. Plug in the iPhone for the install
 - **App audit and enrichment fixes (Fable)** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>All audit items pushed (2fb652f) and pass the Mac typecheck. Waiting for the PC's second review; not merged<br>Must: Each finding checked before it is changed; behaviour or goal changes go to the owner
 - **Fix the valid audit findings** — working · DRIVELOG · PC · Lead<br>All built. Second review running, then Apple typecheck and merge
-- **Audit fixes: second review** — working · DRIVELOG PC reviewer<br>Reviewing the audit branch, plus Python tests
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
 - **Final full test before build 34** — to do · DRIVELOG · MAC · Lead<br>One full run on the final version, after survey merge and audit fixes. Build 34 needs the owner's yes
 
-<details><summary>30 done or cancelled</summary>
+<details><summary>31 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done, unchecked · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car
 - **F/G 2: engine matching** — done, unchecked · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car
@@ -138,6 +137,7 @@ As of Dec 26, 2:10 AM. Made by `board.py`; do not edit this page.
 - **Survey 1-5: second review** — done, unchecked · DRIVELOG · PC · Lead<br>Passed: c8770e5, 3 fixes. Affected tests only; 1 known failure the Mac's fix covers
 - **Survey 1-5: merge** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged 1601245; Mac reports Swift 1961/0 fail, typecheck, journeys 22 and 18 pass. Not tried on a car
 - **Audit ideas for the owner to choose** — done, unchecked · DRIVELOG PC worker: B7<br>All built, including engine upkeep readings (2fb652f). Not reviewed, not on a car
+- **Audit fixes: second review** — done, unchecked · DRIVELOG PC reviewer<br>Reviewed ea1aec8, fixes made. PC Swift 1903, 0 failures. Apple check pending
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
 

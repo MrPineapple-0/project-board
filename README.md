@@ -24,6 +24,7 @@ As of Dec 25, 11:14 PM. Made by `board.py`; do not edit this page.
 - **Fix permanent lock after a cut update or removal** — waiting on the freeze · PC agent install-lock<br>47d51057 passed rev-code; mergeable once the one full check passes on the final version. Not a yes for install, stick or car. Simulator repeat still needed<br>Must: the three lock cuts named in sim-repeat-01570c8e.md recover, with tests; reviewed by rev-code
 - **Pre-install fixes: file-system checks** — working · PC agent preinstall-disk<br>Must: No false pass; car disk checked read-only; reviewed by rev-code
 - **Pre-install fixes: pass count, crash files, time limits** — working · PC agent preinstall-guards<br>Must: PASS needs 30 parts; no core files; time limits; reviewed by rev-code
+- **Simulator power-cut repeat on lock fix 47d51057** — working · PC agent sim-repeat<br>Must: A1-A3 and both Settings locks recover
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results

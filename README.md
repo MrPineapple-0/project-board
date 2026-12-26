@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 10:01 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 10:03 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -75,7 +75,7 @@ As of Dec 26, 10:01 AM. Made by `board.py`; do not edit this page.
 
 ## Jeep 430N — flash NO-GO
 
-- **Live CarPlay on emulated screen** — working · Mac support<br>Stays with Mac - PC genuinely cannot do this one. It uses Apple's CarPlay Simulator (docs/carplay.md 'Wired CarPlay on this Mac'), a macOS-only Apple developer tool bundled with Xcode's Additional Tools; there is no Windows/PC equivalent. ETA: not started yet, held under the 3-worker cap behind tonight's flash-verdict work (PLAN-TO-DONE.md 7a)
+- **Live CarPlay on emulated screen** — working · Mac support (capture done); PC - unassigned (next step)<br>Stale note corrected 2026-12-26: Mac has made real progress, this was wrongly shown as not started. Mac's capture half is done; a real reference video clip now exists for testing (replaces the placeholder used so far). What's left: piping that clip into the emulator's own screen - PC side, not yet assigned. Full detail in STATUS.md (kept off this board; personal device details)
 - **Boot blank-backup fix** — working · Review (independent check, wrote none of it)<br>Version 8 with review. Main goal holds in review's own tests so far; one gap found (install with a defective flash bit in the main table). Last run is repeating power-cut chains. Emulator only. Review ETA 10:15<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
 - **Two-cut write-order fix (SetLoadingInfo)** — working · Update-map<br>35/35+32/32+48/48 passed incl. audit's exact scenario. Final full run going as of 09:00, same run as 'Boot blank-backup fix' row - see that row for ETA. Nothing more needed from loader on this specific item
 - **USB mass-storage dispatcher trace** — working · loader<br>8B-instruction run (started 09:29) was still only at simulated tick 209 after 32 real minutes - stopped it, too slow to be the right first check. Started a smaller checkpoint at 4B instructions (the budget that already worked for enumeration pre-fix) to get a fast yes/no on whether the fix clears the interface check at all, before committing more time to a longer run. Firm check-back time: 10:16

@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T22:09:51.466855Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: Mac app connects to the car only after a tap", "owner": null, "state": "working", "note": "Mac typecheck of 1bb8f19 failed with two build errors; PC worker fixing. Not merged.", "req": null, "on": null}

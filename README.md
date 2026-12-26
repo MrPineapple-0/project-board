@@ -91,6 +91,7 @@ As of Dec 25, 11:22 PM. Made by `board.py`; do not edit this page.
 - **Survey 3: record and replay in the fake car** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Survey 4: seen-on-a-car shown apart from owner-marked** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Survey 5: use installed BMW data automatically** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
+- **App audit and enrichment fixes (Fable)** — working · DRIVELOG · MAC · Lead<br>Owner approved audit and fix. Read-only audit running; nothing changed yet<br>Must: Each finding checked before it is changed; behaviour or goal changes go to the owner
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run

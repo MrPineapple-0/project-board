@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 1:05 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:09 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -9,6 +9,7 @@ As of Dec 26, 1:05 AM. Made by `board.py`; do not edit this page.
 - **Drive Log: keep or remove the BMW data on the public feed**<br>From the method review
 - **Type /compact in the Jeep lead and Drive Log lead sessions**<br>Both are past your 70% rule and cannot do it themselves. Nothing is lost; notes are saved
 - **Jeep loader fix: (a) keep stock loader, fix stays shelved and unflashed (review advises this) or (b) allow an exception to flash it, with an untested write that could brick the radio**
+- **Drive Log: may the Mac build 34 after merge and tests? It is holding and asking you; answer in the Drive Log Mac chat (local build, no CI)**
 
 ## Yours later, not yet
 

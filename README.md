@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:09 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:10 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -23,6 +23,7 @@ As of Dec 26, 2:09 PM. Made by `board.py`; do not edit this page.
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos** — needs you · owner<br>Version 9 is written and ejected, not run. Visit not done yet, no new time. DONE can take up to 55 min
 - **Car capture list for CIC and Drive Log** — needs you · Owner at car; CIC Mac support runs<br>READY. Before leaving: plug the Ethernet adapter into the Mac so it can be checked. Not all signals can be confirmed parked
+- **Review of cable tool: in-gear, report, survey** — working · PC reviewer agent<br>Running; in-gear runs held until posted
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 

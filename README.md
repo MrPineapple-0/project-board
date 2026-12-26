@@ -7,7 +7,6 @@ As of Dec 26, 9:05 AM. Made by `board.py`; do not edit this page.
 - **Cable test at the car (Park, then in gear)**<br>Start parked with the engine OFF; have the CIC lead check that output before starting the engine. Stop at any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>About an hour, parked, engine off. Follow the car visit checklist page. Camera is covered up to 17 minutes. Not an install
 - **Type /compact in the Jeep lead session (83% full)**
-- **Say yes or no in the CIC Mac chat: write rehearsal stick version 9 (ZIP 8dcadb6b) onto the REHEARSAL stick**<br>GO for version 9: review passed, Mac file hashes match. Writing only; running it at the car is your own step
 
 ## Yours later, not yet
 
@@ -181,7 +180,7 @@ As of Dec 26, 9:05 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>36 closed items you were asked for</summary>
+<details><summary>37 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -219,5 +218,6 @@ As of Dec 26, 9:05 AM. Made by `board.py`; do not edit this page.
 - **Drive Log: unplug the Mac's wired adapter so the Mac can rerun its journeys before build 34 (Mac lead's report)**<br>Duplicate of the existing unplug-adapter item
 - **Drive Log: merge the unused cable-bench branch (never run on a car)? Answer the Drive Log PC lead directly; a relayed yes is not enough. Does not hold build 34**<br>Duplicate of the enet-dynamic question already listed
 - **Jeep, your call after the audit: buy a used spare radio to test on first, use a separate CarPlay screen and never flash, or carry on as is (no spare, no proven recovery)**<br>Owner: no spare radio (about $150 to replace, accepted). Flash is the goal: safe, tested, confirmed, with independent review. No flash approved yet
+- **Say yes or no in the CIC Mac chat: write rehearsal stick version 9 (ZIP 8dcadb6b) onto the REHEARSAL stick**<br>Owner said yes; Mac to write
 
 </details>

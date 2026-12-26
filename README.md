@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 11:36 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 11:37 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -59,6 +59,7 @@ As of Dec 25, 11:36 PM. Made by `board.py`; do not edit this page.
 
 - **Sound/call hooks and CarPlay screen plane with rear-camera yield** — waiting on review · Radio USB<br>Screen-plane switch with rear-camera yield built and passing in emulator (24/24 frames, verified against raw logs), commit ca5fc70. Sent to Review for mandatory safety check. Sound hooks still unreviewed. Not ready for a radio: real panel DMA, real camera path, phone calls, anti-theft, return-to-radio button all unverified
 - **Build a USB mass-storage device model for the emulator (unblocks proven-recovery exit-checklist items 1-4)** — working · Loader<br>Real boot path reaches USB enumeration during recovery dispatch then stalls - no device model exists, not a firmware bug. Lead's call: worth building, assigned 2026-12-26
+- **Review: CarPlay screen guard, rear-camera yield** — working · JEEP review<br>Review of radio-usb's guard, commit ca5fc70<br>Must: guard logic checked independently; camera yield tested with a real reverse message in the emulator; log written
 - **Boot blank-backup fix** — paused · Jeep lead<br>Correction: a real fix (chk2.s) exists, emulator-tested, not loader's earlier dead end as previously noted here. Not implemented in a flashable binary. Full status, including review state: FLASH-GO-NO-GO.md<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
 
 <details><summary>16 done or cancelled</summary>

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:02:55.818466Z", "by": "CIC PC checker", "task": "Camera priority, library link fix, signal labels", "note": "Checked repo records only; no test rerun. Verdicts for camera and link fix logged; labels reviewed later (e74dbfeb). All in work/goal/next, not in the integration branch. Partial tests only."}

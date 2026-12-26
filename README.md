@@ -208,6 +208,7 @@ As of Dec 26, 6:05 PM. Made by `board.py`; do not edit this page.
 - **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>Waits for the final version. Journey 18 is fixed; head is 624f8ea. Still open: owner choices on verification
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Reviews done. Not in the next build: older behaviour, and the Watch part needs the unit setting sent to it. Start after the next build unless the owner wants it in
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build
+- **Older leftover: permission screen moves on while the location prompt is up** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. From Dec 23 test. Needs the phone; not rechecked<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 
 <details><summary>59 done or cancelled</summary>
 

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 3:17 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 3:19 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -70,7 +70,7 @@ As of Dec 26, 3:17 AM. Made by `board.py`; do not edit this page.
 
 - **Boot blank-backup fix** — blocked on owner (gate decision, board item 10) · Loader / Review<br>Review closed finding 3 for real (03:08): stock loader's own download function wrote+verified the patch at 0x10000, booted clean, correctly repairs a good backup and refuses a blank one (stock itself wipes the table there). All 3 of review's log-0043 objections now resolved. Finding 2 (gate conflict) unaffected and sharper: SLOADER-never-rewritten depends on the update media, not the radio - review proved stock overwrites itself if the media's list says so. Still needs the owner's decision<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
 - **Live CarPlay on emulated screen** — waiting on flash-verdict tracks 1-3 to finish first · Mac support<br>Hold lifted by owner. Capture-to-emulator work in progress, sequenced behind tonight's flash-verdict work
-- **Check-before-write (exit-checklist item 4, corrupted-image case)** — waiting on an independent reviewer other than Update images · Update images<br>Working in the emulator: passes against both stock and the newest real joined pair, fixed copies at radio/join/k1/pair_7afcd799/. New HIGH from review (03:08): stock loader overwrites itself with no refusal if the media's own file list names it - review's instruction, now routed here: make this a hard check in the pre-check code itself, not just docs/media-precheck.md's existing note - (1) no list on the media names SLOADER, (2) no file on the media contains the internal name RHB_SLoader, any filename. Still needs: an independent reviewer other than its own author for docs/media-precheck.md, precheck.S, build.py; and the 3 media rules written into the actual flash plan
+- **Check-before-write (exit-checklist item 4, corrupted-image case)** — waiting on review (independent check of v2) · Update images<br>V2 implements both of review's hard checks plus a third of its own (reject writes outside flash 0x0C0000-0xFFFFFF). New media_check.py covers the one gap the radio-side code can't see (is SWDL_RHB_APL.lst itself present). Tested against review's own rename-dodge case plus 6 variants, the good stock set, the real joined pair, 8 bad-file sets - all refused or passed as designed. Hardware's note: a pass here tests the write path only, never the decoder - don't call it CarPlay-validated
 - **Build a USB mass-storage device model for the emulator (unblocks proven-recovery exit-checklist items 1-4)** — working · Loader<br>Resumed: owner asked idle workers to pick up open to-dos while usage allows. Investigating why Map Update dispatch never triggers with the model present, at two different attach timings
 
 <details><summary>20 done or cancelled</summary>

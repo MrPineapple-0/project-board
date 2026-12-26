@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 1:59 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:00 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -141,6 +141,7 @@ As of Dec 26, 1:59 PM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 on the iPhone, not tried on a car
 
+- **Check the Mac app screens** — needs you · DRIVELOG · MAC · Lead<br>Needs a Mac app build of the current version, which needs your yes. Not a gate for the next build
 - **Cable-bench temporary-list readings: test first, then decide merge** — needs you · DRIVELOG · PC · Lead<br>No car test is worth running: it would stop before writing and the read-only check already reads the same values. Needs your choice: leave unmerged (recommended), or keep working on it
 - **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless chosen: Demo button on Drive after setup; red for BMW formula; one VIN rule for both share buttons; hex addresses on everyday screens; four names each for two screens. Not yet checked whether since settled
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo
@@ -150,7 +151,6 @@ As of Dec 26, 1:59 PM. Made by `board.py`; do not edit this page.
 - **Next build: journey 18 (module scan demo) failed in the full run** — working · DRIVELOG · PC · Lead<br>Failed again alone, so not just noise. App or test not yet known. PC added test diagnostics; Mac to rerun that one journey
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
-- **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>NOT a gate for the next build: offered, not run. Mac only; when the owner asks
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Each position and the pedal released and floored recorded
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Found by the units worker. NOT yet in next build: decide after the combined review
 

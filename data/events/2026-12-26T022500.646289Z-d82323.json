@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T02:25:00.646289Z", "by": "DRIVELOG · PC · Lead", "task": "F/G 18: review of 11 to 17", "owner": null, "state": "done", "note": "claude/fg-review2 be20f6c. 11, 12, 13, 17 passed; 15 needs one UI test line fixed (sent to Mac lead). No tests rerun; iOS not compiled.", "req": null, "on": null}

@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T15:04:09.811401Z", "by": "DRIVELOG · PC · Lead", "task": "Requested tuner-log channels: candidates only, not yet readable", "owner": null, "state": "working", "note": "IN next build. Built and combined on claude/fg-batch2; combined second review running, then Mac typecheck and merge. Not tried on a car.", "req": null, "on": null}

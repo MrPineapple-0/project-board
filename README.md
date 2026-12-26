@@ -118,7 +118,6 @@ As of Dec 26, 8:32 AM. Made by `board.py`; do not edit this page.
 
 - **Build 34 to iPhone and Mac** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Four failed journeys pass on the PC fix. Waiting for the PC to merge it, then the Mac builds and installs
 - **Final full test before build 34** — waiting on DRIVELOG · MAC · Lead · DRIVELOG · MAC · Lead<br>Owner says the adapter is unplugged. Mac to confirm, then run journeys 01/05/09/10 on b159d3b. Build 34 not installed
-- **Build 34 journey failures: four tests** — waiting on DRIVELOG · MAC · Lead · DRIVELOG · MAC · Lead<br>Owner says the adapter is unplugged. Mac to confirm, then run journeys 01/05/09/10 on b159d3b. Build 34 not installed
 - **Stricter parked check: Car > Modules and module sweep** — waiting on DRIVELOG · PC · Lead · DRIVELOG · PC · Lead<br>On claude/fg-parked 77f76ee: PC affected tests pass; typechecks on the Mac (their report). Merge after build 34 is installed. Not tried on a car
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
@@ -126,7 +125,7 @@ As of Dec 26, 8:32 AM. Made by `board.py`; do not edit this page.
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
 - **Cable-bench temporary-list readings: test first, then decide merge** — to do · DRIVELOG · PC · Lead<br>Unmerged. Not in today's 11:00 visit unless the owner says so. Order: new review; rehearsal with no car; read-only check run first (may make this unnecessary); then only with the owner's yes: parked, engine off, ignition on, hand on the plug, one round, about 31 requests. Stop on any warning light, sound, power cut, odd reply or refused clear; then ignition off and on. Runs from its own branch
 
-<details><summary>34 done or cancelled</summary>
+<details><summary>35 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -160,6 +159,7 @@ As of Dec 26, 8:32 AM. Made by `board.py`; do not edit this page.
 - **App audit and enrichment fixes (Fable)** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged (3fbfd06) after the PC's second review and the Mac typecheck. Not tried on a car<br>Must: Each finding checked before it is changed; behaviour or goal changes go to the owner
 - **Audit ideas for the owner to choose** — done, unchecked · DRIVELOG PC worker: B7<br>All built, including engine upkeep readings (2fb652f). Not reviewed, not on a car
 - **Audit fixes: second review** — done, unchecked · DRIVELOG PC reviewer<br>Reviewed ea1aec8, fixes made. PC Swift 1903, 0 failures. Apple check pending
+- **Build 34 journey failures: four tests** — done, unchecked · DRIVELOG · MAC · Lead<br>Mac reports journeys 05, 09 pass, 10 passes with its known gap, 01 passes on a fresh install. Fix merged at 0713dd2
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
 

@@ -76,13 +76,13 @@ As of Dec 25, 11:10 PM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 not made
 
+- **Build 34 to iPhone and Mac** — waiting on the five survey items (PC, then Mac merge) · DRIVELOG · MAC · Lead<br>Owner (PC chat): hold until the five survey items are merged. Then build with the owner's yes. Last install is build 33
 - **Mac merge and full test of everything** — working · DRIVELOG · MAC · Lead<br>Final version 6ac232a; the one full test run is going now<br>Must: Journey tests as one run
 - **Survey 1: quick run by default, full run on request** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Survey 2: reports into coverage per engine family** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Survey 3: record and replay in the fake car** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Survey 4: seen-on-a-car shown apart from owner-marked** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Survey 5: use installed BMW data automatically** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
-- **Build 34 to iPhone and Mac** — to do · DRIVELOG · MAC · Lead<br>After the full test, with the owner's yes. Last install is build 33
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run

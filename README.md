@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 4:10 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 4:11 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -19,7 +19,6 @@ As of Dec 26, 4:10 PM. Made by `board.py`; do not edit this page.
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Mac stays builder; does not affect the visit
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>Candidate 0ea1908c (+ v9 wait text); the one full check runs on the frozen version<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
-- **Visit 1: run the new rehearsal stick in the car and take HUD photos** — needs you · owner<br>Version 9 is written and ejected, not run. Visit not done yet, no new time. DONE can take up to 55 min
 - **Car capture list for CIC and Drive Log** — needs you · Owner at car; CIC Mac support runs<br>Updated after review: no car report; quick check engine computer only. Mac now sees the Ethernet adapter (15:41 ET); Mac battery low
 - **Gear reading** — working · CIC PC lead<br>Candidate found for P, R, N, D; second pass and the car route still needed<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
@@ -29,7 +28,7 @@ As of Dec 26, 4:10 PM. Made by `board.py`; do not edit this page.
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Cannot land before freeze: it is on the main branch, which gets no unreviewed merge
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>49 done or cancelled</summary>
+<details><summary>50 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -73,6 +72,7 @@ As of Dec 26, 4:10 PM. Made by `board.py`; do not edit this page.
 - **Fix minor review findings** — done · PC reviewer agent<br>Reviewed, mergeable; not in v9; goes in at the freeze<br>Checked by CIC PC checker: Checked repo records only; no test rerun. PC review verdict on 05acb77d: mergeable, minor findings only. Not in v9, not merged
 - **Recheck install-day page** — done · PC agent<br>Pushed; install still NO-GO<br>Checked by CIC PC checker: Checked repo records only; no test rerun. 77a4b283 pushed; page says NO-GO
 - **Rehearsal stick version 9** — done · PC agent<br>Source and review done; Mac has the write step<br>Checked by CIC PC checker: Checked repo records only; no test rerun. PC review verdict on 6e342b71 and ZIP 8dcadb6b; Mac hash match recorded in STATUS.md. Partial tests only
+- **Visit 1: run the new rehearsal stick in the car and take HUD photos** — done, unchecked · owner<br>Stick: 429 rehearsal checks pass, 29 of 30 parts, one fail on a temporary-file check. HUD showed speed only
 - **Mac build of rehearsal stick version 9** — done · CIC Mac support<br>Written to the stick 09:07 ET, 38 files verified after remount, ejected. Not run<br>Checked by CIC PC checker: Checked repo records only; no test rerun. Mac log: written on owner yes, 38 files verified after remount, ejected 09:07 ET. Not run on the car
 - **Cable tool ready on the Mac for the car visit** — done · CIC Mac support<br>Gear, report and survey commands build and pass against a fake car. Nothing sent to the car. Cable adapter not yet plugged into the Mac<br>Checked by CIC PC checker: Checked repo records only; no test rerun. Mac log 17:53Z: commands build and pass on a loopback fake car. Tool commits are not visible from the PC; adapter not seen at 18:38Z; report and survey not reviewed
 - **Review of cable tool: in-gear, report, survey** — done, unchecked · PC reviewer agent<br>Code reading only. Park and in-gear OK with conditions; survey OK engine-only; car report must be fixed, do not run

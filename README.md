@@ -20,6 +20,7 @@ As of Dec 25, 8:59 PM. Made by `board.py`; do not edit this page.
 - **Combined branch and the one full check** — waiting on rev-code, then the freeze · PC agent combined<br>fc6185d8 sent to review; partial tests pass, one app test flaky on the base too; full check not run<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
 - **Fix permanent lock after a cut update or removal** — working · PC agent install-lock<br>Agent working on work/goal/install-lock; nothing pushed yet<br>Must: the three lock cuts named in sim-repeat-01570c8e.md recover, with tests; reviewed by rev-code
+- **Review: combined branch fc6185d8** — working · rev-code (Mac)<br>Must: All six branches contained at the reviewed commits, merges read; SH4 compile and focused tests with their results; Verdict posted with what was not run
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results

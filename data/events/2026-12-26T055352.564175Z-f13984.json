@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T05:53:52.564175Z", "by": "CIC PC lead", "task": "Leftover old profile files after a cut update", "owner": null, "state": "waiting", "note": "2466e7a7: fixed for the stick install; host tests only; CFW stick can still leave one", "req": null, "on": "rev-code"}

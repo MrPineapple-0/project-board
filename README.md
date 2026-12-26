@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:05 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:06 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -212,6 +212,7 @@ As of Dec 26, 6:05 PM. Made by `board.py`; do not edit this page.
 - **Older leftover: permission screen moves on while the location prompt is up** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. From Dec 23 test. Needs the phone; not rechecked<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Older leftover: last Health check is not kept after quitting** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. From Dec 23 test; not rechecked<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Older leftover: no 'delete all my data' in Settings** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. From Dec 23 test; no such action found in code<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
+- **Older leftover: doubled punctuation in VoiceOver text for a finding** — to do · DRIVELOG · PC · Lead<br>NOT in build 35 unless the owner says so. From Dec 23 test; not rechecked<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 
 <details><summary>59 done or cancelled</summary>
 

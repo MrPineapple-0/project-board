@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:07:23.008961Z", "by": "CIC PC checker", "task": "Simulator repeat on merged version", "note": "Checked repo records only; no test rerun. Report sim-repeat-0ea1908c.md: cuts 1097-1104 and lock cases recover. Simulator only; repeat if code changes."}

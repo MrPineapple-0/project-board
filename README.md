@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 1:23 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:24 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -9,7 +9,6 @@ As of Dec 26, 1:23 AM. Made by `board.py`; do not edit this page.
 - **Drive Log: keep or remove the BMW data on the public feed**<br>From the method review
 - **Type /compact in the Jeep lead and Drive Log lead sessions**<br>Both are past your 70% rule and cannot do it themselves. Nothing is lost; notes are saved
 - **Jeep loader fix: (a) keep stock loader, fix stays shelved and unflashed (review advises this) or (b) allow an exception to flash it, with an untested write that could brick the radio**
-- **Jeep: say where the MFi certificate used on the Mac came from (MFi programme, or taken from a device or download). Next step with it is on hold**
 
 ## Yours later, not yet
 
@@ -139,7 +138,7 @@ As of Dec 26, 1:23 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>24 closed items you were asked for</summary>
+<details><summary>25 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -165,5 +164,6 @@ As of Dec 26, 1:23 AM. Made by `board.py`; do not edit this page.
 - **Jeep Mac test: in a Mac session, type: Run iCloud Claude File Transfer/jeep-carplay-mac-test/MAC-STEPS.md, I OK cargo build**<br>Sent to JEEP MAC Support; it may ask for your yes in its chat
 - **Drive Log: may the Mac build 34 after merge and tests? It is holding and asking you; answer in the Drive Log Mac chat (local build, no CI)**<br>Owner: yes if all pending work is done then yes build 34
 - **Jeep: the iPhone rejected the development certificate (19 of 19). Real CarPlay needs an Apple-issued accessory identity or chip; Jeep lead is checking whether the radio has one**<br>Lead: no chip on record for this radio; planned routes use a dongle or MFi box for sign-in (72ef84f)
+- **Jeep: say where the MFi certificate used on the Mac came from (MFi programme, or taken from a device or download). Next step with it is on hold**<br>Owner: authorized for personal use; hold lifted
 
 </details>

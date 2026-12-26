@@ -15,6 +15,7 @@ As of Dec 26, 6:04 PM. Made by `board.py`; do not edit this page.
 - **Before any CIC install: have a proper power supply and save a BimmerCode coding backup**<br>BimmerCode restores settings only; it does not revive a CIC that will not start
 - **Second gear pass at the car, parked: P, R, N, D once more**<br>Confirms today's candidate value before it is made final. One tool connected at a time. No date; nothing to do until asked
 - **Drive Log: merge the cable-bench temporary-list readings, or leave unmerged?**<br>Recommended: leave unmerged. A car test would not be worth running
+- **Drive Log: tuner-channel car test (parked Car check, one normal log, a traffic capture)**<br>Confirms tuner channels on the car. Only at a car visit, with your yes
 
 ## CIC Deck — Car visit done: gear P N R D read. Stick install blocker fixed in code, not yet built or run on the car. Install stays NO-GO
 

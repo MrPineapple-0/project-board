@@ -17,7 +17,7 @@ As of Dec 26, 8:22 AM. Made by `board.py`; do not edit this page.
 - **Say yes or no to the probe stick (needed to confirm engine readings)**<br>It sends read requests to the car, held under D38. Asked after visit 1; nothing to do yet
 - **Before any CIC install: have a proper power supply and save a BimmerCode coding backup**<br>BimmerCode restores settings only; it does not revive a CIC that will not start
 
-## CIC Deck — install NO-GO; nothing running; fixes merged and reviewed, simulator repeat done; freeze and full check wait on the owner: car visit and cable gear test
+## CIC Deck — install NO-GO; PC agents working on non-car items; blocked on car visit and parked cable gear test, then freeze and one full check
 
 - **Gear reading** — needs you · CIC PC lead<br>Needs your cable test first<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>rev-code: fc6185d8 mergeable once the one full check passes on the final version; not a yes for install, stick or car<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named

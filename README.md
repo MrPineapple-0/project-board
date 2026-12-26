@@ -169,9 +169,8 @@ As of Dec 26, 4:10 PM. Made by `board.py`; do not edit this page.
 - **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>Waits for the final version. Journey 18 is fixed; head is 624f8ea. Still open: owner choices on verification
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Reviews done. Not in the next build: older behaviour, and the Watch part needs the unit setting sent to it. Start after the next build unless the owner wants it in
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>From today's two-testers stop. Small Mac tool change; not started, not part of the app build
-- **Car check run on the F30 (Dec 26)** — to do · DRIVELOG · MAC · Lead<br>Full quick run completed, engine off: 19 confirmed, 405 unproven, 149 refused (Mac report). An earlier run stopped because two testers connected at once. Tuner channels still unmatched
 
-<details><summary>58 done or cancelled</summary>
+<details><summary>59 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -229,6 +228,7 @@ As of Dec 26, 4:10 PM. Made by `board.py`; do not edit this page.
 - **Car visit: Mac capture tool built and rehearsed** — done, unchecked · DRIVELOG · MAC · Lead<br>Mac report: built at 3c6b70c; report/survey rehearsed in sim, gear P and pedal against the fake server. In-gear R/N/D not rehearsed. Not run on a car
 - **Mac car report tool: stop, parked check and request limits (CIC review)** — done, unchecked · DRIVELOG · PC · Lead<br>Merged a2eb2c7 after second review and Mac build and rehearsal (their report). Not run on a car; running it needs the owner's word
 - **Incident: Mac app reached the car during a screen check (Dec 26)** — done, unchecked · DRIVELOG · MAC · Lead<br>Owner reports the car is fine. Lesson saved: any active wired link but the home one counts as the car
+- **Car check run on the F30 (Dec 26)** — done, unchecked · DRIVELOG · MAC · Lead<br>Full quick run completed, engine off: 19 confirmed, 405 unproven, 149 refused (Mac report). An earlier run stopped because two testers connected at once. Tuner channels still unmatched
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
 

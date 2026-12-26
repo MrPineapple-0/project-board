@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:26 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:27 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -81,7 +81,7 @@ As of Dec 26, 9:26 AM. Made by `board.py`; do not edit this page.
 - **Audit B: does MAIN program's own SetLoadingInfo (0x1998B332) have the same hole** — working · Loader + Update-map<br>Owner, 2026-12-26: 'carry on closing gaps, finish full work' covers this - in scope, no longer a separate scope question. Assigned to the same team doing the update-program fix, since it's the identical routine in a different file (MAIN_APL_CPU0.mbi). ETA: design this week, after v8 review clears (same people, sequenced)
 - **Audit E: emulator fail/cut flash ops, real Boot Info layout, 32+16MB RAM case** — working · Loader<br>Blocker: needs the USB mass-storage dispatcher trace above to land first (same underlying model). ETA: tied to that row's; no independent estimate yet
 - **Audit K: one continuous loader+update+installer+reboot test, power cuts every write** — working · Loader<br>Blocker: depends on Audit E above, which depends on the USB dispatcher trace. ETA: sequenced behind both; no independent estimate, check at next cycle once E lands
-- **CarPlay image design (audit G): decoder + installer + screen guard into a real radio's RAM** — working · Update-map (lead design); Hardware + Radio USB (contribute)<br>Hold lifted by the owner, 2026-12-26: no spare radio ($150 to replace, accepted); goal is a flash that is safe, tested, confirmed. Must work without debug console commands - the emulator's test harness currently pokes these in at a fixed RAM address that doesn't exist on real hardware, that path alone won't do. Start with how these 3 pieces get delivered through the real update mechanism
+- **CarPlay image design (audit G): decoder + installer + screen guard into a real radio's RAM** — working · Update-map (lead design); Hardware + Radio USB (contribute)<br>Hold lifted 2026-12-26: no spare radio ($150 to replace, accepted); goal is a flash that is safe, tested, confirmed. Must work without debug console commands. Just assigned - ETA: design sketch by next 30-min cycle; full design is open-ended scope, no total-time estimate yet
 
 <details><summary>43 done or cancelled</summary>
 

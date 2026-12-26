@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:50 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:54 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -85,6 +85,7 @@ As of Dec 26, 2:50 PM. Made by `board.py`; do not edit this page.
 ## Jeep 430N — flash NO-GO
 
 - **No-dongle plan: direct-to-radio wired CarPlay** — blocked on owner · Lead - blocked on owner<br>Independent review found two compliance questions that must go to the owner before any implementation work starts. Full detail and the two questions are in the firmware repo's own docs, not repeated here. Hold implementation until the owner answers. Dongle work is unaffected and continues normally
+- **No-dongle route (wired CarPlay, phone cabled direct)** — blocked on owner · blocked on owner<br>One compliance question resolved (reference material cleared). One still open: where the signing identity comes from, and whether this radio may use it. Full detail in the firmware repo, not repeated here
 - **Live CarPlay on emulated screen** — working · Review accepted (log 1440); Hardware (full run starting)<br>Accepted for the emulator, not for flashing. Another 60 real-recording pictures all exact, sound/camera/reverse pass, file rebuilds byte-for-byte. One MEDIUM finding opened as its own item: a damaged picture or mid-session settings change currently ends the video for good - needs a decoder restart, not yet built
 - **CarPlay image design (audit G): decoder + installer + screen guard into a real radio's RAM** — working · Needs owner's confirmation on dongle model<br>Real finding (radio-usb, verified+inference): our code doesn't use Wi-Fi/BT itself, but commands the DONGLE to turn wireless on (wifiEnable/wifi5g/wifiConnect) - built against a wireless Carlinkit CCPA. Does NOT meet the owner's wired-only first-flash decision as built today. Whether a wired-only unit (e.g. CPC200-CCPM) speaks the same protocol is unconfirmed - no real unit tried. Phone straight into the radio (no dongle at all) is separately not workable (usb-carplay-design.md). Needs owner to confirm: 'wired' = phone cabled to a (different, wired-only) dongle, dongle cabled to radio? Committed ca76901
 - **USB test program for a real dongle (T12)** — working · Box - continuing without cargo build<br>Box's cargo build (AdamEXu/cars on the Mac) is unrelated to T12 - T12 itself (radio/REAL-DONGLE-TEST.md, USB descriptor read) needs no rework, no cargo, unmodified. Box continuing other work without the build: reading cars-iap2/cars-mfi source, tightening MAC-STEPS.md for a wired-only run. Real finding elsewhere: our protocol (DONGLE.md) actively tells the dongle to go wireless (wifiEnable/wifi5g/wifiConnect) - assumes a wireless Carlinkit CCPA, not wired-only. Needs owner's confirmation on what 'wired' means; see board note on CarPlay image design row

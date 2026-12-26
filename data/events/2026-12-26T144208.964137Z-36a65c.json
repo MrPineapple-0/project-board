@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T14:42:08.964137Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: clearer message when a module scan has no road speed", "owner": null, "state": "done", "note": "IN next build. Merged at d6bb577 after second review and Mac typecheck (their report). Not built, not tried on a car.", "req": null, "on": null}

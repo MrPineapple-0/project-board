@@ -6,7 +6,6 @@ As of Dec 26, 10:20 AM. Made by `board.py`; do not edit this page.
 
 - **Cable test at the car (Park, then in gear)**<br>Start parked with the engine OFF; have the CIC lead check that output before starting the engine. Stop at any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>About an hour, parked, engine off. Follow the car visit checklist page. Camera is covered up to 17 minutes. Not an install
-- **RAM size (32+16MB vs 64+64MB): CANNOT be read without opening the case - no on-screen menu, no USB stick, and no label gives it (checked; car-data-wanted.md already treats flash-chip-ID and console-pad backup the same way, dropped, no front-accessible equivalent - this is the same category). The radio is installed in the dash, there is no spare, and the owner has already said he cannot pull it himself ('it needs a work around', PLAN-TO-DONE.md item 7) - so opening the case is not currently an option, not just risky; no removal-risk writeup done, since nothing here is project-verified and the action is already ruled out. One real lead, zero risk, already queued and not yet done: read Application S/W, H/W Version and Parts Number off the radio's own ECU Information screen (hold RADIO+MEDIA+MENU, pick 3) - the Parts Number might be searchable to a known hardware spec sheet, though that is not confirmed. Blocks the same CarPlay-image and decoder-speed work either way**
 
 ## Yours later, not yet
 
@@ -202,7 +201,7 @@ As of Dec 26, 10:20 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>40 closed items you were asked for</summary>
+<details><summary>41 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -244,5 +243,6 @@ As of Dec 26, 10:20 AM. Made by `board.py`; do not edit this page.
 - **Say yes or no in the CIC Mac chat: write rehearsal stick version 9 (ZIP 8dcadb6b) onto the REHEARSAL stick**<br>Owner said yes; Mac to write
 - **RAM size (32+16MB vs 64+64MB): no public source settles it (recovery-hardware.md); read the chip, 5 min, no risk t [left out to save space] designed around 32+16MB until this is answered, so an answer now avoids redoing that work later if it's wrong**<br>Lead's own mistake: this item's text was garbled when entered. Replacing with a correct one
 - **RAM size (32+16MB vs 64+64MB): what to do: open the radio's own case (a few screws, no soldering, no cutting), find the RAM chip(s) on the main circuit board, and read or photograph the text printed on the chip (its part number). No public source settles this (checked FCC filings, teardowns; recovery-hardware.md). Risk: low - this is the radio out of the car already, not connected to anything; just its own case coming apart. What it blocks: the CarPlay image design and decoder speed work are both designed around 32+16MB as a guess; a wrong guess means redoing both later**<br>Lead's own factual error, caught by oversight: the radio is NOT out of the car. Replacing with the correct picture
+- **RAM size (32+16MB vs 64+64MB): CANNOT be read without opening the case - no on-screen menu, no USB stick, and no label gives it (checked; car-data-wanted.md already treats flash-chip-ID and console-pad backup the same way, dropped, no front-accessible equivalent - this is the same category). The radio is installed in the dash, there is no spare, and the owner has already said he cannot pull it himself ('it needs a work around', PLAN-TO-DONE.md item 7) - so opening the case is not currently an option, not just risky; no removal-risk writeup done, since nothing here is project-verified and the action is already ruled out. One real lead, zero risk, already queued and not yet done: read Application S/W, H/W Version and Parts Number off the radio's own ECU Information screen (hold RADIO+MEDIA+MENU, pick 3) - the Parts Number might be searchable to a known hardware spec sheet, though that is not confirmed. Blocks the same CarPlay-image and decoder-speed work either way**<br>Retitled to the one actual action, per oversight: explanation moved to the new item's notes
 
 </details>

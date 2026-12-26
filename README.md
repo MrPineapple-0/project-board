@@ -16,6 +16,7 @@ As of Dec 26, 6:59 PM. Made by `board.py`; do not edit this page.
 - **Drive Log: tuner-channel car test (parked Car check, one normal log, a traffic capture)**<br>Confirms tuner channels on the car. Only at a car visit, with your yes
 - **Drive Log: supervised car check of the cable module scan**<br>Needs the car and you
 - **J4 live-phone Mac test: sign in to developer.apple.com, cable the iPhone, grant Screen Recording**<br>Not needed now. This captures a real CarPlay Simulator screen via the Mac bridge demo - useful background evidence (reference-picture counts, real screen layout) but nothing on the no-dongle M-series path or any other open row is waiting on it. Ask when there is a quiet moment, not before
+- **Approve a program pair for flashing: your explicit yes on the exact pair, once it is ready**<br>Not needed now. No pair has made it through the full no-dongle pipeline (M0-M9) yet, and the approved-pairs list is empty regardless. Nothing to approve until a reviewed pair exists - this is a placeholder so the step is not forgotten, not an ask for today
 
 ## CIC Deck — Car visit done: gear P N R D read. Stick install blocker fixed in code, not yet built or run on the car. Install stays NO-GO
 

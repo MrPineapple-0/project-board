@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T22:56:05.586217Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: fixes from today's drive (slow boost sampling, raw names, fuel rail warnings)", "owner": null, "state": "working", "note": "Reviewed; all next-build work combined (bac2890). Mac typecheck asked, then merge.", "req": null, "on": null}

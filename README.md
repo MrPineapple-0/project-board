@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:37 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:38 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -173,7 +173,7 @@ As of Dec 26, 9:37 AM. Made by `board.py`; do not edit this page.
 - **F/G 16: code and safety audit, support matrix** — done · DRIVELOG · PC · Lead<br>claude/fg-audit 3841ae0. 1 medium fix, findings listed; PC tests pass (2 known Python failures). iOS not compiled, nothing on a car<br>Must: Findings fixed or listed<br>Checked by DriveLog PC checker: Checker: Audit fixes and open list are in the final plan doc; support matrix updated. Later commits close the adapter late reply, endless reconnect and test-crash items. A sweep ended by movement still does not say why. On f1511c2: PC swift test 1905 core and 100 reader, 1 skip each, 0 fail (stand-ins; 4 test files left out); tools Python 549, only the 2 known failures. iOS app not compiled here; not tried on a car
 - **F/G 17: full test plan and Windows test failures** — done, unchecked · PC worker C<br>claude/fg-finaltest e958a15. Test plan written; the 5 Windows failures handled (4 test fixes, 1 stand-in). New journey tests never compiled or run. Not reviewed. Survey tool sends about 800 requests: do not run on the car without the owner's yes<br>Must: One full run on the final version
 - **F/G 18: review of 11 to 17** — done · DRIVELOG · PC · Lead<br>claude/fg-review2 be20f6c. 11, 12, 13, 17 passed; 15 needs one UI test line fixed (sent to Mac lead). No tests rerun; iOS not compiled<br>Must: Verdict per package<br>Checked by DriveLog PC checker: Checker: Commit be20f6c gives a verdict for each package 11 to 17; its one failure (test04) is fixed on the line. Journey result not re-run
-- **Mac car survey tool (identify car, confirmed and unknown signals)** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged and pushed; Swift and bench tests, typecheck and a simulated run pass. Report has no VIN per tests. Not run on a car; not reviewed by a second session<br>Must: Tested on the simulated car; report has no VIN
+- **Mac car survey tool (identify car, confirmed and unknown signals)** — done, unchecked · DRIVELOG · MAC · Lead<br>Report keeps the full VIN by the owner's December 25 decision; the old 'no VIN' requirement is replaced. Not run on a car<br>Must: Tested on the simulated car; report has no VIN
 - **Mac merge and full test of everything** — done, unchecked · DRIVELOG · MAC · Lead<br>Build 34 merged, tested and installed. Journeys that failed were rerun after the fix; the rest were not rerun on the final head<br>Must: Journey tests as one run
 - **Build 34 to iPhone and Mac** — done, unchecked · DRIVELOG · MAC · Lead<br>Owner confirmed it opens on the iPhone. Not tried on a car
 - **Engine and gearbox signal check on the owner's car** — done · ENET read and signal discovery<br>One read-only round done; results in docs/mac-bench.md, merged. Values not checked against a second instrument<br>Checked by DriveLog PC checker: Checker: docs/mac-bench.md on the line records the read-only round (178 answered, 21 refused). The car results themselves cannot be re-checked here; values not confirmed by a second instrument

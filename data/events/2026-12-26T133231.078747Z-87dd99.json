@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T13:32:31.078747Z", "by": "DRIVELOG · PC · Lead", "task": "Final full test before build 34", "owner": null, "state": "done", "note": "PC full run passed on 3fbfd06 apart from 4 known Python failures. Mac reports the failed journeys now pass. Fix merged at 0713dd2.", "req": null, "on": null}

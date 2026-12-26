@@ -31,6 +31,7 @@ As of Dec 26, 12:33 AM. Made by `board.py`; do not edit this page.
 - **Leftover old profile files after a cut update** — working · PC agent finding-b<br>work/goal/finding-b
 - **Review: preinstall-guards 46c6206c and preinstall-disk a1235d56** — working · rev-code (Mac)<br>Both read; rebuild and focused tests are next<br>Must: New hashes and fscheck rebuilt by the reviewer; Guards work and broken versions are noticed; The three waiting branches checked for how they merge; Verdict posted with what was not run
 - **Damaged stick files and old app on new CFW** — working · PC agent stick-damage<br>Must: Real check refuses damaged files; old app behaviour known or stated unknown
+- **Install-day checklist and car-dependent slots** — working · PC agent install-prep<br>Must: Checklist with restore steps; car-dependent items off with TODO
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results

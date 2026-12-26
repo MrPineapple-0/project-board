@@ -116,8 +116,8 @@ As of Dec 26, 8:32 AM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 not made
 
-- **Build 34 to iPhone and Mac** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Four failed journeys pass on the PC fix. Waiting for the PC to merge it, then the Mac builds and installs
 - **Stricter parked check: Car > Modules and module sweep** — waiting on DRIVELOG · PC · Lead · DRIVELOG · PC · Lead<br>On claude/fg-parked 77f76ee: PC affected tests pass; typechecks on the Mac (their report). Merge after build 34 is installed. Not tried on a car
+- **Build 34 to iPhone and Mac** — working · DRIVELOG · MAC · Lead<br>Journey fix merged at 0713dd2. Mac to build 34 and install. Not installed yet
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run

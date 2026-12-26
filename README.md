@@ -81,12 +81,12 @@ As of Dec 25, 11:09 PM. Made by `board.py`; do not edit this page.
 - **Survey 2: reports into coverage per engine family** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Survey 3: record and replay in the fake car** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Survey 4: seen-on-a-car shown apart from owner-marked** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
+- **Survey 5: use installed BMW data automatically** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Build 34 to iPhone and Mac** — to do · DRIVELOG · MAC · Lead<br>After the full test, with the owner's yes. Last install is build 33
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
-- **Survey 5: use installed BMW data automatically** — to do · DRIVELOG · PC · Lead<br>From the Mac lead as the owner's 'do all 5'. Shared DriveCore code; after Car check lands. No car run
 
 <details><summary>21 done or cancelled</summary>
 

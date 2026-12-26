@@ -20,6 +20,7 @@ As of Dec 26, 5:12 PM. Made by `board.py`; do not edit this page.
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>Candidate 0ea1908c (+ v9 wait text); the one full check runs on the frozen version<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Gear reading** — working · CIC PC lead<br>Candidate found for P, R, N, D; second pass and the car route still needed<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final
 - **Offline replay of today's car captures for testing** — working · CIC PC lead with Drive Log PC lead<br>Recorded gear replies feed host tests; no car use. Drive Log gathering its list
+- **HUD layout for gear, rpm, boost; speed is the factory readout** — working · PC agent hud-signals<br>Owner said start: gear, rpm, speed, boost; also installer gear support and gear follow-ups. ETA about 1 h for code; car proof later
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Cannot start: changes pinned code and counts set at freeze. Owner CIC PC lead
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Held for the freeze by Oversight: code changes would move the candidate. ETA with the freeze
@@ -33,7 +34,6 @@ As of Dec 26, 5:12 PM. Made by `board.py`; do not edit this page.
 - **Installer and car-data support for the gear selector, and review follow-ups** — to do · CIC PC lead<br>Needed before any install package shows gear; next PC task
 - **Fallback if the CIC will not start: prove the ISTA route or find repair or replacement** — to do · CIC PC lead<br>Required before install. PC research, not started; no date. Proof on this unit is not possible without a failure
 - **Freeze list: stick-v9, tmp-verify, p3-fix, app-signals, fault-list-read** — to do · CIC PC lead<br>Listed in the plan; merged at freeze after the second car pass
-- **HUD layout for gear, rpm, boost; speed is the factory readout** — to do · CIC PC lead<br>Existing full layout already shows gear, rpm, boost; stays blank until gear is confirmed
 - **Boost: wire the manifold reading** — to do · CIC PC lead<br>Not wired; needs a drive under load to prove; boost stays off until then
 - **Gear follow-ups: timeout shows dashes, late reply could count as current** — to do · CIC PC lead<br>Review findings; fix with the installer and car-data support before freeze
 - **Owner decision on the probe stick (read requests held)** — to do · CIC PC lead<br>Blocker: your yes is needed before the unit's own reads can be proven

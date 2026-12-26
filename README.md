@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 4:09 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 4:10 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -167,12 +167,11 @@ As of Dec 26, 4:09 PM. Made by `board.py`; do not edit this page.
 - **Next build: full journey run** — working · DRIVELOG · MAC · Lead<br>Screen fixes: journeys 17 and 18 pass, 10 failed once then passed. Checking the Mac screens now
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
-- **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Each position and the pedal released and floored recorded
 - **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>Waits for the final version. Journey 18 is fixed; head is 624f8ea. Still open: owner choices on verification
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Reviews done. Not in the next build: older behaviour, and the Watch part needs the unit setting sent to it. Start after the next build unless the owner wants it in
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>From today's two-testers stop. Small Mac tool change; not started, not part of the app build
 
-<details><summary>56 done or cancelled</summary>
+<details><summary>57 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -195,6 +194,7 @@ As of Dec 26, 4:09 PM. Made by `board.py`; do not edit this page.
 - **Build 34 to iPhone and Mac** — done, unchecked · DRIVELOG · MAC · Lead<br>Owner confirmed it opens on the iPhone. Not tried on a car
 - **Engine and gearbox signal check on the owner's car** — done · ENET read and signal discovery<br>One read-only round done; results in docs/mac-bench.md, merged. Values not checked against a second instrument<br>Checked by DriveLog PC checker: Checker: docs/mac-bench.md on the line records the read-only round (178 answered, 21 refused). The car results themselves cannot be re-checked here; values not confirmed by a second instrument
 - **Check the Mac app screens** — done, unchecked · DRIVELOG · MAC · Lead<br>Checked in demo at the default window: 4 problems found (Mac report). Not checked: resize, Live data, Gauges, Modules, Car check, Advanced, verification screens
+- **Gear and pedal capture at the car with the cable tool** — done, unchecked · DRIVELOG · MAC · Lead<br>Gear positions and pedal released and floored captured Dec 26. PC lead: no pedal change needed<br>Must: Each position and the pedal released and floored recorded
 - **Car check screen (parked only, with export)** — done · DRIVELOG · PC · Lead<br>Merged 6ac232a after second review; typecheck and journeys 22-26 pass on the Mac. Not tried on a car<br>Checked by DriveLog PC checker: Checker: Merge 6ac232a is on the line; screen, parked rule and report tests are there and pass. Typecheck and journeys 22-26: Mac result not re-run. On f1511c2: PC swift test 1905 core and 100 reader, 1 skip each, 0 fail (stand-ins; 4 test files left out); tools Python 549, only the 2 known failures. iOS app not compiled here; not tried on a car
 - **Survey 1: quick run by default, full run on request** — done · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car<br>Checked by DriveLog PC checker: Checker: Commit 46c0f91 and tests on the line. Note outdated: merged at 1601245. Typecheck: Mac result not re-run. On f1511c2: PC swift test 1905 core and 100 reader, 1 skip each, 0 fail (stand-ins; 4 test files left out); tools Python 549, only the 2 known failures. iOS app not compiled here; not tried on a car
 - **Survey 2: reports into coverage per engine family** — done · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car<br>Checked by DriveLog PC checker: Checker: tools/survey_coverage.py and its test on the line. Note outdated: merged at 1601245. No real report counted. On f1511c2: PC swift test 1905 core and 100 reader, 1 skip each, 0 fail (stand-ins; 4 test files left out); tools Python 549, only the 2 known failures. iOS app not compiled here; not tried on a car

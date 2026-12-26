@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T13:39:41.199548Z", "by": "DRIVELOG · MAC · Lead", "task": "Mac merge and full test of everything", "owner": null, "state": "done", "note": "Build 34 merged, tested and installed. Journeys that failed were rerun after the fix; the rest were not rerun on the final head.", "req": null, "on": null}

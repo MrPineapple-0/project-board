@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 1:50 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:51 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -96,7 +96,7 @@ As of Dec 26, 1:50 AM. Made by `board.py`; do not edit this page.
 - **Mac merge and full test of everything** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Car check and survey work merged and pushed (1601245): Swift, typecheck, bench, simulated survey and both rerun journeys pass. Next: audit fixes<br>Must: Journey tests as one run
 - **Build 34 to iPhone and Mac** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Owner said yes. Builds once the audit fixes are finished, reviewed, checked on the Mac and merged. Plug in the iPhone for the install
 - **App audit and enrichment fixes (Fable)** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>All items but B7 on claude/fg-auditfix (7d2772a). Mac typecheck and tool build running; second review and B7 still to come on the PC<br>Must: Each finding checked before it is changed; behaviour or goal changes go to the owner
-- **Fix the valid audit findings** — working · DRIVELOG · PC · Lead<br>B7 being built; second review of the rest running in parallel. Then Apple typecheck and merge
+- **Fix the valid audit findings** — working · DRIVELOG · PC · Lead<br>All built except B7. Second review running; then Apple typecheck and merge
 - **Audit ideas for the owner to choose** — working · DRIVELOG PC worker: B7<br>Owner approved all. Built except the engine upkeep readings (B7), being built now
 - **Audit fixes: second review** — working · DRIVELOG PC reviewer<br>Reviewing the audit branch, plus Python tests
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet

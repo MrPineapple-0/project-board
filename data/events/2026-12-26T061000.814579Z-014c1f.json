@@ -1,0 +1,1 @@
+{"p": "owner", "kind": "wait", "at": "2026-12-26T06:10:00.814579Z", "by": "oversight", "what": "Drive Log: may the Mac build 34 after merge and tests? It is holding and asking you; answer in the Drive Log Mac chat (local build, no CI)", "note": "", "close": "Owner: yes if all pending work is done then yes build 34", "when": null}

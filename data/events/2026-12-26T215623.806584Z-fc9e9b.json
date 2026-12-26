@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T21:56:23.806584Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: add the signals confirmed on the car (gauges, logs, tuner preset)", "owner": null, "state": "working", "note": "Reviewed and fixed (328a830). Mac typecheck asked. On the phone it applies after a Car check run in the app.", "req": null, "on": null}

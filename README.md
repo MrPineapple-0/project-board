@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:35 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:36 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -141,7 +141,7 @@ As of Dec 26, 9:35 AM. Made by `board.py`; do not edit this page.
 - **Next build: journal shows negative error values after fuel alerts** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: clearer message when a module scan has no road speed** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: cable preview failure can replace an earlier drive failure card** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
-- **Next build: service values read cancels when scrolled away** — working · DRIVELOG · PC · Lead<br>IN next build if confirmed. PC check and fix, started now
+- **Next build: service values read cancels when scrolled away** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: support matrix still describes build 33** — working · DRIVELOG · PC · Lead<br>IN next build (document only). PC, started now
 - **Module page single reads: apply the stricter parked check too?** — working · DRIVELOG · PC · Lead<br>Owner said yes (PC chat). IN next build. Being added by the PC worker
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked

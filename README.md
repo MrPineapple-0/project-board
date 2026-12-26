@@ -31,6 +31,7 @@ As of Dec 26, 2:10 AM. Made by `board.py`; do not edit this page.
 - **Shortened install script can leave a lock** — waiting on PC review · PC agent script-guard<br>Fix pushed 0e2df88b; host tests only
 - **Review: merged version and script fix** — working · PC reviewer agent<br>Must: Verdict on both; cicread errors explained
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
+- **Same cut-short risk in the standalone framework stick** — to do · CIC PC lead<br>Unchecked script that writes flash; after the review
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>26 done or cancelled</summary>

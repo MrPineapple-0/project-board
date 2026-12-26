@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 8:30 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 8:31 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -47,6 +47,7 @@ As of Dec 25, 8:30 PM. Made by `board.py`; do not edit this page.
 - **Fix: 800x480 decoder runs out of memory on some undamaged video** — waiting on Review · Hardware models<br>Fixed in a new build (k1s8), partial tests good: w_refresh exact, w_intra short version exact. Same build keeps only the newest picture and stops if an older one is needed. Next: Review reads the code, then one full run<br>Must: The two clips that stopped (w_intra, w_refresh) are identical to FFmpeg; The 17 clips that passed still pass; Review has checked the change
 - **Rejoin decoder to dongle** — working · Radio USB<br>Resumed (folder move cancelled). Running the four remaining checks<br>Must: Emulator: decoded test video from the dongle path, through hardware's decoder, reaches the emulated radio screen; d1s8 version passes in the cache-modelling emulator with no old data read
 - **Power cut at every write stage** — working · loader<br>Original single-point test (mid CPU0 2nd write) passed clean on both images. Extending across more stages per owner priority; confirmed one more point (mid boot-table write) clean. Final full sweep across remaining stages running now - this is the one full run before considering it done
+- **Review: k1s8 decoder that keeps only the newest reference picture** — working · JEEP review<br>Reading the change, then targeted emulator tests. The one full run is hardware's, after the verdict<br>Must: A verdict on whether k1s8 can ever show a wrong picture without stopping, with evidence
 - **Sound/call hooks in dg_task and CarPlay screen plane with rear-camera yield** — to do · Radio USB<br>Assigned by lead; starts after the decoder rejoin. See docs/audio-controls.md<br>Must: dg_task calls au_write on AudioData, au_poll at least every 100 ms (also while a picture decodes), au_stop on unplug, error and exit; Viewer polls the rear-camera state (0x1C29F80C, 7 = active) and yields the screen whenever the camera is active
 - **Boot blank-backup fix** — paused · Jeep lead<br>Correction: a real fix (chk2.s) exists, emulator-tested, not loader's earlier dead end as previously noted here. Not implemented in a flashable binary. Full status, including review state: FLASH-GO-NO-GO.md<br>Must: A real, assembled fix exists in SLOADER.mbi (not just a proven bug); The fix is independently reviewed and the review's verdict is recorded; Fix verified against the exact reproduced trigger with no regression on normal boot
 

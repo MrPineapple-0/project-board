@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 1:51 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:52 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -8,6 +8,7 @@ As of Dec 26, 1:51 AM. Made by `board.py`; do not edit this page.
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>About an hour, parked, engine off. Follow the car visit checklist page. Camera is covered up to 17 minutes. Not an install
 - **Jeep loader fix: (a) keep stock loader, fix stays shelved and unflashed (review advises this) or (b) allow an exception to flash it, with an untested write that could brick the radio**
 - **Type /compact in the Jeep lead session (83% full)**
+- **Drive Log: say whether to merge the claude/enet-dynamic branch (Drive Log lead waits for your yes or no)**
 
 ## Yours later, not yet
 

@@ -7,6 +7,7 @@ As of Dec 26, 1:47 AM. Made by `board.py`; do not edit this page.
 - **Cable test at the car (Park, then in gear)**<br>Start parked with the engine OFF; have the CIC lead check that output before starting the engine. Stop at any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>About an hour, parked, engine off. Follow the car visit checklist page. Camera is covered up to 17 minutes. Not an install
 - **Jeep loader fix: (a) keep stock loader, fix stays shelved and unflashed (review advises this) or (b) allow an exception to flash it, with an untested write that could brick the radio**
+- **Type /compact in the Jeep lead session (83% full)**
 
 ## Yours later, not yet
 

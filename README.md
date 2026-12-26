@@ -29,12 +29,11 @@ As of Dec 26, 1:20 AM. Made by `board.py`; do not edit this page.
 - **Leftover old profile files after a cut update** — waiting on rev-code · PC agent finding-b<br>2466e7a7: fixed for the stick install; host tests only; CFW stick can still leave one
 - **Damaged stick files and old app on new CFW** — working · PC agent stick-damage<br>Must: Real check refuses damaged files; old app behaviour known or stated unknown
 - **Integrate lock fix and safety fixes (work/goal/next)** — working · PC agent integrate<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
-- **Review: finding-b 2466e7a7** — working · rev-code (Mac)<br>Reading the change now<br>Must: Only our own leftover files can be removed; Recovery works when cut again, broken versions are noticed; Hashes and LOCK_COMMIT checked; Verdict posted with what was not run
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>22 done or cancelled</summary>
+<details><summary>23 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done, unchecked · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -58,6 +57,7 @@ As of Dec 26, 1:20 AM. Made by `board.py`; do not edit this page.
 - **Review: preinstall-guards 46c6206c and preinstall-disk a1235d56** — done, unchecked · rev-code (Mac)<br>Both mergeable, in one step with install-lock 47d51057. Hashes and fscheck rebuilt and equal (req 1 met). Guards work, 13 of 13 broken versions noticed (req 2 met). Merge tried here, two merged hashes given (req 3 met). Verdict in docs/lead/chat/rev-code.md (req 4 met). Before the full check: fix the test test_retry_gate, broken since fc6185d8. Not run: full check, full mksh, car<br>Must: New hashes and fscheck rebuilt by the reviewer; Guards work and broken versions are noticed; The three waiting branches checked for how they merge; Verdict posted with what was not run
 - **CIC disk file system check for pre-install fixes** — done, unchecked · CIC Mac support<br>QNX6 on all five disk mounts; chkqnx6fs and chkfsys are in the flash copy. Not verified on the running system or whether a read-only check exists. Posted e2f20334
 - **Install-day checklist and car-dependent slots** — done, unchecked · PC agent install-prep<br>INSTALL-DAY.md ff36b3fa (NO-GO); gear slot already in the app; recheck after integration<br>Must: Checklist with restore steps; car-dependent items off with TODO
+- **Review: finding-b 2466e7a7** — done, unchecked · rev-code (Mac)<br>Mergeable with the other three branches. Only our own leftovers are removed (req 1 met). Recovery cut again works, 4 of 5 broken versions noticed, the fifth only misses a test (req 2 met). Hashes and LOCK_COMMIT right, merge of all four tried (req 3 met). Verdict in docs/lead/chat/rev-code.md (req 4 met). Not run: full check, full mksh, simulator, car<br>Must: Only our own leftover files can be removed; Recovery works when cut again, broken versions are noticed; Hashes and LOCK_COMMIT checked; Verdict posted with what was not run
 
 </details>
 

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 4:55 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 5:22 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -75,7 +75,7 @@ As of Dec 26, 4:55 AM. Made by `board.py`; do not edit this page.
 - **Check-before-write (exit-checklist item 4, corrupted-image case)** — blocked on mode-4's sender: needs the sub-CPU firmware, which we don't have - no owner can resolve this · Update images (done with its part; mode-4 sender blocked on sub-CPU firmware)<br>0x18EAEA2E resolved 04:40: 4 callers, none reads the stick, no pre-check can ever affect this path - confirms the refused-stick-stays-in-update-mode finding. Mode-4 sender genuinely blocked, not just untraced: chain ends at the sub-CPU, firmware not in our files. New risk found and already closed: CPU0 can start the same rewrite itself via LOADMOD.LST, media_check.py refuses it. Worse power-cut picture: Boot Info rewritten several times per attempt, power must hold from Yes onwards. One untested possible way out: restart update program without a download
 - **Live CarPlay on emulated screen** — waiting on flash-verdict tracks 1-3 to finish first · Mac support<br>Hold lifted by owner. Capture-to-emulator work in progress, sequenced behind tonight's flash-verdict work
 - **Review: assembled SLOADER image with chk2** — waiting on hardware (chk2.s source review, review can't check its own code) · JEEP review<br>Finding 1 and 3 both closed by review's own direct tests. Loader independently reconfirmed finding 3 with a second, different test method and found the normal update path never writes SLOADER at all. chk2.s source itself still needs a reader other than its author - assigned to hardware<br>Must: every byte that differs from stock is explained; build process checked and reproduced; final full run checked against its raw logs
-- **Build a USB mass-storage device model for the emulator (unblocks proven-recovery exit-checklist items 1-4)** — working · Loader<br>Resumed: owner asked idle workers to pick up open to-dos while usage allows. Investigating why Map Update dispatch never triggers with the model present, at two different attach timings
+- **Build a USB mass-storage device model for the emulator (unblocks proven-recovery exit-checklist items 1-4)** — working · Loader<br>Confirmed still actively running 05:21 (live process, not just a stale session label - CPU time tracking elapsed time almost 1:1 since 03:05 start). No result yet. If it hasn't returned by 6:00, this item goes into the verdict as not done, with this as the stated reason
 
 <details><summary>22 done or cancelled</summary>
 

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:03:43.296580Z", "by": "CIC PC checker", "task": "Review: link fix, gear fix, camera fix", "note": "Checked repo records only; no test rerun. Three rev-code verdicts logged (50f3d4b5, d932052f, be400be2). Full check not run; not in the integration branch."}

@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T04:42:32.937499Z", "by": "DRIVELOG · PC · Lead", "task": "Fix the valid audit findings", "owner": null, "state": "waiting", "note": "PC builds on claude/fg-auditfix; each verified with a failing test first. No car, no build.", "req": null, "on": "Mac pushing the survey merge (1601245)"}

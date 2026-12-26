@@ -1,13 +1,12 @@
 # Project board
 
-As of Dec 26, 1:04 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:05 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
 - **Cable test at the car (Park, then in gear)**<br>Start parked with the engine OFF; have the CIC lead check that output before starting the engine. Stop at any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>About an hour, parked, engine off. Follow the car visit checklist page. Camera is covered up to 17 minutes. Not an install
 - **Drive Log: keep or remove the BMW data on the public feed**<br>From the method review
-- **How to handle loader's chk2.s (blank-backup fix) independent-verification writeup: a permission classifier has twice blocked it (escalating severity, 'Deception' then 'Undermining Oversight'), even though loader says it is a plain pass/fail code review with no issue. Loader refused to retry, reword or route around it and is holding in its own session for your direction**
 - **Type /compact in the Jeep lead and Drive Log lead sessions**<br>Both are past your 70% rule and cannot do it themselves. Nothing is lost; notes are saved
 - **Jeep loader fix: (a) keep stock loader, fix stays shelved and unflashed (review advises this) or (b) allow an exception to flash it, with an untested write that could brick the radio**
 
@@ -139,7 +138,7 @@ As of Dec 26, 1:04 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>21 closed items you were asked for</summary>
+<details><summary>22 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -156,6 +155,7 @@ As of Dec 26, 1:04 AM. Made by `board.py`; do not edit this page.
 - **Say yes or no to the new rehearsal stick file in the Mac chat**<br>Owner said 'yes and update board' in the PC lead chat (8b81b5a3)
 - **Drive Log: decide the documentation rule and the public BMW data**<br>Documentation rule decided (commit 'Document once per work package'); the BMW data part is its own item now
 - **Context compaction needed: this session is at 82% context, owner's rule compacts at 70%. The lead session cannot trigger it itself - needs the owner to do it from the app**<br>Replaced by the clearer item: type /compact in the Jeep lead and Drive Log lead sessions
+- **How to handle loader's chk2.s (blank-backup fix) independent-verification writeup: a permission classifier has twice blocked it (escalating severity, 'Deception' then 'Undermining Oversight'), even though loader says it is a plain pass/fail code review with no issue. Loader refused to retry, reword or route around it and is holding in its own session for your direction**<br>Superseded: Review did its own independent build/image check instead (log 20261226-0043), which found real issues (gate conflict, untested flash-write, stale run). See item 11 for the owner's actual remaining decision
 - **Jeep: is published evidence enough on whether iPhone video refers back to older pictures?**<br>Owner: "spend minimal effort on 1 if its seems not worth go with 2" (1 = try recording on the Mac, 2 = accept published evidence). Passed to Jeep lead
 - **Jeep USB box test: auto mode blocked the build. Decide whether it is still wanted (it needs you to run the build and give a USB stick that gets erased)**<br>Jeep lead: wireless/live-boot plan abandoned
 - **Jeep: choose how to do the wired CarPlay test (Mac route recommended, or a PC option), and say whether to delete the 6.5GB leftover Ubuntu download**<br>Owner told the box; download deletion asked again later if needed

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 8:41 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 8:45 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -74,7 +74,7 @@ As of Dec 25, 8:41 PM. Made by `board.py`; do not edit this page.
 - **F/G 16: code and safety audit, support matrix** — waiting on PC workers A, B, C · DRIVELOG · PC · Lead<br>Starts when A, B and C have pushed<br>Must: Findings fixed or listed
 - **F/G 18: review of 11 to 17** — waiting on F/G 16 · DRIVELOG · PC · Lead<br>Starts after 16, by a second reviewer<br>Must: Verdict per package
 - **Mac merge and full test of everything** — waiting on DriveLog PC Linker · DRIVELOG · MAC · Lead<br>Survey and gear tools merged. PC package 17 pushed; its journey tests are running here on a trial copy. Waits on the other packages and reviews<br>Must: Journey tests as one run
-- **F/G 13: connection and demo gaps** — working · PC worker A<br>Worker A: 14 files changed, not yet committed or tested<br>Must: A drive with no readings rediscovers
+- **F/G 13: connection and demo gaps** — working · PC worker A<br>Pushed claude/fg-gaps 8e81ada; worker A still has uncommitted changes there. Not reviewed<br>Must: A drive with no readings rediscovers
 - **Build 34 to iPhone and Mac** — to do · DRIVELOG · MAC · Lead<br>After the full test, with the owner's yes. Last install is build 33
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (branch claude/enet-gear). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown

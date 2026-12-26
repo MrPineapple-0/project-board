@@ -132,11 +132,11 @@ As of Dec 26, 8:57 AM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 on the iPhone, not tried on a car
 
+- **Cable-bench temporary-list readings: test first, then decide merge** — working · DRIVELOG · PC · Lead<br>PC review and no-car rehearsal running. Unmerged. Nothing at the car without the owner's yes
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
-- **Cable-bench temporary-list readings: test first, then decide merge** — to do · DRIVELOG · PC · Lead<br>Unmerged. Not in today's 11:00 visit unless the owner says so. Order: new review; rehearsal with no car; read-only check run first (may make this unnecessary); then only with the owner's yes: parked, engine off, ignition on, hand on the plug, one round, about 31 requests. Stop on any warning light, sound, power cut, odd reply or refused clear; then ignition off and on. Runs from its own branch
 
 <details><summary>38 done or cancelled</summary>
 

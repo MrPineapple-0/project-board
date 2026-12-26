@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:29 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:30 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -31,7 +31,7 @@ As of Dec 26, 6:29 PM. Made by `board.py`; do not edit this page.
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Does it need the second gear pass? Not to be built, and the second pass does not use it. It is not a step in PLAN-TO-INSTALL.md. Its own map is final only after two matching passes. Blocker: gear reading via the unit and Mac build. No ETA<br>Must: Proof: Linux tests and full check, SH4 build, ZIP, rev-code review; runs only on the owner's yes
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Blocker: freeze (no unreviewed merge to main). No date<br>Must: Proof: main branch front page no longer points at the old write-code archives; reviewed before merge, checked by rev-code
-- **Phase 1: probe stick so the unit reads rpm, coolant, gear itself** — to do · CIC PC lead<br>Blocker: owner's yes to read requests (held) and the Mac build<br>Must: Proof: probe file built, tested and reviewed by rev-code; on the car the unit itself reports rpm, coolant and gear or names what failed. Runs only on the owner's yes for that file; lead checks the result
+- **Phase 1: probe stick so the unit reads rpm, coolant, gear itself** — to do · CIC PC lead<br>Blocker: owner's yes to read requests (held) and the Mac build<br>Must: Proof: probe file built, tested and reviewed by rev-code; on the car the unit itself reports rpm, coolant and gear or names what failed. Runs only on the owner's yes for that file; lead checks the result; The probe answer shapes the rpm and coolant value reads and the car data list used in Phase 3 (from the cancelled probe/value-reads row)
 - **Phase 2: parked visit, second gear pass and probe** — to do · CIC Mac support<br>Blocker: Phase 1, then the owner's visit. No date<br>Must: Proof: second P, R, N, D pass matches the first with the cluster filmed, and the probe report is saved. CIC PC lead checks the captures
 - **Phase 3: car pack, freeze, checks, install files** — to do · CIC PC lead<br>Blocker: Phase 2 results. No date<br>Must: Proof: one frozen commit, one full check with every skip named, SH4 build, ZIPs hashed, rehearsal stick; rev-code re-runs independently
 - **Phase 4: install visit** — to do · CIC PC lead<br>Blocker: Phase 3 and the owner's items. No date<br>Must: Proof: before it, BimmerCode coding backup, power supply, written deferrals and no-recovery acceptance; ISTA fallback stays unproven unless shown. Then rehearsal, backup, install, factory checks, remove and reinstall, each file on the owner's yes. Lead checks reports and photos

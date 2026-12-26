@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T01:57:13.319323Z", "by": "DRIVELOG · PC · Lead", "task": "F/G 13: connection and demo gaps", "owner": null, "state": "done", "note": "claude/fg-gaps 3d3e74d. PC tests pass except one known Windows failure. App code not typechecked, not reviewed, not tried on a car.", "req": null, "on": null}

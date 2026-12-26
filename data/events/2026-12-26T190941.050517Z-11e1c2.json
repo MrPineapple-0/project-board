@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T19:09:41.050517Z", "by": "DRIVELOG · MAC · Lead", "task": "Next build: full journey run", "owner": null, "state": "waiting", "note": "Scan demo walk fails only sometimes. Testing the PC's fix three times now; then a Mac app screen check. Full run after the final merge.", "req": null, "on": "DRIVELOG · PC · Lead"}

@@ -5,6 +5,7 @@ As of Dec 26, 6:48 PM. Made by `board.py`; do not edit this page.
 ## Waiting on you now
 
 - **Read Application S/W, H/W Version and Parts Number off the radio's own ECU Information screen: ignition on, radio off, hold RADIO+MEDIA+MENU, pick 3**<br>Zero risk, zero tools, already queued. Reworded 2026-12-26 (board audit): this is a version/part-number check, not something that settles RAM size by itself - no public source or on-screen/USB/label method answers RAM size (32+16MB vs 64+64MB) directly; the Parts Number might be cross-referenced to a known hardware spec sheet later, but that is not confirmed yet. The radio stays in the dash, no spare exists for this purpose, and the owner has said he cannot pull it himself. Blocks the CarPlay-image design and the paused decoder-speed work either way
+- **Drive Log: check the Mac screen for a pop-up blocking the Drive Log window**<br>The Mac build shows no window; the screen recheck waits on it
 
 ## Yours later, not yet
 

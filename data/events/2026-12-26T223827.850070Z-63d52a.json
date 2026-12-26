@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T22:38:27.850070Z", "by": "CIC PC lead", "task": "HUD layout for gear, rpm, boost; speed is the factory readout", "owner": null, "state": null, "note": "Code pushed (b85dfa0a), partial tests; under review. HUD still draws nothing until gear is confirmed; speed and boost not in the car pack", "req": null, "on": null}

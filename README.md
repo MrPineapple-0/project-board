@@ -6,6 +6,7 @@ As of Dec 26, 9:55 AM. Made by `board.py`; do not edit this page.
 
 - **Cable test at the car (Park, then in gear)**<br>Start parked with the engine OFF; have the CIC lead check that output before starting the engine. Stop at any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>About an hour, parked, engine off. Follow the car visit checklist page. Camera is covered up to 17 minutes. Not an install
+- **RAM size (32+16MB vs 64+64MB): what to do: open the radio's own case (a few screws, no soldering, no cutting), find the RAM chip(s) on the main circuit board, and read or photograph the text printed on the chip (its part number). No public source settles this (checked FCC filings, teardowns; recovery-hardware.md). Risk: low - this is the radio out of the car already, not connected to anything; just its own case coming apart. What it blocks: the CarPlay image design and decoder speed work are both designed around 32+16MB as a guess; a wrong guess means redoing both later**
 
 ## Yours later, not yet
 

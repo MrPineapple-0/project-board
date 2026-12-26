@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:46 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:47 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -105,7 +105,7 @@ As of Dec 26, 6:46 PM. Made by `board.py`; do not edit this page.
 - **HUD closer to your mocks: build and PC render beside the mock** — done, unchecked · PC agent hud-mock<br>32f91002 reviewed mergeable, PC tests only, being merged. Never run on the unit
 - **Temporary trial with live values, and HUD without a permanent install if possible** — done, unchecked · PC agent temp-trial-2<br>Live rpm and coolant possible by design; owner has said yes to the read requests; needs review. HUD: no working no-install route found. docs/lead/TEMP-TRIAL.md
 - **Audit HUD code and method against the reference projects** — done, unchecked · PC agent hud-audit<br>Method follows upstream; 7 differences, top: we may clear BMW's arrow when guidance state is unknown; refused HUD messages look sent. verification/HUD-AUDIT-20261226.md
-- **No-start recovery research from the unit's own files** — done, unchecked · CIC Mac support<br>Desk research only, no car. Owner asked. ETA about 1 h. Accept: sourced section in docs/lead/NO-START-FALLBACK.md<br>Must: Proof: written findings naming the files read, what is proven and what is not; checked by a reviewer who did not do the research; feeds the 'Fallback if the CIC will not start' row
+- **No-start recovery research from the unit's own files** — done, unchecked · CIC Mac support<br>Written into the fallback note. Desk reading only: something likely still runs, but no way back is proven. Install stays NO-GO<br>Must: Proof: written findings naming the files read, what is proven and what is not; checked by a reviewer who did not do the research; feeds the 'Fallback if the CIC will not start' row
 - **From the recorded logs, list further signals the CIC could add** — done, unchecked · PC agent log-signals<br>List written (results/addable-signals-20261226.md). Only engine speed and coolant have a second source on the car<br>Must: Proof: table of identifiers answered in the logs but not in the car data, with decode source or marked unknown; lead checks
 - **Probe stick, value reads, car data lists** — cancelled · CIC PC lead<br>Duplicate. Probe stick is kept in 'Phase 1: probe stick so the unit reads rpm, coolant, gear itself'; value reads and car data lists are kept in that row and 'Phase 3: car pack, freeze, checks, install files'
 - **Freeze, install files, visit 2** — cancelled · CIC PC lead<br>Duplicate. Kept in 'Phase 3: car pack, freeze, checks, install files' and 'Phase 4: install visit' (backup and ISTA fallback are on Phase 4)

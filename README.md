@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 8:31 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 8:32 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -21,12 +21,11 @@ As of Dec 25, 8:31 PM. Made by `board.py`; do not edit this page.
 - **Compiler question (3.3.5 vs ours)** — waiting on rev-code · session qnx-gcc, then rev-code<br>Both open items closed (1aad316f, PC only). Waiting on independent review, after the stick<br>Must: CPU flags and startup code explained or fixed, and independent review, before switching
 - **Combined branch and the one full check** — working · PC agent combined<br>Partial tests on 78d60f52; one test-name guard being fixed, two app failures being rerun<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Fix permanent lock after a cut update or removal** — working · PC agent install-lock<br>Agent working on work/goal/install-lock; nothing pushed yet<br>Must: the three lock cuts named in sim-repeat-01570c8e.md recover, with tests; reviewed by rev-code
-- **Review: page rule in the installer's release check** — working · rev-code (Mac)<br>Must: Withdrawn libraries refused, current ones accepted, tried with real files; Verdict posted with what was not run
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>12 done or cancelled</summary>
+<details><summary>13 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done, unchecked · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -40,6 +39,7 @@ As of Dec 25, 8:31 PM. Made by `board.py`; do not edit this page.
 - **QNX GCC 3.3.5 trial build: CPU flags, startup code, page check** — done, unchecked · qnx-gcc session<br>Commit 1aad316f on work/goal/qnx-gcc; results in docs/lead/chat/qnx-gcc.md. PC checks only: not run on QNX or the car, no code review yet, not merged<br>Must: page check run on all three files
 - **Check of the finished rehearsal ZIP 8b81b5a3** — done, unchecked · rev-code (Mac)<br>OK. Rebuilt from caaf6bfc with my own compiled programs: byte for byte the same (req 1 met). Scripts and all 20 program files match (req 2 met). Posted in docs/lead/chat/rev-code.md. Not run: full check, anything on the car. The owner's yes to the SHA-256 is still needed<br>Must: Same file from an independent rebuild; Every file in the ZIP matches the reviewed commit caaf6bfc
 - **Final fresh review of the written rehearsal stick** — done, unchecked · CIC Mac support<br>Fresh Opus agent, requirement met: no must-fix; safe to plug in parked. Crash files could be more than one. 9 tests rerun, full check not run, nothing tried on the car<br>Must: Independent review of the code and evidence before the owner plugs the stick in
+- **Review: page rule in the installer's release check** — done, unchecked · rev-code (Mac)<br>822b3b3e mergeable, posted in docs/lead/chat/rev-code.md. Real files: the withdrawn libraries are refused, all current ones accepted (req 1 met). 22 of 22 tests, 6 broken versions noticed. Not run: whole installer suite, mksh, full check (req 2 met). One merge conflict with caaf6bfc in the test counts file<br>Must: Withdrawn libraries refused, current ones accepted, tried with real files; Verdict posted with what was not run
 
 </details>
 

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T07:09:53.899597Z", "by": "CIC PC lead", "task": "Shortened install script can leave a lock", "owner": null, "state": "waiting", "note": "Fix pushed 0e2df88b; host tests only", "req": null, "on": "PC review"}

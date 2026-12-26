@@ -20,7 +20,7 @@ As of Dec 25, 8:28 PM. Made by `board.py`; do not edit this page.
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
 - **Compiler question (3.3.5 vs ours)** — waiting on rev-code · session qnx-gcc, then rev-code<br>Both open items closed (1aad316f, PC only). Waiting on independent review, after the stick<br>Must: CPU flags and startup code explained or fixed, and independent review, before switching
 - **Combined branch and the one full check** — working · PC agent combined<br>Partial tests on 78d60f52; one test-name guard being fixed, two app failures being rerun<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
-- **Fix permanent lock after a cut update or removal** — working · PC agent install-lock<br>Install blocker; does not affect the rehearsal stick<br>Must: the three lock cuts named in sim-repeat-01570c8e.md recover, with tests; reviewed by rev-code
+- **Fix permanent lock after a cut update or removal** — working · PC agent install-lock<br>Agent working on work/goal/install-lock; nothing pushed yet<br>Must: the three lock cuts named in sim-repeat-01570c8e.md recover, with tests; reviewed by rev-code
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results

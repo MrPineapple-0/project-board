@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:39 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:40 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -60,7 +60,7 @@ As of Dec 26, 2:39 AM. Made by `board.py`; do not edit this page.
 - **Install-day checklist and car-dependent slots** — done, unchecked · PC agent install-prep<br>INSTALL-DAY.md ff36b3fa (NO-GO); gear slot already in the app; recheck after integration<br>Must: Checklist with restore steps; car-dependent items off with TODO
 - **Review: finding-b 2466e7a7** — done, unchecked · rev-code (Mac)<br>Mergeable with the other three (2672304d)<br>Must: Only our own leftover files can be removed; Recovery works when cut again, broken versions are noticed; Hashes and LOCK_COMMIT checked; Verdict posted with what was not run
 - **Review: signal labels** — done, unchecked · PC reviewer agent<br>Mergeable, no blocker (044fe1ff); two older minor findings<br>Must: Unconfirmed signals never look confirmed
-- **Review: merged version and script fix** — done, unchecked · PC reviewer agent<br>Passed with one test fix, now applied (2bccff5e)<br>Must: Verdict on both; cicread errors explained
+- **Review: merged version and script fix** — done, unchecked · PC reviewer agent<br>Passed; candidate is 9f0872c4<br>Must: Verdict on both; cicread errors explained
 
 </details>
 

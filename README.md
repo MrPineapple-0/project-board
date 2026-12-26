@@ -46,6 +46,7 @@ As of Dec 26, 6:06 PM. Made by `board.py`; do not edit this page.
 - **Recovery guide gaps REC-21 and REC-47 (read-only flash failure, stick pulled)** — to do · CIC PC lead<br>Not proven; installer test and guide text, before freeze
 - **Proposed look-only trial from stick: gauge pages with demo values, 60 s, parked, engine off** — to do · CIC PC lead<br>Needs a small show program, script, review, then your yes. Not started
 - **HUD audit fixes (guidance state, refusals, frame switch, repaint rate)** — to do · CIC PC lead<br>After the HUD drawing work; before any HUD car test
+- **Install proof M1: power cuts, damaged stick files, repeat on the final code** — to do · CIC PC lead<br>Not closed. Partial repeat on 0ea1908c recovered every case it ran; damaged stick files, finding C and most second cuts not run there. Blocker: no frozen version yet<br>Must: Proof: simulator report on the frozen commit covering update, removal and Settings cuts, second cuts and damaged stick files, every skip named. Checked by rev-code (Mac), who records whether M1 is closed
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>59 done or cancelled</summary>

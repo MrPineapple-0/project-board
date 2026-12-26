@@ -146,6 +146,7 @@ As of Dec 26, 9:37 AM. Made by `board.py`; do not edit this page.
 - **Next build: support matrix still describes build 33** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Module page single reads: apply the stricter parked check too?** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: units setting ignored in finding text** — working · DRIVELOG · PC · Lead<br>IN next build. Found by the checker: some findings always show psi and C. PC fix started
+- **Next build: stale planning documents** — working · DRIVELOG · PC · Lead<br>Documents only. PC, started now
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>NOT a gate for the next build: offered, not run. Mac only; when the owner asks

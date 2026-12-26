@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T14:20:54.581470Z", "by": "CIC PC lead", "task": "Integrate lock fix and safety fixes (work/goal/next)", "owner": null, "state": "done", "note": "Reviewed, in v9; host tests only; one full check at the freeze", "req": null, "on": null}

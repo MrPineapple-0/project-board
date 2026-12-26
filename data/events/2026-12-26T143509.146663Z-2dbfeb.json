@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "verify", "at": "2026-12-26T14:35:09.146663Z", "by": "DriveLog PC checker", "task": "Engine and gearbox signal check on the owner's car", "note": "Checker: docs/mac-bench.md on the line records the read-only round (178 answered, 21 refused). The car results themselves cannot be re-checked here; values not confirmed by a second instrument."}

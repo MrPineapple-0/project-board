@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:25 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:26 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -159,7 +159,7 @@ As of Dec 26, 2:25 PM. Made by `board.py`; do not edit this page.
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo
 - **Next build: full journey run** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Scan demo walk fails only sometimes. Testing the PC's fix three times now; then a Mac app screen check. Full run after the final merge
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: parked checks, small PC fixes, log verification and unverified marks (all merged); journey 18 explained; one full PC run and one journey run on the final version. NOT IN: car checks, cable-bench command, friend build. No build or CI run until the owner asks
-- **Mac car report tool: stop, parked check and request limits (CIC review)** — working · DRIVELOG · PC · Lead<br>Review says do not run the report command on the car until fixed. PC worker fixing; then review and Mac build. Car check (engine only) unaffected
+- **Mac car report tool: stop, parked check and request limits (CIC review)** — working · DRIVELOG · PC · Lead<br>Fix pushed (c809d21), affected PC tests pass. Second review and Mac build and rehearsal running. Do not run it on the car yet
 - **Next build: small-window screen problems (bars covering content, overlap, demo date)** — working · DRIVELOG · PC · Lead<br>From the Mac screen check. PC worker fixing; then review and Mac check
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked

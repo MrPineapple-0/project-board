@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:36 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:37 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -137,6 +137,7 @@ As of Dec 26, 9:36 AM. Made by `board.py`; do not edit this page.
 ## Drive Log — F/G resumed; build 34 on the iPhone, not tried on a car
 
 - **Engine fault re-read on Faults page: stricter parked check too?** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless the owner says yes: it has no strict parked check today
+- **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>NOT in next build unless chosen: Demo button on Drive after setup; red for BMW formula; one VIN rule for both share buttons; hex addresses on everyday screens; four names each for two screens. Not yet checked whether since settled
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: stricter parked check (merged 3c65ad6); four small PC fixes and the support matrix (rows starting 'Next build:'); one journey run on the final version. NOT IN: car checks (need the car and the owner), cable-bench command (Mac tool only), friend build (cancelled). No build or CI run until the owner asks
 - **Next build: journal shows negative error values after fuel alerts** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck
 - **Next build: clearer message when a module scan has no road speed** — working · DRIVELOG · PC · Lead<br>IN next build. Fixed on claude/fg-next34 (cff9b4a), PC tests pass; second review running. Not merged; needs a Mac typecheck

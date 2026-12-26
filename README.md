@@ -98,6 +98,7 @@ As of Dec 26, 1:50 AM. Made by `board.py`; do not edit this page.
 - **App audit and enrichment fixes (Fable)** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>All items but B7 on claude/fg-auditfix (7d2772a). Mac typecheck and tool build running; second review and B7 still to come on the PC<br>Must: Each finding checked before it is changed; behaviour or goal changes go to the owner
 - **Fix the valid audit findings** — working · DRIVELOG · PC · Lead<br>B7 being built; second review of the rest running in parallel. Then Apple typecheck and merge
 - **Audit ideas for the owner to choose** — working · DRIVELOG PC worker: B7<br>Owner approved all. Built except the engine upkeep readings (B7), being built now
+- **Audit fixes: second review** — working · DRIVELOG PC reviewer<br>Reviewing the audit branch, plus Python tests
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run

@@ -1,10 +1,9 @@
 # Project board
 
-As of Dec 26, 4:13 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 4:14 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
-- **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>About an hour, parked, engine off. Follow the car visit checklist page. Camera is covered up to 17 minutes. Not an install
 - **Read Application S/W, H/W Version and Parts Number off the radio's own ECU Information screen: ignition on, radio off, hold RADIO+MEDIA+MENU, pick 3**<br>Zero risk, zero tools, already queued - helps settle RAM size (32+16MB vs 64+64MB), which no public source or on-screen/USB/label method can answer (checked; this is the same case-must-open category as flash-chip-ID, already treated as dropped - car-data-wanted.md). The radio stays in the dash, no spare exists, and the owner has already said he cannot pull it himself ('it needs a work around', PLAN-TO-DONE.md item 7) - so opening the case is not an option right now, this is the one real lead left. Parts Number might be searchable to a known hardware spec sheet - not confirmed. Blocks the CarPlay-image design and the paused decoder-speed work either way
 
 ## Yours later, not yet
@@ -234,7 +233,7 @@ As of Dec 26, 4:13 PM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>42 closed items you were asked for</summary>
+<details><summary>43 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Cable test at the car (Park, then in gear)**<br>Done 26 December: P, N, R, D read with cluster confirmed, no warnings
@@ -251,6 +250,7 @@ As of Dec 26, 4:13 PM. Made by `board.py`; do not edit this page.
 - **Decide: accept a narrower V5 rule (exact for clips within the build's reference-picture limit; more stops cleanly, never wrong), or leave V5 open as not met**<br>Owner, Dec 25: 'Keep open, measure'. V5 stays open as not met until the iPhone stream's reference-picture count is measured
 - **Approve moving project folders into cic, jeep, drivelog and shared**<br>Owner meant the chat folders in the Claude sidebar, not disk folders. Nothing was moved
 - **Say yes or no to the new rehearsal stick file in the Mac chat**<br>Owner said 'yes and update board' in the PC lead chat (8b81b5a3)
+- **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>Done 26 December: stick ran (29 of 30 parts); HUD showed speed only
 - **Drive Log: decide the documentation rule and the public BMW data**<br>Documentation rule decided (commit 'Document once per work package'); the BMW data part is its own item now
 - **Drive Log: keep or remove the BMW data on the public feed**<br>Owner: "yes" to 'whether to keep BMW data on the public feed' (relayed by Oversight, Dec 26). Keep; nothing changed
 - **Context compaction needed: this session is at 82% context, owner's rule compacts at 70%. The lead session cannot trigger it itself - needs the owner to do it from the app**<br>Replaced by the clearer item: type /compact in the Jeep lead and Drive Log lead sessions

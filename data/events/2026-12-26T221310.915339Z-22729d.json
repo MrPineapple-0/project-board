@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T22:13:10.915339Z", "by": "CIC PC lead", "task": "Freeze list: stick-v9, tmp-verify, p3-fix, app-signals, fault-list-read", "owner": "PC agent final-candidate", "state": "working", "note": "Owner said start: merging now, partial tests; one full check on the final version. ETA about 1 h for the merge", "req": null, "on": null}

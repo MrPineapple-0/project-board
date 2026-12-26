@@ -124,7 +124,7 @@ As of Dec 25, 11:39 PM. Made by `board.py`; do not edit this page.
 - **Survey 2: reports into coverage per engine family** — done, unchecked · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car
 - **Survey 3: record and replay in the fake car** — done, unchecked · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car
 - **Survey 4: seen-on-a-car shown apart from owner-marked** — done, unchecked · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car
-- **Survey 5: use installed BMW data automatically** — done, unchecked · DRIVELOG · PC · Lead<br>Built, pushed claude/fg-survey5 560695a. Not reviewed yet or merged; iOS not typechecked; 1 known Swift test failure. Not tried on a car
+- **Survey 5: use installed BMW data automatically** — done, unchecked · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
 

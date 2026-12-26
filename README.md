@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:18 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:19 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -134,6 +134,7 @@ As of Dec 26, 9:18 AM. Made by `board.py`; do not edit this page.
 ## Drive Log — F/G resumed; build 34 on the iPhone, not tried on a car
 
 - **Cable-bench temporary-list readings: test first, then decide merge** — working · DRIVELOG · PC · Lead<br>Fixing the four review findings on its branch; fresh review to follow. Unmerged, no car
+- **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: stricter parked check (merged 3c65ad6); four small PC fixes and the support matrix (rows starting 'Next build:'); one journey run on the final version. NOT IN: car checks (need the car and the owner), cable-bench command (Mac tool only), friend build (cancelled). No build or CI run until the owner asks
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run

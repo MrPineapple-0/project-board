@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 5:17 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 5:18 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -22,7 +22,6 @@ As of Dec 26, 5:17 PM. Made by `board.py`; do not edit this page.
 - **Offline replay of today's car captures for testing** — working · CIC PC lead with Drive Log PC lead<br>Recorded gear replies feed host tests; no car use. Drive Log gathering its list
 - **Freeze list: stick-v9, tmp-verify, p3-fix, app-signals, fault-list-read** — working · PC agent final-candidate<br>Owner said start: merging now, partial tests; one full check on the final version. ETA about 1 h for the merge
 - **HUD layout for gear, rpm, boost; speed is the factory readout** — working · PC agent hud-signals<br>Owner said start: gear, rpm, speed, boost; also installer gear support and gear follow-ups. ETA about 1 h for code; car proof later
-- **Gear check by offline replay of recorded captures** — working · PC agent gear-replay<br>Owner said replay. Proves decoding only. ETA about 30 min
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Cannot start: changes pinned code and counts set at freeze. Owner CIC PC lead
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Held for the freeze by Oversight: code changes would move the candidate. ETA with the freeze
@@ -43,7 +42,7 @@ As of Dec 26, 5:17 PM. Made by `board.py`; do not edit this page.
 - **Proposed look-only trial from stick: gauge pages with demo values, 60 s, parked, engine off** — to do · CIC PC lead<br>Needs a small show program, script, review, then your yes. Not started
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>54 done or cancelled</summary>
+<details><summary>55 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -97,6 +96,7 @@ As of Dec 26, 5:17 PM. Made by `board.py`; do not edit this page.
 - **Whole-stick review of version 9 before the car visit** — done, unchecked · PC reviewer agent<br>No must-fix; OK to plug in, parked. Source review only, stick file bytes not inspected (6cf12e0e)
 - **Fix the temporary-file check the car failed** — done, unchecked · PC agent tmp-verify<br>Fix done and reviewed; no blocker. Unit build and car proof come with the freeze and next stick; no date yet
 - **Phase 1: gear, HUD layout and performance page** — done, unchecked · PC agent app-signals<br>fe481ce7 reviewed mergeable, host tests only, not merged
+- **Gear check by offline replay of recorded captures** — done, unchecked · PC agent gear-replay<br>34 replies decoded; P, N, R, D match their labels. Gear stays unconfirmed: does not prove labels, repeatability, gears while moving or the unit's own read
 - **Trial run from RAM or stick, nothing written to flash: research** — done, unchecked · PC agent temp-trial<br>Partly possible: look-only screens from stick and RAM. Menu entry and HUD need flash. The unit copies the stick script to its own disk. docs/lead/TEMP-TRIAL.md
 - **Prepare rehearsal stick version 9** — cancelled · CIC PC lead<br>Duplicate of the PC lead's row 'Rehearsal stick version 9'
 

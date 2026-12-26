@@ -30,7 +30,7 @@ As of Dec 26, 8:23 AM. Made by `board.py`; do not edit this page.
 - **Shortened install script can leave a lock** — waiting on the freeze · PC agent script-guard<br>Fixed and reviewed; in 9f0872c4; host tests only
 - **Same cut-short risk in the standalone framework stick** — waiting on the freeze · PC agent cfw-stick<br>In work/goal/next e5ff2577; host tests only
 - **Same cut-short risk in restore and removal scripts** — waiting on the freeze · PC reviewer agent<br>Reviewed, in work/goal/next 0ea1908c; host tests only<br>Must: Cut copies run nothing; reviewed
-- **Visit 1: run the new rehearsal stick in the car and take HUD photos** — needs you · no owner<br>Stick run waits for version 9 (owner's choice). HUD photos can be taken any time, parked. Not an install
+- **Visit 1: run the new rehearsal stick in the car and take HUD photos** — needs you · owner<br>Stick run waits for version 9 (owner's choice). HUD photos can be taken any time, parked. Not an install
 - **Second read of English fault list** — working · PC agent<br>Started; nothing merged
 - **PC build of stick ZIP matches Mac** — working · PC agent<br>Checking; host only
 - **Fix minor review findings** — working · PC agent<br>Started; needs separate review

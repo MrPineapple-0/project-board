@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 4:11 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 4:12 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -15,7 +15,7 @@ As of Dec 26, 4:11 PM. Made by `board.py`; do not edit this page.
 - **Say yes or no to the probe stick (needed to confirm engine readings)**<br>It sends read requests to the car, held under D38. Asked after visit 1; nothing to do yet
 - **Before any CIC install: have a proper power supply and save a BimmerCode coding backup**<br>BimmerCode restores settings only; it does not revive a CIC that will not start
 
-## CIC Deck — Car visit not done yet. Stick v9 reviewed, OK to plug in parked; cable tools and adapter ready. Install stays NO-GO
+## CIC Deck — Car visit done: gear P N R D read, stick found one install blocker (being fixed). Install stays NO-GO
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Mac stays builder; does not affect the visit
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>Candidate 0ea1908c (+ v9 wait text); the one full check runs on the frozen version<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named

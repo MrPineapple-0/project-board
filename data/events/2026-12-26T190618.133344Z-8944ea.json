@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:06:18.133344Z", "by": "CIC PC checker", "task": "Integrate lock fix and safety fixes (work/goal/next)", "note": "Checked repo records only; no test rerun. PC reviewer (reviews moved from rev-code to PC) checked merged hashes and retry-gate fix; its one test-only must-fix is in 9f0872c4. Full check not run."}

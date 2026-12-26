@@ -169,6 +169,7 @@ As of Dec 26, 4:10 PM. Made by `board.py`; do not edit this page.
 - **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>Waits for the final version. Journey 18 is fixed; head is 624f8ea. Still open: owner choices on verification
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Reviews done. Not in the next build: older behaviour, and the Watch part needs the unit setting sent to it. Start after the next build unless the owner wants it in
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>From today's two-testers stop. Small Mac tool change; not started, not part of the app build
+- **Car check run on the F30 (Dec 26)** — to do · DRIVELOG · MAC · Lead<br>Full quick run completed, engine off: 19 confirmed, 405 unproven, 149 refused (Mac report). An earlier run stopped because two testers connected at once. Tuner channels still unmatched
 
 <details><summary>58 done or cancelled</summary>
 

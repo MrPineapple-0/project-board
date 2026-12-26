@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 10:51 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 11:01 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -107,7 +107,7 @@ As of Dec 25, 10:51 PM. Made by `board.py`; do not edit this page.
 - **F/G 18: review of 11 to 17** — done, unchecked · DRIVELOG · PC · Lead<br>claude/fg-review2 be20f6c. 11, 12, 13, 17 passed; 15 needs one UI test line fixed (sent to Mac lead). No tests rerun; iOS not compiled<br>Must: Verdict per package
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged and pushed; Swift and bench tests, typecheck and a simulated run pass. Report has no VIN per tests. Not run on a car; not reviewed by a second session<br>Must: Tested on the simulated car; report has no VIN
 - **Engine and gearbox signal check on the owner's car** — done, unchecked · ENET read and signal discovery<br>One read-only round done; results in docs/mac-bench.md, merged. Values not checked against a second instrument
-- **Car check screen (parked only, with export)** — done, unchecked · DRIVELOG · PC · Lead<br>Passed second review: claude/fg-carcheck-review 1783085, sent to Mac to merge. Journeys not run, nothing on a car
+- **Car check screen (parked only, with export)** — done, unchecked · DRIVELOG · PC · Lead<br>Merged 6ac232a after second review; typecheck and journeys 22-26 pass on the Mac. Not tried on a car
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
 

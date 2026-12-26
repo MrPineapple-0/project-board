@@ -97,6 +97,7 @@ As of Dec 25, 11:20 PM. Made by `board.py`; do not edit this page.
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
 - **App audit: what else would enrich it (not generic)** — to do · DRIVELOG · MAC · Lead<br>Owner (PC chat): Fable 5.1, extra-high. Implement or fix every valid finding, small too; ask if it changes goal or behaviour. Sent to Mac, unconfirmed
 - **Survey 1-5: second review** — to do · DRIVELOG · PC · Lead<br>After the PC worker finishes claude/fg-survey5
+- **Survey 1-5: merge** — to do · DRIVELOG · MAC · Lead<br>After the second review passes
 
 <details><summary>21 done or cancelled</summary>
 

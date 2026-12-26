@@ -98,7 +98,7 @@ As of Dec 26, 2:38 AM. Made by `board.py`; do not edit this page.
 
 - **Mac merge and full test of everything** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>Car check and survey work merged and pushed (1601245): Swift, typecheck, bench, simulated survey and both rerun journeys pass. Next: audit fixes<br>Must: Journey tests as one run
 - **Build 34 to iPhone and Mac** — working · DRIVELOG · MAC · Lead<br>Audit fixes merged by the PC. Mac is running journeys, then the signed build. Install waits for the PC's final test run. Plug in the iPhone
-- **Final full test before build 34** — working · DRIVELOG PC test worker<br>Full Swift and Python run on 3fbfd06; Mac runs journeys and the tests Windows cannot
+- **Final full test before build 34** — working · DRIVELOG · MAC · Lead<br>PC run on 3fbfd06 passed: Swift 0 failures; Python 4 known failures unrelated to this change. Mac journeys and remaining tests running
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run

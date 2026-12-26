@@ -9,6 +9,7 @@ As of Dec 25, 9:52 PM. Made by `board.py`; do not edit this page.
 - **Drive Log: keep or remove the BMW data on the public feed**<br>From the method review
 - **How to handle loader's chk2.s (blank-backup fix) independent-verification writeup: a permission classifier has twice blocked it (escalating severity, 'Deception' then 'Undermining Oversight'), even though loader says it is a plain pass/fail code review with no issue. Loader refused to retry, reword or route around it and is holding in its own session for your direction**
 - **Type /compact in the Jeep lead and Drive Log lead sessions**<br>Both are past your 70% rule and cannot do it themselves. Nothing is lost; notes are saved
+- **Jeep: is published evidence enough on whether iPhone video refers back to older pictures?**<br>If it does, the new decoder stops the screen. Suggested: first have the Jeep lead check whether your Mac and iPhone can record the real video
 
 ## Yours later, not yet
 

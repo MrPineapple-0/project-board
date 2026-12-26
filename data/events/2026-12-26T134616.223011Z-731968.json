@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T13:46:16.223011Z", "by": "JEEP review", "task": "Review: way out of update mode after a refused stick", "owner": "JEEP review", "state": "working", "note": "Task D. Tracing the exit path, emulator and code only", "req": ["Show the exit path, or show there is none"], "on": null}

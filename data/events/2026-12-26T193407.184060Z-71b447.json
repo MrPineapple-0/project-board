@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T19:34:07.184060Z", "by": "DRIVELOG · PC · Lead", "task": "Mac car report tool: stop, parked check and request limits (CIC review)", "owner": null, "state": "done", "note": "Merged a2eb2c7 after second review and Mac build and rehearsal (their report). Not run on a car; running it needs the owner's word.", "req": null, "on": null}

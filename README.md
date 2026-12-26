@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 11:22 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 11:32 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -86,7 +86,6 @@ As of Dec 25, 11:22 PM. Made by `board.py`; do not edit this page.
 
 - **Build 34 to iPhone and Mac** — waiting on DRIVELOG · PC · Lead · DRIVELOG · MAC · Lead<br>On hold for the five survey items (PC lead: owner's words). Audit fixes may also be included. Needs the owner's yes to build
 - **Mac merge and full test of everything** — working · DRIVELOG · MAC · Lead<br>Full run: one Swift guard test failed; fix not pushed yet, its test is running. Journeys running: 16 passed, none failed so far<br>Must: Journey tests as one run
-- **Survey 1: quick run by default, full run on request** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Survey 2: reports into coverage per engine family** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Survey 3: record and replay in the fake car** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
 - **Survey 4: seen-on-a-car shown apart from owner-marked** — working · DRIVELOG · PC · Lead<br>PC worker building on claude/fg-survey5. No car run
@@ -102,7 +101,7 @@ As of Dec 25, 11:22 PM. Made by `board.py`; do not edit this page.
 - **Fix the valid audit findings** — to do · DRIVELOG · PC · Lead<br>Owner: every valid one, small too; ask if it changes goal or behaviour. Split with Mac after the audit
 - **Final full test before build 34** — to do · DRIVELOG · MAC · Lead<br>One full run on the final version, after survey merge and audit fixes. Build 34 needs the owner's yes
 
-<details><summary>21 done or cancelled</summary>
+<details><summary>22 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done, unchecked · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car
 - **F/G 2: engine matching** — done, unchecked · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car
@@ -123,6 +122,7 @@ As of Dec 25, 11:22 PM. Made by `board.py`; do not edit this page.
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged and pushed; Swift and bench tests, typecheck and a simulated run pass. Report has no VIN per tests. Not run on a car; not reviewed by a second session<br>Must: Tested on the simulated car; report has no VIN
 - **Engine and gearbox signal check on the owner's car** — done, unchecked · ENET read and signal discovery<br>One read-only round done; results in docs/mac-bench.md, merged. Values not checked against a second instrument
 - **Car check screen (parked only, with export)** — done, unchecked · DRIVELOG · PC · Lead<br>Merged 6ac232a after second review; typecheck and journeys 22-26 pass on the Mac. Not tried on a car
+- **Survey 1: quick run by default, full run on request** — done, unchecked · DRIVELOG · PC · Lead<br>Built, pushed claude/fg-survey5 560695a. Not reviewed yet or merged; iOS not typechecked; 1 known Swift test failure. Not tried on a car
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
 

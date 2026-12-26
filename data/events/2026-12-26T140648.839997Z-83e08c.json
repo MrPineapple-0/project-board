@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T14:06:48.839997Z", "by": "Jeep lead", "task": "Audit L: build.py:24 swallows assert failures, exits 0", "owner": "Update-map", "state": "done", "note": "Done, commit 8ecbd54. build.py now fails (nonzero exit) when a check fails instead of printing and continuing; output hashes pinned; test_build.py 5/5.", "req": null, "on": null}

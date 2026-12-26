@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 12:36 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 12:38 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -9,6 +9,7 @@ As of Dec 26, 12:36 AM. Made by `board.py`; do not edit this page.
 - **Drive Log: keep or remove the BMW data on the public feed**<br>From the method review
 - **How to handle loader's chk2.s (blank-backup fix) independent-verification writeup: a permission classifier has twice blocked it (escalating severity, 'Deception' then 'Undermining Oversight'), even though loader says it is a plain pass/fail code review with no issue. Loader refused to retry, reword or route around it and is holding in its own session for your direction**
 - **Type /compact in the Jeep lead and Drive Log lead sessions**<br>Both are past your 70% rule and cannot do it themselves. Nothing is lost; notes are saved
+- **Jeep USB box: auto mode blocked the lead from passing on its decision. If you want the Mac CarPlay test prepared, type this in the USB box session: Take the Mac route with cars, preparation only**
 
 ## Yours later, not yet
 

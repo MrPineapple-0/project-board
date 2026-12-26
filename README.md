@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 1:09 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 1:10 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -9,7 +9,6 @@ As of Dec 26, 1:09 AM. Made by `board.py`; do not edit this page.
 - **Drive Log: keep or remove the BMW data on the public feed**<br>From the method review
 - **Type /compact in the Jeep lead and Drive Log lead sessions**<br>Both are past your 70% rule and cannot do it themselves. Nothing is lost; notes are saved
 - **Jeep loader fix: (a) keep stock loader, fix stays shelved and unflashed (review advises this) or (b) allow an exception to flash it, with an untested write that could brick the radio**
-- **Drive Log: may the Mac build 34 after merge and tests? It is holding and asking you; answer in the Drive Log Mac chat (local build, no CI)**
 
 ## Yours later, not yet
 
@@ -139,7 +138,7 @@ As of Dec 26, 1:09 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>22 closed items you were asked for</summary>
+<details><summary>23 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -163,5 +162,6 @@ As of Dec 26, 1:09 AM. Made by `board.py`; do not edit this page.
 - **Jeep USB box: auto mode blocked the lead from passing on its decision. If you want the Mac CarPlay test prepared, type this in the USB box session: Take the Mac route with cars, preparation only**<br>Owner told box and lead
 - **Jeep Mac test: say what mfi-local-auth and mfi_local_dist in iCloud Claude File Transfer are and whether they should stay (nothing has read or used them); also OK the cargo build on the Mac**<br>Owner: files are the GitHub repo mocks, ignore; cargo build yes
 - **Jeep Mac test: in a Mac session, type: Run iCloud Claude File Transfer/jeep-carplay-mac-test/MAC-STEPS.md, I OK cargo build**<br>Sent to JEEP MAC Support; it may ask for your yes in its chat
+- **Drive Log: may the Mac build 34 after merge and tests? It is holding and asking you; answer in the Drive Log Mac chat (local build, no CI)**<br>Owner: yes if all pending work is done then yes build 34
 
 </details>

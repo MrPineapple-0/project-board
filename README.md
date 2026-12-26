@@ -28,6 +28,7 @@ As of Dec 25, 11:19 PM. Made by `board.py`; do not edit this page.
 - **Simulator power-cut repeat on lock fix 47d51057** — working · PC agent sim-repeat<br>Must: A1-A3 and both Settings locks recover
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
+- **Leftover old profile files after a cut update** — to do · CIC PC lead<br>Finding B: undecided; decide before the freeze
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>17 done or cancelled</summary>

@@ -120,7 +120,7 @@ def publish(msg):
     commit(msg, "data/events")
     for _ in range(5):
         pull()
-        render_md(ROOT / "README.md"); commit("board view", "README.md")
+        render_md(ROOT / "README.md"); render(ROOT / "index.html"); commit("board view", "README.md", "index.html")
         r = git("push", "--quiet")
         if not r.returncode: return
     print("WARNING: saved here but NOT on GitHub yet. Run: python board.py sync", r.stderr.strip()[:300], file=sys.stderr)

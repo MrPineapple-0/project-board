@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 10:47 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 10:48 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -23,7 +23,7 @@ As of Dec 25, 10:47 PM. Made by `board.py`; do not edit this page.
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
 - **Fix permanent lock after a cut update or removal** — waiting on rev-code · PC agent install-lock<br>47d51057: lock fix kept, Settings-update locks fixed, damaged-app change dropped; partial tests only<br>Must: the three lock cuts named in sim-repeat-01570c8e.md recover, with tests; reviewed by rev-code
 - **Review: install-lock 47d51057** — working · rev-code (Mac)<br>Read, no fault found so far. Own checks good; the branch's own lock tests, broken versions and whole-stick test still running, one at a time<br>Must: Cut-short Settings locks recover; locks of another run are refused; A finished install is only taken back when no old version is lost; Script hashes and LOCK_COMMIT checked; Verdict posted with what was not run
-- **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date
+- **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 

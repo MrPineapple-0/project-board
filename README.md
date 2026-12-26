@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 5:10 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 5:11 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -36,6 +36,7 @@ As of Dec 26, 5:10 PM. Made by `board.py`; do not edit this page.
 - **Freeze list: stick-v9, tmp-verify, p3-fix, app-signals, fault-list-read** — to do · CIC PC lead<br>Listed in the plan; merged at freeze after the second car pass
 - **HUD layout for gear, rpm, boost; speed is the factory readout** — to do · CIC PC lead<br>Existing full layout already shows gear, rpm, boost; stays blank until gear is confirmed
 - **Boost: wire the manifold reading** — to do · CIC PC lead<br>Not wired; needs a drive under load to prove; boost stays off until then
+- **Gear follow-ups: timeout shows dashes, late reply could count as current** — to do · CIC PC lead<br>Review findings; fix with the installer and car-data support before freeze
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>52 done or cancelled</summary>

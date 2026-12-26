@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 8:36 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:38 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -118,14 +118,13 @@ As of Dec 26, 8:36 AM. Made by `board.py`; do not edit this page.
 ## Drive Log — F/G resumed; build 34 not made
 
 - **Stricter parked check: Car > Modules and module sweep** — waiting on DRIVELOG · PC · Lead · DRIVELOG · PC · Lead<br>On claude/fg-parked 77f76ee: PC affected tests pass; typechecks on the Mac (their report). Merge after build 34 is installed. Not tried on a car
-- **Build 34 to iPhone and Mac** — working · DRIVELOG · MAC · Lead<br>Journey fix merged at 0713dd2. Mac to build 34 and install. Not installed yet
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
 - **Cable-bench temporary-list readings: test first, then decide merge** — to do · DRIVELOG · PC · Lead<br>Unmerged. Not in today's 11:00 visit unless the owner says so. Order: new review; rehearsal with no car; read-only check run first (may make this unnecessary); then only with the owner's yes: parked, engine off, ignition on, hand on the plug, one round, about 31 requests. Stop on any warning light, sound, power cut, odd reply or refused clear; then ignition off and on. Runs from its own branch
 
-<details><summary>36 done or cancelled</summary>
+<details><summary>37 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -145,6 +144,7 @@ As of Dec 26, 8:36 AM. Made by `board.py`; do not edit this page.
 - **F/G 18: review of 11 to 17** — done, unchecked · DRIVELOG · PC · Lead<br>claude/fg-review2 be20f6c. 11, 12, 13, 17 passed; 15 needs one UI test line fixed (sent to Mac lead). No tests rerun; iOS not compiled<br>Must: Verdict per package
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged and pushed; Swift and bench tests, typecheck and a simulated run pass. Report has no VIN per tests. Not run on a car; not reviewed by a second session<br>Must: Tested on the simulated car; report has no VIN
 - **Mac merge and full test of everything** — done, unchecked · DRIVELOG · MAC · Lead<br>Audit work merged at 3fbfd06. Full-test state is on the Final full test row<br>Must: Journey tests as one run
+- **Build 34 to iPhone and Mac** — done, unchecked · DRIVELOG · MAC · Lead<br>Installed on the iPhone and built on the Mac from the merged head. Not opened or checked yet; not tried on a car
 - **Engine and gearbox signal check on the owner's car** — done, unchecked · ENET read and signal discovery<br>One read-only round done; results in docs/mac-bench.md, merged. Values not checked against a second instrument
 - **Car check screen (parked only, with export)** — done, unchecked · DRIVELOG · PC · Lead<br>Merged 6ac232a after second review; typecheck and journeys 22-26 pass on the Mac. Not tried on a car
 - **Survey 1: quick run by default, full run on request** — done, unchecked · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:06:37.977349Z", "by": "CIC PC checker", "task": "Review: signal labels", "note": "Checked repo records only; no test rerun. PC reviewer verdict on e74dbfeb: mergeable, star and trusted checks catch removal. Two older minor findings (HUD qualifier, collector test) noted there."}

@@ -27,6 +27,7 @@ As of Dec 26, 2:10 PM. Made by `board.py`; do not edit this page.
 - **Refresh outdated visit and plan documents** — working · CIC PC lead<br>Wait-time text, cable session and finish plan
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Test-count floors, runbook line, message wording, boost note; waits for freeze
+- **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Two missing tests, two intermittent tests, shell test path, camera guard; waits for freeze
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>44 done or cancelled</summary>

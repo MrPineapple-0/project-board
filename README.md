@@ -138,6 +138,7 @@ As of Dec 26, 9:20 AM. Made by `board.py`; do not edit this page.
 - **Next build: journal shows negative error values after fuel alerts** — working · DRIVELOG · PC · Lead<br>IN next build. PC fix, started now. Fuel rail and fuel trim alert recovery
 - **Next build: clearer message when a module scan has no road speed** — working · DRIVELOG · PC · Lead<br>IN next build. PC fix, started now. Today the scan just ends after 0 modules
 - **Next build: cable preview failure can replace an earlier drive failure card** — working · DRIVELOG · PC · Lead<br>IN next build. PC fix, started now. Readers other than the cable
+- **Next build: service values read cancels when scrolled away** — working · DRIVELOG · PC · Lead<br>IN next build if confirmed. PC check and fix, started now
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run

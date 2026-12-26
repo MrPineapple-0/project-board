@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:06:31.228409Z", "by": "CIC PC checker", "task": "Shortened install script can leave a lock", "note": "Checked repo records only; no test rerun. PC review verdict on 0e2df88b and e5ff2577; both in v9 build. Host only; full check not run."}

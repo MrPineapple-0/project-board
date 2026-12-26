@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:05:12.558894Z", "by": "CIC PC checker", "task": "Review: install-lock 47d51057", "note": "Checked repo records only; no test rerun. rev-code verdict and evidence cover all four points; listed test counts add to 135. Full check, write sweeps, simulator not run by the reviewer."}

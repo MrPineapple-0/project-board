@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:00 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:01 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -21,7 +21,6 @@ As of Dec 26, 6:00 PM. Made by `board.py`; do not edit this page.
 - **Gear reading** — working · CIC PC lead<br>Candidate found for P, R, N, D; second pass and the car route still needed<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final
 - **Offline replay of today's car captures for testing** — working · CIC PC lead with Drive Log PC lead<br>Recorded gear replies feed host tests; no car use. Drive Log gathering its list
 - **Freeze list: stick-v9, tmp-verify, p3-fix, app-signals, fault-list-read** — working · PC agent final-candidate<br>Owner said start: merging now, partial tests; one full check on the final version. ETA about 1 h for the merge
-- **HUD closer to your mocks: build and PC render beside the mock** — working · PC agent hud-mock<br>Built and rendered (32f91002); under review. Cannot match: labels, font and position, dim steps, colour choice
 - **Build the temporary stick trial with live rpm and coolant (build and PC tests only)** — working · PC agent temp-trial-build<br>Live values required. Running it needs your yes. No stick or car. ETA about 1.5 h, then review
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Cannot start: changes pinned code and counts set at freeze. Owner CIC PC lead
@@ -44,7 +43,7 @@ As of Dec 26, 6:00 PM. Made by `board.py`; do not edit this page.
 - **HUD audit fixes (guidance state, refusals, frame switch, repaint rate)** — to do · CIC PC lead<br>After the HUD drawing work; before any HUD car test
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>58 done or cancelled</summary>
+<details><summary>59 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -101,6 +100,7 @@ As of Dec 26, 6:00 PM. Made by `board.py`; do not edit this page.
 - **HUD layout for gear, rpm, boost; speed is the factory readout** — done, unchecked · PC agent hud-signals<br>b85dfa0a reviewed mergeable, partial tests, being merged. HUD draws nothing until gear is confirmed; not on the car yet
 - **Gear check by offline replay of recorded captures** — done, unchecked · PC agent gear-replay<br>34 replies decoded; P, N, R, D match their labels. Gear stays unconfirmed: does not prove labels, repeatability, gears while moving or the unit's own read
 - **Trial run from RAM or stick, nothing written to flash: research** — done, unchecked · PC agent temp-trial<br>Partly possible: look-only screens from stick and RAM. Menu entry and HUD need flash. The unit copies the stick script to its own disk. docs/lead/TEMP-TRIAL.md
+- **HUD closer to your mocks: build and PC render beside the mock** — done, unchecked · PC agent hud-mock<br>32f91002 reviewed mergeable, PC tests only, being merged. Never run on the unit
 - **Temporary trial with live values, and HUD without a permanent install if possible** — done, unchecked · PC agent temp-trial-2<br>Live rpm and coolant possible by design, needs your yes to lift the read-request hold and a review. HUD: no working no-install route found. docs/lead/TEMP-TRIAL.md
 - **Audit HUD code and method against the reference projects** — done, unchecked · PC agent hud-audit<br>Method follows upstream; 7 differences, top: we may clear BMW's arrow when guidance state is unknown; refused HUD messages look sent. verification/HUD-AUDIT-20261226.md
 - **Prepare rehearsal stick version 9** — cancelled · CIC PC lead<br>Duplicate of the PC lead's row 'Rehearsal stick version 9'

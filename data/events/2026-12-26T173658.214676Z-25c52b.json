@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T17:36:58.214676Z", "by": "JEEP review", "task": "Boot blank-backup fix", "owner": null, "state": "working", "note": "Version 10 in review since 12:28. The gap found in version 9 is closed in the emulator. Now testing a power cut combined with a defective backup, plus all earlier checks. Verdict ETA 13:25.", "req": null, "on": null}

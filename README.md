@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:11 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:12 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -204,7 +204,7 @@ As of Dec 26, 6:11 PM. Made by `board.py`; do not edit this page.
 - **Next build: small-window screen problems (bars covering content, overlap, demo date)** — working · DRIVELOG · MAC · Lead<br>Car cable is out. Journeys and Mac screen check follow the current typechecks<br>Must: Journeys 10/17/18 pass and the 288x545 window shows no covered content; Mac lead. ETA: today
 - **Next build: add the signals confirmed on the car (gauges, logs, tuner preset)** — working · DRIVELOG · PC · Lead<br>Reviewed and fixed (328a830). Mac typecheck asked. On the phone it applies after a Car check run in the app<br>Must: Tests and typecheck pass on the combined commit, then merged; Mac and PC leads. ETA: today
 - **Next build: show the relative pedal (0 at rest) instead of the raw pedal reading** — working · DRIVELOG · PC · Lead<br>Written and reviewed (38368b7): calculated 0-at-rest value. Mac typecheck asked<br>Must: Tests and typecheck pass and the phone shows 0 with foot off; owner check. ETA: merge today
-- **Next build: fixes from today's drive (slow boost sampling, raw names, fuel rail warnings)** — working · DRIVELOG · PC · Lead<br>Reviewed; all next-build work combined (bac2890). Mac typecheck asked, then merge
+- **Next build: fixes from today's drive (slow boost sampling, raw names, fuel rail warnings)** — working · DRIVELOG · PC · Lead<br>Reviewed; all next-build work combined (bac2890). Mac typecheck asked, then merge<br>Must: Next drive log samples boost about once a second and names no raw codes; PC lead. ETA: merge today
 - **One current next-build list (in, out or already fixed), with stale docs corrected** — working · DRIVELOG · PC · Lead<br>Written (712ac9a); merges with the other next-build work. Items marked OUT need the owner's decision
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Other screens with fixed units (tuner log report, run comparison, Watch boost)** — to do · DRIVELOG · PC · Lead<br>Reviews done. Not in the next build: older behaviour, and the Watch part needs the unit setting sent to it. Start after the next build unless the owner wants it in

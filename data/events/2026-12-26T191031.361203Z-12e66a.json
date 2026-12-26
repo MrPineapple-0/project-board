@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T19:10:31.361203Z", "by": "CIC PC lead", "task": "Missing tests, intermittent tests, camera return limit", "owner": "CIC PC lead", "state": "todo", "note": "Two missing tests, two intermittent tests, shell test path, camera guard; waits for freeze", "req": null, "on": null}

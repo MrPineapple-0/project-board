@@ -22,7 +22,7 @@ As of Dec 26, 2:13 PM. Made by `board.py`; do not edit this page.
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>Candidate 0ea1908c (+ v9 wait text); the one full check runs on the frozen version<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos** — needs you · owner<br>Version 9 is written and ejected, not run. Visit not done yet, no new time. DONE can take up to 55 min
-- **Car capture list for CIC and Drive Log** — needs you · Owner at car; CIC Mac support runs<br>READY. Before leaving: plug the Ethernet adapter into the Mac so it can be checked. Not all signals can be confirmed parked
+- **Car capture list for CIC and Drive Log** — needs you · Owner at car; CIC Mac support runs<br>Updated after review: no car report; quick check engine computer only. Adapter not yet seen by the Mac
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Test-count floors, runbook line, message wording, boost note; waits for freeze
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Two missing tests, two intermittent tests, shell test path, camera guard; waits for freeze

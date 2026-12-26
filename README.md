@@ -144,6 +144,7 @@ As of Dec 26, 9:20 AM. Made by `board.py`; do not edit this page.
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
+- **Next build: journey tests as one run on the final version** — to do · DRIVELOG · MAC · Lead<br>IN next build. Mac only; after the PC fixes merge. Only failed journeys were rerun for build 34, and journey 10 has a known gap
 
 <details><summary>38 done or cancelled</summary>
 

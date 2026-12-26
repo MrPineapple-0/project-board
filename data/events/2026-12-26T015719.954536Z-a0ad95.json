@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T01:57:19.954536Z", "by": "DRIVELOG · PC · Lead", "task": "F/G 11: show module reads in the app", "owner": null, "state": "done", "note": "claude/fg-wire-modules 0419628. Simulated car only. App code not typechecked, not reviewed.", "req": null, "on": null}

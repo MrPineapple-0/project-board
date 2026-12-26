@@ -230,6 +230,7 @@ As of Dec 26, 6:43 PM. Made by `board.py`; do not edit this page.
 - **Enable every signal the car capture confirmed (check none is left out)** — working · DRIVELOG · PC · Lead<br>Mostly merged bbf2755 (confirmed reads selectable after a Car check). Still to audit against the Dec 26 full run. ETA 23:00<br>Must: Each confirmed request is listed as selectable and recorded, or with the reason it is not; checked against the survey results by a second reviewer
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
+- **From the car logs: list further signals that could be added, with proof per item** — to do · DRIVELOG · PC · Lead<br>Answered but undecoded reads from the Dec 26 runs. A list only; nothing added without proof and the owner's yes. ETA Dec 27<br>Must: A list with, per item, the request, what was seen to change, and what proof is still needed; checked by PC lead
 
 <details><summary>63 done or cancelled</summary>
 

@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T23:28:46.274038Z", "by": "Jeep lead", "task": "M9: review of the assembled no-dongle session layer", "owner": "Review (after M8)", "state": "todo", "note": "Not started", "req": ["Independent review of the assembled session layer, before any real-phone or real-hardware step is even proposed"], "on": null}

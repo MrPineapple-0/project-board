@@ -30,6 +30,7 @@ As of Dec 26, 8:23 AM. Made by `board.py`; do not edit this page.
 - **Shortened install script can leave a lock** — waiting on the freeze · PC agent script-guard<br>Fixed and reviewed; in 9f0872c4; host tests only
 - **Same cut-short risk in the standalone framework stick** — waiting on the freeze · PC agent cfw-stick<br>In work/goal/next e5ff2577; host tests only
 - **Same cut-short risk in restore and removal scripts** — waiting on the freeze · PC reviewer agent<br>Reviewed, in work/goal/next 0ea1908c; host tests only<br>Must: Cut copies run nothing; reviewed
+- **Prepare rehearsal stick version 9** — waiting on CIC PC lead · CIC PC lead<br>Owner chose v9 before the stick run. PC lead names the commit, resets time limits, reviews; Mac builds the ZIP. Writing the stick needs a new yes
 - **Second read of English fault list** — working · PC agent<br>Started; nothing merged
 - **PC build of stick ZIP matches Mac** — working · PC agent<br>Checking; host only
 - **Fix minor review findings** — working · PC agent<br>Started; needs separate review

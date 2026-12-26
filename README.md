@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 4:34 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 4:35 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -30,6 +30,7 @@ As of Dec 26, 4:34 PM. Made by `board.py`; do not edit this page.
 - **Phase 1: probe stick so the unit reads rpm, coolant, gear itself** — to do · CIC PC lead<br>Mac build step; running it needs your yes
 - **Phase 2: parked visit, second gear pass and probe** — to do · CIC Mac support<br>After phase 1; you do the visit
 - **Phase 3: car pack, freeze, checks, install files** — to do · CIC PC lead<br>After phase 2
+- **Phase 4: install visit** — to do · CIC PC lead<br>Backup, rehearsal, install, factory checks; your yes per file
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>50 done or cancelled</summary>

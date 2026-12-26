@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T06:10:09.747240Z", "by": "DRIVELOG · PC · Lead", "task": "Build 34 to iPhone and Mac", "owner": null, "state": "waiting", "note": "Oversight relays owner: 'yes if all pending work is done then yes build 34'. Mac lead builds locally after that.", "req": null, "on": "audit fixes, review, merge and final full test"}

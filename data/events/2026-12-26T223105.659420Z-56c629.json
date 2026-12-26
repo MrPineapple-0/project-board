@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T22:31:05.659420Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: show the relative pedal (0 at rest) instead of the raw pedal reading", "owner": null, "state": "working", "note": "Written and reviewed (38368b7): calculated 0-at-rest value. Mac typecheck asked.", "req": null, "on": null}

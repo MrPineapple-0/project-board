@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 8:44 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:45 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -90,6 +90,7 @@ As of Dec 26, 8:44 AM. Made by `board.py`; do not edit this page.
 - **Audit E: emulator fail/cut flash ops, real Boot Info layout, 32+16MB RAM case** — working · Loader<br>Then state plainly what an end-to-end install test still cannot show, even with all of this
 - **Audit C: pre-check source into version control, pinned hashes** — working · Jeep lead<br>Starting
 - **Audit F: shrink gate to one page, history to logs, strike superseded claims, in-car rules** — working · Jeep lead<br>Starting
+- **Audit G: no complete CarPlay image exists - owner and first step** — working · Jeep lead<br>Starting
 
 <details><summary>25 done or cancelled</summary>
 

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 5:04 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 5:08 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -32,6 +32,7 @@ As of Dec 26, 5:04 PM. Made by `board.py`; do not edit this page.
 - **Phase 4: install visit** — to do · CIC PC lead<br>Backup, rehearsal, install, factory checks; your yes per file
 - **Phase 5: HUD test and drive checks of speed, boost, gear** — to do · CIC PC lead<br>After install; features switch on only after this
 - **Installer and car-data support for the gear selector, and review follow-ups** — to do · CIC PC lead<br>Needed before any install package shows gear; next PC task
+- **Fallback if the CIC will not start: prove the ISTA route or find repair or replacement** — to do · CIC PC lead<br>Required before install. PC research, not started; no date. Proof on this unit is not possible without a failure
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>52 done or cancelled</summary>

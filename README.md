@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 8:38 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:39 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -143,7 +143,7 @@ As of Dec 26, 8:38 AM. Made by `board.py`; do not edit this page.
 - **F/G 17: full test plan and Windows test failures** — done, unchecked · PC worker C<br>claude/fg-finaltest e958a15. Test plan written; the 5 Windows failures handled (4 test fixes, 1 stand-in). New journey tests never compiled or run. Not reviewed. Survey tool sends about 800 requests: do not run on the car without the owner's yes<br>Must: One full run on the final version
 - **F/G 18: review of 11 to 17** — done, unchecked · DRIVELOG · PC · Lead<br>claude/fg-review2 be20f6c. 11, 12, 13, 17 passed; 15 needs one UI test line fixed (sent to Mac lead). No tests rerun; iOS not compiled<br>Must: Verdict per package
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged and pushed; Swift and bench tests, typecheck and a simulated run pass. Report has no VIN per tests. Not run on a car; not reviewed by a second session<br>Must: Tested on the simulated car; report has no VIN
-- **Mac merge and full test of everything** — done, unchecked · DRIVELOG · MAC · Lead<br>Audit work merged at 3fbfd06. Full-test state is on the Final full test row<br>Must: Journey tests as one run
+- **Mac merge and full test of everything** — done, unchecked · DRIVELOG · MAC · Lead<br>Build 34 merged, tested and installed. Journeys that failed were rerun after the fix; the rest were not rerun on the final head<br>Must: Journey tests as one run
 - **Build 34 to iPhone and Mac** — done, unchecked · DRIVELOG · MAC · Lead<br>Installed on the iPhone and built on the Mac from the merged head. Not opened or checked yet; not tried on a car
 - **Engine and gearbox signal check on the owner's car** — done, unchecked · ENET read and signal discovery<br>One read-only round done; results in docs/mac-bench.md, merged. Values not checked against a second instrument
 - **Car check screen (parked only, with export)** — done, unchecked · DRIVELOG · PC · Lead<br>Merged 6ac232a after second review; typecheck and journeys 22-26 pass on the Mac. Not tried on a car

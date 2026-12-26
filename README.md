@@ -20,7 +20,6 @@ As of Dec 26, 9:20 AM. Made by `board.py`; do not edit this page.
 - **Gear reading** — needs you · CIC PC lead<br>Needs your cable test first<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>rev-code: fc6185d8 mergeable once the one full check passes on the final version; not a yes for install, stick or car<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
-- **Integrate lock fix and safety fixes (work/goal/next)** — waiting on the freeze · PC agent integrate<br>9f0872c4: reviewed, all fixes in; full check and simulator repeat not run<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
 - **Shortened install script can leave a lock** — waiting on the freeze · PC agent script-guard<br>Fixed and reviewed; in 9f0872c4; host tests only
 - **Same cut-short risk in the standalone framework stick** — waiting on the freeze · PC agent cfw-stick<br>In work/goal/next e5ff2577; host tests only
 - **Same cut-short risk in restore and removal scripts** — waiting on the freeze · PC reviewer agent<br>Reviewed, in work/goal/next 0ea1908c; host tests only<br>Must: Cut copies run nothing; reviewed
@@ -29,7 +28,7 @@ As of Dec 26, 9:20 AM. Made by `board.py`; do not edit this page.
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>38 done or cancelled</summary>
+<details><summary>39 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done, unchecked · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -59,6 +58,7 @@ As of Dec 26, 9:20 AM. Made by `board.py`; do not edit this page.
 - **CIC disk file system check for pre-install fixes** — done, unchecked · CIC Mac support<br>QNX6 on all five disk mounts; chkqnx6fs and chkfsys are in the flash copy. Not verified on the running system or whether a read-only check exists. Posted e2f20334
 - **Damaged stick files and old app on new CFW** — done, unchecked · PC agent stick-damage<br>0245e24c, host only: pinned files refused; script truncation gap found; CIC load not shown<br>Must: Real check refuses damaged files; old app behaviour known or stated unknown
 - **Install-day checklist and car-dependent slots** — done, unchecked · PC agent install-prep<br>INSTALL-DAY.md ff36b3fa (NO-GO); gear slot already in the app; recheck after integration<br>Must: Checklist with restore steps; car-dependent items off with TODO
+- **Integrate lock fix and safety fixes (work/goal/next)** — done, unchecked · PC agent integrate<br>Reviewed, in v9; host tests only; one full check at the freeze<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
 - **Review: finding-b 2466e7a7** — done, unchecked · rev-code (Mac)<br>Mergeable with the other three (2672304d)<br>Must: Only our own leftover files can be removed; Recovery works when cut again, broken versions are noticed; Hashes and LOCK_COMMIT checked; Verdict posted with what was not run
 - **Review: signal labels** — done, unchecked · PC reviewer agent<br>Mergeable, no blocker (044fe1ff); two older minor findings<br>Must: Unconfirmed signals never look confirmed
 - **Review: merged version and script fix** — done, unchecked · PC reviewer agent<br>Passed; candidate is 9f0872c4<br>Must: Verdict on both; cicread errors explained

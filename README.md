@@ -28,6 +28,7 @@ As of Dec 26, 2:10 PM. Made by `board.py`; do not edit this page.
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Test-count floors, runbook line, message wording, boost note; waits for freeze
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Two missing tests, two intermittent tests, shell test path, camera guard; waits for freeze
+- **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Waits for freeze; Mac build step
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
 <details><summary>44 done or cancelled</summary>

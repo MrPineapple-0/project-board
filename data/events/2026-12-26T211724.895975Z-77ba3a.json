@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T21:17:24.895975Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: add the signals confirmed on the car (gauges, logs, tuner preset)", "owner": "DRIVELOG · PC · Lead", "state": "working", "note": "Owner asked (via Mac lead). PC worker on claude/fg-carsignals; then second review and Mac typecheck.", "req": null, "on": null}

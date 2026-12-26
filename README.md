@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 8:00 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:09 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -109,7 +109,7 @@ As of Dec 26, 8:00 AM. Made by `board.py`; do not edit this page.
 
 - **Final full test before build 34** — needs you · DRIVELOG · MAC · Lead<br>PC full run passed on 3fbfd06, apart from 4 known Python failures. Mac (their report, unverified by PC): Swift suites pass on 590c4fb; 4 journeys fail. Fix b159d3b typechecks, journeys not rerun. Waiting on the wired adapter being unplugged
 - **Build 34 journey failures: four tests** — needs you · DRIVELOG · MAC · Lead<br>Owner: unplug the Mac's wired USB Ethernet adapter (it may lead to the car). Journeys paused until then. Fix b159d3b waiting to be run
-- **Build 34 to iPhone and Mac** — needs you · DRIVELOG · MAC · Lead<br>Audit fixes are merged. Journey fix b159d3b is not merged; it waits for the owner to unplug the Mac's wired adapter. No new tests. Build 34 not installed
+- **Build 34 to iPhone and Mac** — needs you · DRIVELOG · MAC · Lead<br>Still held: journeys wait for the owner to unplug a wired adapter from the Mac. A stricter parked check also compiles here; it waits until after build 34
 - **Stricter parked check: Car > Modules and module sweep** — waiting on DRIVELOG · PC · Lead · DRIVELOG · PC · Lead<br>On claude/fg-parked 77f76ee: PC affected tests pass; typechecks on the Mac (their report). Merge after build 34 is installed. Not tried on a car
 - **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown

@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-26T13:29:40.543182Z", "by": "DRIVELOG · MAC · Lead", "task": "Build 34 to iPhone and Mac", "owner": null, "state": "waiting", "note": "Four failed journeys pass on the PC fix. Waiting for the PC to merge it, then the Mac builds and installs.", "req": null, "on": "DRIVELOG · PC · Lead"}

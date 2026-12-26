@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:04:40.663617Z", "by": "CIC PC checker", "task": "Fix permanent lock after a cut update or removal", "note": "Checked repo records only; no test rerun. rev-code verdict on 47d51057; shortened-record tests present; simulator report shows the three lock cuts recover. Host and simulator only; full check not run."}

@@ -18,20 +18,20 @@ As of Dec 25, 8:32 PM. Made by `board.py`; do not edit this page.
 
 - **Gear reading** — needs you · CIC PC lead<br>Needs your cable test first<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final
 - **Parked cable gear test** — needs you · owner<br>Tool reviewed; commands given; not run<br>Must: one position per run, parked, Drive Log and BM3 closed, stop on any warning
-- **Compiler question (3.3.5 vs ours)** — waiting on rev-code · session qnx-gcc, then rev-code<br>Both open items closed (1aad316f, PC only). Waiting on independent review, after the stick<br>Must: CPU flags and startup code explained or fixed, and independent review, before switching
 - **Combined branch and the one full check** — working · PC agent combined<br>Partial tests on 78d60f52; one test-name guard being fixed, two app failures being rerun<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named
 - **Fix permanent lock after a cut update or removal** — working · PC agent install-lock<br>Agent working on work/goal/install-lock; nothing pushed yet<br>Must: the three lock cuts named in sim-repeat-01570c8e.md recover, with tests; reviewed by rev-code
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>13 done or cancelled</summary>
+<details><summary>14 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done, unchecked · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
 - **Camera priority, library link fix, signal labels** — done, unchecked · CIC PC agents<br>Built; partial tests only. Camera and link fix reviewed; labels not; none merged
 - **Simulator repeat** — done, unchecked · PC agent sim-repeat<br>sim-repeat-01570c8e.md (89138df0): install finding M1 not closed; permanent-lock case and damaged-app case remain. Sampled, sim only<br>Must: report written in docs/lead/verification
 - **Gear stick logger test fixes** — done, unchecked · PC agent gear-fix<br>Reviewed mergeable; not merged
+- **Compiler question (3.3.5 vs ours)** — done, unchecked · session qnx-gcc, then rev-code<br>Decided: move to 3.3.5 later. 1aad316f mergeable as a trial tool only; rev-code's four conditions before its files go near a car. Not used in any car file<br>Must: CPU flags and startup code explained or fixed, and independent review, before switching
 - **Review: link fix, gear fix, camera fix** — done, unchecked · rev-code (Mac)<br>All mergeable as reviewed; full check not run; not merged by us
 - **Cable gear tool with DA27, in-gear limits** — done, unchecked · ENET session (Mac)<br>4de6ef4 local, reviewed by reading; not run on the car
 - **Review: rehearsal stick 8d0a9c01** — done, unchecked · rev-code (Mac)<br>Verdict on caaf6bfc: OK to build the rehearsal ZIP; not a yes for merge, install, stick or car. Posted in docs/lead/chat/rev-code.md (req 1 met). 49 of 49 rehearsal tests pass; 2 skipped in the container were run on the Mac (req 2 met). Not run: full check, other suites, anything on the car; listed in the verdict (req 3 met)<br>Must: One verdict on caaf6bfc is posted in docs/lead/chat/rev-code.md; All 49 rehearsal tests have a result, and any skipped test is named; The verdict lists what was not run

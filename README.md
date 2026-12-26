@@ -41,7 +41,7 @@ As of Dec 26, 6:26 PM. Made by `board.py`; do not edit this page.
 - **Boost: wire the manifold reading** — to do · CIC PC lead<br>Manifold candidate is in commit f83ec3ce, unconfirmed. Blocker: a drive after install. No date<br>Must: Proof: host test of the manifold value, reviewed; then a drive under load against a plausible reference. Lead and a reviewer check. Off until then
 - **Gear follow-ups: timeout shows dashes, late reply could count as current** — to do · CIC PC lead<br>Review findings; fix with the installer and car-data support before freeze
 - **Owner decision on the probe stick (read requests held)** — to do · CIC PC lead<br>Blocker: your yes is needed before the unit's own reads can be proven
-- **CIC own disk check (not passed)** — to do · CIC PC lead<br>Blocker for install; no safe method proven yet
+- **CIC own disk check (not passed)** — to do · CIC PC lead<br>Blocker: no safe method proven. No ETA<br>Must: Proof: a read-only file system check of the unit's disk with no errors, or a written owner deferral; checked by rev-code
 - **Recovery guide gaps REC-21 and REC-47 (read-only flash failure, stick pulled)** — to do · CIC PC lead<br>Not proven; installer test and guide text, before freeze
 - **Proposed look-only trial from stick: gauge pages with demo values, 60 s, parked, engine off** — to do · CIC PC lead<br>Needs a small show program, script, review, then your yes. Not started
 - **HUD audit fixes (guidance state, refusals, frame switch, repaint rate)** — to do · CIC PC lead<br>After the HUD drawing work; before any HUD car test

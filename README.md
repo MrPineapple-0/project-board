@@ -96,11 +96,10 @@ As of Dec 25, 11:56 PM. Made by `board.py`; do not edit this page.
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded
-- **Survey 1-5: merge** — to do · DRIVELOG · MAC · Lead<br>Sent c8770e5 to Mac lead; delivery not confirmed
 - **Final full test before build 34** — to do · DRIVELOG · MAC · Lead<br>One full run on the final version, after survey merge and audit fixes. Build 34 needs the owner's yes
 - **Audit ideas for the owner to choose** — to do · DRIVELOG · PC · Lead<br>Owner approved all, with the Mac lead's choices. Built with the audit fixes on claude/fg-auditfix
 
-<details><summary>28 done or cancelled</summary>
+<details><summary>29 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done, unchecked · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car
 - **F/G 2: engine matching** — done, unchecked · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car
@@ -128,6 +127,7 @@ As of Dec 25, 11:56 PM. Made by `board.py`; do not edit this page.
 - **Survey 5: use installed BMW data automatically** — done, unchecked · DRIVELOG · PC · Lead<br>Reviewed, claude/fg-survey5-review c8770e5. Not merged; iOS not typechecked; needs Mac's test fix. Not tried on a car
 - **App audit: what else would enrich it (not generic)** — done, unchecked · DRIVELOG · MAC · Lead<br>Done (Mac lead reports). Findings sent to PC; a second list waits for the owner to choose
 - **Survey 1-5: second review** — done, unchecked · DRIVELOG · PC · Lead<br>Passed: c8770e5, 3 fixes. Affected tests only; 1 known failure the Mac's fix covers
+- **Survey 1-5: merge** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged 1601245; Mac reports Swift 1961/0 fail, typecheck, journeys 22 and 18 pass. Not tried on a car
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
 

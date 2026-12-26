@@ -24,6 +24,7 @@ As of Dec 26, 2:10 PM. Made by `board.py`; do not edit this page.
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos** — needs you · owner<br>Version 9 is written and ejected, not run. Visit not done yet, no new time. DONE can take up to 55 min
 - **Car capture list for CIC and Drive Log** — needs you · Owner at car; CIC Mac support runs<br>READY. Before leaving: plug the Ethernet adapter into the Mac so it can be checked. Not all signals can be confirmed parked
 - **Review of cable tool: in-gear, report, survey** — working · PC reviewer agent<br>Running; in-gear runs held until posted
+- **Refresh outdated visit and plan documents** — working · CIC PC lead<br>Wait-time text, cable session and finish plan
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 

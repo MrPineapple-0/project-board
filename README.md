@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 3:11 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 3:15 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -72,6 +72,7 @@ As of Dec 26, 3:11 AM. Made by `board.py`; do not edit this page.
 - **Check-before-write (exit-checklist item 4, corrupted-image case)** — waiting on an independent reviewer other than Update images · Update images<br>Working in the emulator: passes against both stock and the newest real joined pair, fixed copies at radio/join/k1/pair_7afcd799/. New HIGH from review (03:08): stock loader overwrites itself with no refusal if the media's own file list names it - review's instruction, now routed here: make this a hard check in the pre-check code itself, not just docs/media-precheck.md's existing note - (1) no list on the media names SLOADER, (2) no file on the media contains the internal name RHB_SLoader, any filename. Still needs: an independent reviewer other than its own author for docs/media-precheck.md, precheck.S, build.py; and the 3 media rules written into the actual flash plan
 - **Sound/call hooks in dg_task and CarPlay screen plane with rear-camera yield** — working · Radio USB<br>New, more fundamental finding (update-map/hardware/radio-usb, 03:05): no complete CarPlay image exists to flash at all - decoder/installer/screen-guard are never baked into any .mbi, only poked into RAM by the emulator. No owner for a real-radio loader yet. This is the leading reason Track 3 stays NO-GO. Radio-usb's camera-guard checks continue separately: stuck-decoder/normal-reverse pass, replug/silence/timing still running; it's also adding an unchecked-jump guard at 0x24000000 after current runs<br>Must: dg_task calls au_write on AudioData, au_poll at least every 100 ms (also while a picture decodes), au_stop on unplug, error and exit; Viewer polls the rear-camera state (0x1C29F80C, 7 = active) and yields the screen whenever the camera is active
 - **Build a USB mass-storage device model for the emulator (unblocks proven-recovery exit-checklist items 1-4)** — working · Loader<br>Resumed: owner asked idle workers to pick up open to-dos while usage allows. Investigating why Map Update dispatch never triggers with the model present, at two different attach timings
+- **Decoder audit: f1s8 prototype (memory limit, speed, colour fixes)** — working · Jeep lead (background agent, Opus high-effort)<br>Opus 5.6 high-effort audit of the H.264 decoder port, owner-requested
 
 <details><summary>18 done or cancelled</summary>
 

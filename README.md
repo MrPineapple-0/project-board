@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 2:10 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 2:11 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -24,7 +24,6 @@ As of Dec 26, 2:10 PM. Made by `board.py`; do not edit this page.
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos** — needs you · owner<br>Version 9 is written and ejected, not run. Visit not done yet, no new time. DONE can take up to 55 min
 - **Car capture list for CIC and Drive Log** — needs you · Owner at car; CIC Mac support runs<br>READY. Before leaving: plug the Ethernet adapter into the Mac so it can be checked. Not all signals can be confirmed parked
 - **Review of cable tool: in-gear, report, survey** — working · PC reviewer agent<br>Running; in-gear runs held until posted
-- **Refresh outdated visit and plan documents** — working · CIC PC lead<br>Wait-time text, cable session and finish plan
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Test-count floors, runbook line, message wording, boost note; waits for freeze
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Two missing tests, two intermittent tests, shell test path, camera guard; waits for freeze
@@ -33,7 +32,7 @@ As of Dec 26, 2:10 PM. Made by `board.py`; do not edit this page.
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Waits for freeze
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>44 done or cancelled</summary>
+<details><summary>45 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -78,6 +77,7 @@ As of Dec 26, 2:10 PM. Made by `board.py`; do not edit this page.
 - **Rehearsal stick version 9** — done · PC agent<br>Source and review done; Mac has the write step<br>Checked by CIC PC checker: Checked repo records only; no test rerun. PC review verdict on 6e342b71 and ZIP 8dcadb6b; Mac hash match recorded in STATUS.md. Partial tests only
 - **Mac build of rehearsal stick version 9** — done · CIC Mac support<br>Written to the stick 09:07 ET, 38 files verified after remount, ejected. Not run<br>Checked by CIC PC checker: Checked repo records only; no test rerun. Mac log: written on owner yes, 38 files verified after remount, ejected 09:07 ET. Not run on the car
 - **Cable tool ready on the Mac for the car visit** — done · CIC Mac support<br>Gear, report and survey commands build and pass against a fake car. Nothing sent to the car. Cable adapter not yet plugged into the Mac<br>Checked by CIC PC checker: Checked repo records only; no test rerun. Mac log 17:53Z: commands build and pass on a loopback fake car. Tool commits are not visible from the PC; adapter not seen at 18:38Z; report and survey not reviewed
+- **Refresh outdated visit and plan documents** — done, unchecked · CIC PC lead<br>Finish plan and cable page updated. Old 15-minute wait text sits on code branches; the v9 branch already says 55 and lands at freeze
 - **Prepare rehearsal stick version 9** — cancelled · CIC PC lead<br>Duplicate of the PC lead's row 'Rehearsal stick version 9'
 
 </details>

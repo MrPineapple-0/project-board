@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:30 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:31 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -159,7 +159,7 @@ As of Dec 26, 9:30 AM. Made by `board.py`; do not edit this page.
 - **F/G 4: DoIP and no-OBD connect** — done · F/G 4: DoIP and no-OBD connect<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 65d0606. Checked with simulated cars. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 5: gearbox, battery, motor reads** — done · F/G 5: gearbox, battery, motor reads<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car. Simulated only, not wired into screens<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged eee0cdd; later wired into screens. Simulated only. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 6: coverage counts builder** — done · F/G 6: coverage counts builder<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car. Not yet run on real data<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 2dd86c7; fixture tests only. Run on real data still open, owner of that step: Drive Log owner (private data). Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
-- **F/G 7: diesel, hybrid, electric, M** — done, unchecked · F/G 7: diesel, hybrid, electric, M<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car. Gauges not used by any screen
+- **F/G 7: diesel, hybrid, electric, M** — done · F/G 7: diesel, hybrid, electric, M<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car. Gauges not used by any screen<br>Checked by DriveLog PC checker: Checker: Gauge definitions, simulated cars and tests are on the line. Note outdated: the gauges are now used by Car > Gauges (package 12). On f1511c2: PC swift test 1905 core and 100 reader, 1 skip each, 0 fail (stand-ins; 4 test files left out); tools Python 549, only the 2 known failures. iOS app not compiled here; not tried on a car
 - **F/G 8: friend-safe plan and mockups** — done, unchecked · F/G 8: friend-safe plan and mockups<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car. Plan only
 - **F/G 9: tester checklist and support matrix** — done, unchecked · F/G 9: tester checklist and matrix<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car. Matrix still describes build 33
 - **F/G 11: show module reads in the app** — done, unchecked · PC worker A<br>Reviewed and merged by the Mac lead; its Swift tests and typecheck pass (reported). Not tried on a car. Parked only<br>Must: Marked untested on a car; read-only

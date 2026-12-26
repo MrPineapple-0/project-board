@@ -141,7 +141,7 @@ As of Dec 26, 9:21 AM. Made by `board.py`; do not edit this page.
 - **Next build: cable preview failure can replace an earlier drive failure card** — working · DRIVELOG · PC · Lead<br>IN next build. PC fix, started now. Readers other than the cable
 - **Next build: service values read cancels when scrolled away** — working · DRIVELOG · PC · Lead<br>IN next build if confirmed. PC check and fix, started now
 - **Next build: support matrix still describes build 33** — working · DRIVELOG · PC · Lead<br>IN next build (document only). PC, started now
-- **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>Capture later with the cable tool's pedal command (merged). Not run yet
+- **Parked check: pedal pressed and released** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Switched off until checked on a car. A Mac on the OBD port once caused a warning light; cause unknown
 - **Check the Mac app screens** — to do · DRIVELOG · MAC · Lead<br>Offered, not run
 - **Gear and pedal capture at the car with the cable tool** — to do · DRIVELOG · MAC · Lead<br>Later, when the owner is at the car. Tool merged; no run at the car from this branch<br>Must: Each position and the pedal released and floored recorded

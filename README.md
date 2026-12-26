@@ -1,11 +1,12 @@
 # Project board
 
-As of Dec 26, 9:49 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:54 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
 - **Cable test at the car (Park, then in gear)**<br>Start parked with the engine OFF; have the CIC lead check that output before starting the engine. Stop at any warning
 - **Visit 1: run the new rehearsal stick in the car and take HUD photos**<br>About an hour, parked, engine off. Follow the car visit checklist page. Camera is covered up to 17 minutes. Not an install
+- **RAM size (32+16MB vs 64+64MB): no public source settles it (recovery-hardware.md); read the chip, 5 min, no risk t [left out to save space] designed around 32+16MB until this is answered, so an answer now avoids redoing that work later if it's wrong**
 
 ## Yours later, not yet
 

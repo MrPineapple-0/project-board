@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "verify", "at": "2026-12-26T19:07:29.344972Z", "by": "CIC PC checker", "task": "Second read of English fault list", "note": "Checked repo records only; no test rerun. 4a10017c exists; counted 73 rows still marked unsure. Not merged; accuracy not judged."}

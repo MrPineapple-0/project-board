@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:29 AM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:30 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -135,7 +135,7 @@ As of Dec 26, 9:29 AM. Made by `board.py`; do not edit this page.
 
 ## Drive Log — F/G resumed; build 34 on the iPhone, not tried on a car
 
-- **Cable-bench temporary-list readings: test first, then decide merge** — working · DRIVELOG · PC · Lead<br>NOT in next build: Mac tool only, not the app. Four review findings being fixed on its branch (cable connection, send after error, failed final clear, weak fake server); fresh review follows. Unmerged, no car
+- **Cable-bench temporary-list readings: test first, then decide merge** — working · DRIVELOG · PC · Lead<br>NOT in next build: Mac tool only. Four findings fixed on its branch (91fac54); PC tests pass; fresh review running. Likely moot: records say this car refused the standstill read, and all five values already answer plain reads. Unmerged
 - **Next build list (not a build request)** — working · DRIVELOG · PC · Lead<br>IN: stricter parked check (merged 3c65ad6); four small PC fixes and the support matrix (rows starting 'Next build:'); one journey run on the final version. NOT IN: car checks (need the car and the owner), cable-bench command (Mac tool only), friend build (cancelled). No build or CI run until the owner asks
 - **Next build: journal shows negative error values after fuel alerts** — working · DRIVELOG · PC · Lead<br>IN next build. PC fix, started now. Fuel rail and fuel trim alert recovery
 - **Next build: clearer message when a module scan has no road speed** — working · DRIVELOG · PC · Lead<br>IN next build. PC fix, started now. Today the scan just ends after 0 modules

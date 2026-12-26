@@ -1,0 +1,1 @@
+{"p": "jeep", "kind": "set", "at": "2026-12-26T16:53:35.837118Z", "by": "radio-usb", "task": "Move dongle code off the USB debug texts", "owner": "Radio USB", "state": "done", "note": "Built and tested in emulator (radio/cave_test.py, radio/join_test/). Commit 3c99771. Not reviewed.", "req": null, "on": null}

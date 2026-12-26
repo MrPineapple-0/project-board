@@ -9,7 +9,6 @@ As of Dec 26, 2:22 AM. Made by `board.py`; do not edit this page.
 - **Jeep loader fix: (a) keep stock loader, fix stays shelved and unflashed (review advises this) or (b) allow an exception to flash it, with an untested write that could brick the radio**
 - **Type /compact in the Jeep lead session (83% full)**
 - **Drive Log: say whether to merge the claude/enet-dynamic branch (Drive Log lead waits for your yes or no)**
-- **CIC lead session is waiting for your input (likely a permission prompt, not confirmed). Open CIC · PC · Lead**
 
 ## Yours later, not yet
 
@@ -143,7 +142,7 @@ As of Dec 26, 2:22 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>28 closed items you were asked for</summary>
+<details><summary>29 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Visit 1 and HUD photos**<br>Replaced by a 'now' item: stick is ready
@@ -173,5 +172,6 @@ As of Dec 26, 2:22 AM. Made by `board.py`; do not edit this page.
 - **Drive Log: may the Mac build 34 after merge and tests? It is holding and asking you; answer in the Drive Log Mac chat (local build, no CI)**<br>Owner: yes if all pending work is done then yes build 34
 - **Jeep: the iPhone rejected the development certificate (19 of 19). Real CarPlay needs an Apple-issued accessory identity or chip; Jeep lead is checking whether the radio has one**<br>Lead: no chip on record for this radio; planned routes use a dongle or MFi box for sign-in (72ef84f)
 - **Jeep: say where the MFi certificate used on the Mac came from (MFi programme, or taken from a device or download). Next step with it is on hold**<br>Owner: authorized for personal use; hold lifted
+- **CIC lead session is waiting for your input (likely a permission prompt, not confirmed). Open CIC · PC · Lead**<br>Session is working again; nothing needed
 
 </details>

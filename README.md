@@ -93,6 +93,7 @@ As of Dec 26, 8:51 AM. Made by `board.py`; do not edit this page.
 - **Audit K: one continuous loader+update+installer+reboot test, power cuts every write** — working · Loader<br>Depends on task E (emulator fail/cut flash ops, real Boot Info layout, 32+16MB RAM). Positive success line required, not absence of a failure message. State what stays unmodelled
 - **Audit L: build.py:24 swallows assert failures, exits 0** — working · Update-map<br>Verified myself: bare except AssertionError at line 24 catches any of the script's safety assertions and only prints, exit code stays 0. Confirmed live by running it. Needs a real failure exit code, and pinned output hashes
 - **Audit J: which routine erases main in the installer (command 6 at 0x8000)** — working · Loader<br>Checking
+- **Audit M: fix PLAN-TO-DONE.md:5 and test-sheet.md:42 contradictions** — working · Jeep lead<br>Checking
 
 <details><summary>30 done or cancelled</summary>
 

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T05:47:26.581728Z", "by": "CIC PC lead", "task": "Integrate lock fix and safety fixes (work/goal/next)", "owner": "PC agent integrate", "state": "working", "note": null, "req": ["Merged hashes set, test_retry_gate fixed, reviewed by rev-code"], "on": null}

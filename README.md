@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 6:37 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 6:38 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -13,7 +13,6 @@ As of Dec 26, 6:37 PM. Made by `board.py`; do not edit this page.
 - **Say yes or no to the probe stick (needed to confirm engine readings)**<br>It sends read requests to the car, held under D38. Asked after visit 1; nothing to do yet
 - **Before any CIC install: have a proper power supply and save a BimmerCode coding backup**<br>BimmerCode restores settings only; it does not revive a CIC that will not start
 - **Second gear pass at the car, parked: P, R, N, D once more**<br>Confirms today's candidate value before it is made final. One tool connected at a time. No date; nothing to do until asked
-- **Drive Log: merge the cable-bench temporary-list readings, or leave unmerged?**<br>Recommended: leave unmerged. A car test would not be worth running
 - **Drive Log: tuner-channel car test (parked Car check, one normal log, a traffic capture)**<br>Confirms tuner channels on the car. Only at a car visit, with your yes
 - **Drive Log: choose any older items to put in the next build**<br>Demo button, one VIN rule for share buttons, hex addresses on screens, screen names, fixed units, and the older leftovers on the board
 - **Drive Log: supervised car check of the cable module scan**<br>Needs the car and you
@@ -295,7 +294,7 @@ As of Dec 26, 6:37 PM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>45 closed items you were asked for</summary>
+<details><summary>46 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Cable test at the car (Park, then in gear)**<br>Done 26 December: P, N, R, D read with cluster confirmed, no warnings
@@ -342,5 +341,6 @@ As of Dec 26, 6:37 PM. Made by `board.py`; do not edit this page.
 - **RAM size (32+16MB vs 64+64MB): CANNOT be read without opening the case - no on-screen menu, no USB stick, and no label gives it (checked; car-data-wanted.md already treats flash-chip-ID and console-pad backup the same way, dropped, no front-accessible equivalent - this is the same category). The radio is installed in the dash, there is no spare, and the owner has already said he cannot pull it himself ('it needs a work around', PLAN-TO-DONE.md item 7) - so opening the case is not currently an option, not just risky; no removal-risk writeup done, since nothing here is project-verified and the action is already ruled out. One real lead, zero risk, already queued and not yet done: read Application S/W, H/W Version and Parts Number off the radio's own ECU Information screen (hold RADIO+MEDIA+MENU, pick 3) - the Parts Number might be searchable to a known hardware spec sheet, though that is not confirmed. Blocks the same CarPlay-image and decoder-speed work either way**<br>Retitled to the one actual action, per oversight: explanation moved to the new item's notes
 - **Read Application S/W, H/W Version and Parts Number off the radio's own ECU Information screen: ignition on, radio off, hold RADIO+MEDIA+MENU, pick 3**<br>Reworded per oversight's board audit 2026-12-26: the old text overclaimed this settles RAM size. It does not - it only reads a version/part number that might be cross-referenced to a spec sheet later, unconfirmed. See the reworded item
 - **Drive Log: use your car's own floored pedal reading for full-throttle rules? Yes or no**<br>Owner: 'yes, use my car's floored value'
+- **Drive Log: merge the cable-bench temporary-list readings, or leave unmerged?**<br>Owner delegated to Oversight: 'Decide and deliver for me'
 
 </details>

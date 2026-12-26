@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 25, 11:19 PM. Made by `board.py`; do not edit this page.
+As of Dec 25, 11:20 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -15,6 +15,7 @@ As of Dec 25, 11:19 PM. Made by `board.py`; do not edit this page.
 - **Drive Log: parked pedal check at the car**<br>Part of the later capture with the cable tool, with the gear positions
 - **Have a battery support charger for visit 1, or tell the CIC lead you have none**<br>The visit keeps ignition on for most of an hour with the engine off
 - **Before any CIC install: decide what to defer and accept there is no recovery if it will not start**<br>Asked only when the install is close; nothing to decide yet
+- **Say yes or no to the probe stick (needed to confirm engine readings)**<br>It sends read requests to the car, held under D38. Asked after visit 1; nothing to do yet
 
 ## CIC Deck — install NO-GO
 

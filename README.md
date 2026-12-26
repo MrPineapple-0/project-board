@@ -27,13 +27,12 @@ As of Dec 25, 11:37 PM. Made by `board.py`; do not edit this page.
 - **Review: pre-install safety fixes** — waiting on the two fix branches · rev-code (Mac)<br>Must: Both branches reviewed as one batch
 - **Pre-install fixes: file-system checks** — working · PC agent preinstall-disk<br>Must: No false pass; car disk checked read-only; reviewed by rev-code
 - **Pre-install fixes: pass count, crash files, time limits** — working · PC agent preinstall-guards<br>Must: PASS needs 30 parts; no core files; time limits; reviewed by rev-code
-- **Simulator power-cut repeat on lock fix 47d51057** — working · PC agent sim-repeat<br>Must: A1-A3 and both Settings locks recover
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Leftover old profile files after a cut update** — to do · CIC PC lead<br>Finding B: undecided; decide before the freeze
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results
 
-<details><summary>17 done or cancelled</summary>
+<details><summary>18 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done, unchecked · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -52,6 +51,7 @@ As of Dec 25, 11:37 PM. Made by `board.py`; do not edit this page.
 - **Review: combined branch fc6185d8** — done, unchecked · rev-code (Mac)<br>Mergeable after the one full check on the final version. All six branches in, merges read (req 1 met). Car compile 51 of 51 steps; focused tests all pass (req 2 met). Posted in docs/lead/chat/rev-code.md with what was not run: full check, gate, full mksh, remaining suites (req 3 met)<br>Must: All six branches contained at the reviewed commits, merges read; SH4 compile and focused tests with their results; Verdict posted with what was not run
 - **Review: install-lock 672b82ae** — done, unchecked · rev-code (Mac)<br>Verdict given: not mergeable, one must-fix (req 1, 2 and 3 checked and posted in docs/lead/chat/rev-code.md). Replaced by 47d51057, which has its own row<br>Must: Shortened records recover; other text is still refused; Damaged parked app case checked, also with a bad copy on the stick; Pins checked
 - **Review: install-lock 47d51057** — done, unchecked · rev-code (Mac)<br>Passed; 135 tests it ran pass; full check and power-cut sweep not run<br>Must: Cut-short Settings locks recover; locks of another run are refused; A finished install is only taken back when no old version is lost; Script hashes and LOCK_COMMIT checked; Verdict posted with what was not run
+- **Simulator power-cut repeat on lock fix 47d51057** — done, unchecked · PC agent sim-repeat<br>7cec473d: A1-A3 and both Settings locks recover, sim only; rev-code to confirm it closes M1<br>Must: A1-A3 and both Settings locks recover
 
 </details>
 

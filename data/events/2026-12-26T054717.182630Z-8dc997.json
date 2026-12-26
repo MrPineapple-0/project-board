@@ -1,0 +1,1 @@
+{"p": "owner", "kind": "wait", "at": "2026-12-26T05:47:17.182630Z", "by": "oversight", "what": "Jeep loader fix: (a) keep stock loader, fix stays shelved and unflashed (review advises this) or (b) allow an exception to flash it, with an untested write that could brick the radio", "note": "", "close": null, "when": "now"}

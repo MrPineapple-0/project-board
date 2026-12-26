@@ -9,6 +9,7 @@ As of Dec 26, 2:02 AM. Made by `board.py`; do not edit this page.
 - **Jeep loader fix: (a) keep stock loader, fix stays shelved and unflashed (review advises this) or (b) allow an exception to flash it, with an untested write that could brick the radio**
 - **Type /compact in the Jeep lead session (83% full)**
 - **Drive Log: say whether to merge the claude/enet-dynamic branch (Drive Log lead waits for your yes or no)**
+- **CIC lead session is waiting for your input (likely a permission prompt, not confirmed). Open CIC · PC · Lead**
 
 ## Yours later, not yet
 

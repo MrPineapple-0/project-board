@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-26T03:06:33.318245Z", "by": "CIC PC lead", "task": "Fix permanent lock after a cut update or removal", "owner": null, "state": "working", "note": "Owner: drop the damaged-app change, keep the lock fix, try the two Settings-update locks once, then decide the best course", "req": null, "on": null}

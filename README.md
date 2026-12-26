@@ -28,7 +28,7 @@ As of Dec 26, 1:21 AM. Made by `board.py`; do not edit this page.
 - **Pre-install fixes: pass count, crash files, time limits** — waiting on the integration · PC agent preinstall-guards<br>46c6206c passed rev-code<br>Must: PASS needs 30 parts; no core files; time limits; reviewed by rev-code
 - **Leftover old profile files after a cut update** — waiting on the integration · PC agent finding-b<br>2466e7a7 passed rev-code; closed on host tests; simulator repeat of cuts 1097-1104 still needed
 - **Damaged stick files and old app on new CFW** — working · PC agent stick-damage<br>Must: Real check refuses damaged files; old app behaviour known or stated unknown
-- **Integrate lock fix and safety fixes (work/goal/next)** — working · PC agent integrate<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
+- **Integrate lock fix and safety fixes (work/goal/next)** — working · PC agent integrate<br>Now all four branches, one new merge commit as LOCK_COMMIT<br>Must: Merged hashes set, test_retry_gate fixed, reviewed by rev-code
 - **Freeze, install files, visit 2** — to do · CIC PC lead<br>No date. Before install: BimmerCode coding backup; possible ISTA fallback on a Windows laptop (unproven for a CIC that will not start); list in docs/lead/FINISH.md
 - **Fault list English translation** — to do · PC<br>Partial word-for-word only (43ace6e0); proper pass still needed; low priority
 - **Probe stick, value reads, car data lists** — paused · CIC PC lead<br>Until car results

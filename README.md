@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 3:44 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 4:06 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -41,6 +41,7 @@ As of Dec 27, 3:44 PM. Made by `board.py`; do not edit this page.
 - **Full backup of the CIC before any flash** — working · Mac support<br>Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes
 - **Finish before freeze: mock match, fuel level, unconfirmed marks, tune read checks** — working · PC agent<br>One batch, then one review; HUD moves after install<br>Must: Proof: branch, partial tests, review verdict
 - **After MVP (after the first flash install)** — working · no owner<br>Later, not blocking the first install: HUD, range and consumption, lamp states, faults of other modules, tune live control, other cars, package manager, DPF page, confirming speed/boost/gear number by driving
+- **Mac prep while waiting for the car run** — working · no owner<br>Build check of the finish batch, dry run of car pack and release inputs, backup checker update. No car or stick needed
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Does it need the second gear pass? Not to be built, and the second pass does not use it. It is not a step in PLAN-TO-INSTALL.md. Its own map is final only after two matching passes. Blocker: gear reading via the unit and Mac build. No ETA<br>Must: Proof: Linux tests and full check, SH4 build, ZIP, rev-code review; runs only on the owner's yes

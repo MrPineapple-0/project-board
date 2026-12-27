@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 7:26 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 7:27 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -235,7 +235,7 @@ As of Dec 26, 7:26 PM. Made by `board.py`; do not edit this page.
 - **Next build: full journey run** — paused · DRIVELOG · MAC · Lead<br>Rerun all journeys on c59bdb4: about 50 min from earlier runs, plus reruns of any failure. Build 35 after, about 15 min<br>Must: All journeys pass or are listed as known gaps on the final commit; Mac lead. ETA: after the merges, today
 - **One current next-build list (in, out or already fixed), with stale docs corrected** — paused · DRIVELOG · PC · Lead<br>Paused Dec 26 on the owner's word; resume on the owner's word. All build 35 work is merged; full run stopped part way, no result<br>Must: Document matches the board after the merges; PC lead. ETA: today
 - **Build 35 to iPhone (after the next-build merges)** — paused · DRIVELOG · MAC · Lead<br>Merges are done (c59bdb4). Needs the journey run, then the owner's ask. Then install and open on Mac<br>Must: Installed build opens on the phone, checked by the owner. Blocker: merges, journeys
-- **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Paused Dec 26 on the owner's word; resume on the owner's word. All build 35 work is merged; full run stopped part way, no result<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead
+- **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Owner stopped Drive Log work Dec 26, close to usage limit. Do not restart without the owner<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead
 
 <details><summary>77 done or cancelled</summary>
 

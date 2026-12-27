@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 11:30 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 11:56 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -34,7 +34,6 @@ As of Dec 26, 11:30 PM. Made by `board.py`; do not edit this page.
 - **Remaining steps to the final flash, with owner and time for each** — working · CIC PC lead<br>12 steps in docs/lead/PLAN-TO-INSTALL.md. PC work about 1 to 3 h per item plus one full check; car steps have no date (need your visit and yes; speed, boost and gear number need a drive)<br>Must: Proof: each step closed on its own row with its proof; the owner sees mocked screens and HUD with live data on the car
 - **Live screens step 4: performance screens to the mocks, with renders** — working · PC agent perf-screens<br>Started<br>Must: Proof: renders from real code beside each mock, differences listed, reviewer checks, you look
 - **Temporary live-value trial stick (rpm and coolant)** — working · CIC Mac support<br>Status screen added and reviewed; Mac rebuilding. It will ask your yes for the exact file. Parked only<br>Must: Proof: on the car, live rpm and coolant match the cluster; nothing written to the unit
-- **Freeze and the one full check** — working · PC agent freeze<br>Started: review and merge the pre-install work, then the one full check<br>Must: Proof: full check green and an independent re-run agrees
 - **Performance screens: complete and redesigned** — working · PC agent screens<br>Everything in your sample images, mocked and built, incl. fault clearing (off by default). Items without a data source get listed<br>Must: Proof: renders from real code at both sizes, features list, reviewer checks, you approve; Proof: renders from real code at both sizes; table of every image element; independent audit; you approve
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
@@ -60,6 +59,7 @@ As of Dec 26, 11:30 PM. Made by `board.py`; do not edit this page.
 - **HUD parked test needs a confirmed gear reading** — to do · CIC Mac support<br>Park confirmed: the unit's own reading matches the cable reads. N, R and D still to be read by the unit itself<br>Must: Proof: the unit itself reads the gearbox on the car and it matches the cluster
 - **HUD adds on top of the stock display: map stock areas, then place gear, rpm and boost only in free space** — to do · CIC Mac support<br>Stock program draws nothing on the HUD itself; free space unknown from the files. Needs a parked visit: HUD coding read and photos with guidance on, with your yes<br>Must: Proof: table of stock elements and free areas; design uses only free space; PC check per item; parked test on the car. Stock program file is never shared
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — to do · CIC PC lead<br>Built and pushed; not reviewed. Entry pins need updating after review (2 tests fail until then). Nothing proven on the car<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
+- **Freeze and the one full check** — to do · CIC PC lead<br>Did not run: only parts ran and passed. Runs once after the new screens are added and reviewed. The test script also needs one fix first<br>Must: Proof: full check green and an independent re-run agrees
 - **Independent audit: every sample image element implemented** — to do · CIC PC lead<br>Starts when the screen work is pushed; a different agent checks<br>Must: Proof: element-by-element table checked against code and renders
 
 <details><summary>71 done or cancelled</summary>

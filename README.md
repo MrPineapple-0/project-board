@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 7:08 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 7:10 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -292,7 +292,7 @@ As of Dec 26, 7:08 PM. Made by `board.py`; do not edit this page.
 - **Next build: unverified mark in saved trips and exports** — done, unchecked · DRIVELOG · PC · Lead<br>Merged f3d48a7 after second review, affected tests and Mac typecheck. Full run waits for the final version. Not built, not tried on a car
 - **Car visit: Mac capture tool built and rehearsed** — done, unchecked · DRIVELOG · MAC · Lead<br>Mac report: built at 3c6b70c; report/survey rehearsed in sim, gear P and pedal against the fake server. In-gear R/N/D not rehearsed. Not run on a car
 - **Mac car report tool: stop, parked check and request limits (CIC review)** — done, unchecked · DRIVELOG · PC · Lead<br>Merged a2eb2c7 after second review and Mac build and rehearsal (their report). Not run on a car; running it needs the owner's word
-- **Next build: small-window screen problems (bars covering content, overlap, demo date)** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged 8de6bf9. Mac check: Scan bars pass. Not checked: Faults bar with results. Merged head not yet typechecked<br>Must: Journeys 10/17/18 pass and the 288x545 window shows no covered content; Mac lead. ETA: today
+- **Next build: small-window screen problems (bars covering content, overlap, demo date)** — done, unchecked · DRIVELOG · MAC · Lead<br>Merged at 8de6bf9. Scan bars and toast pass on the Mac; Faults bar with results not checked<br>Must: Journeys 10/17/18 pass and the 288x545 window shows no covered content; Mac lead. ETA: today
 - **Incident: Mac app reached the car during a screen check (Dec 26)** — done, unchecked · DRIVELOG · MAC · Lead<br>Cause: app connected by itself. Fix merged d81259f (tap first), reviewed, Mac typecheck and tests passed. Not yet tried on screen
 - **Car check run on the F30 (Dec 26)** — done, unchecked · DRIVELOG · MAC · Lead<br>Full quick run completed, engine off: 19 confirmed, 405 unproven, 149 refused (Mac report). An earlier run stopped because two testers connected at once. Tuner channels still unmatched
 - **Next build: Mac app connects to the car only after a tap** — done, unchecked · DRIVELOG · PC · Lead<br>Merged d81259f; reviewed, Mac typecheck and tests passed. Not yet tried on screen. Known limit: a Mac data capture can end early after a module error

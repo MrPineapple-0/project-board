@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T02:11:02.477437Z", "by": "CIC PC lead", "task": "HUD parked test needs a confirmed gear reading", "owner": null, "state": "todo", "note": "The unit reads the gearbox itself (probe 4). Still to confirm the position values against the cluster for each gear", "req": null, "on": null}

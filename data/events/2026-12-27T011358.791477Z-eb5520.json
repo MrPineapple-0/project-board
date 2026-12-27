@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T01:13:58.791477Z", "by": "CIC PC lead", "task": "Fix 4 test failures in the merged candidate", "owner": "CIC PC lead", "state": "todo", "note": "Merge was clean; 4 tests fail, so no full check yet. About 1 h", "req": ["Proof: those tests pass on the merged branch; a reviewer checks"], "on": null}

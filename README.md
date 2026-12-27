@@ -236,7 +236,6 @@ As of Dec 26, 7:30 PM. Made by `board.py`; do not edit this page.
 - **After build 35: run Car check on the phone** — to do · DRIVELOG · PC · Lead<br>Waits for build 35. Makes the car's confirmed and refused readings apply<br>Must: Confirmed readings are labelled and refused ones hidden; owner and PC lead check
 - **After build 35: first drive checks (boost sampling, names, fuel rail warnings, pedal, full throttle)** — to do · DRIVELOG · PC · Lead<br>Waits for build 35. Also shows where the throttle reading tops out<br>Must: One drive log reviewed: boost about once a second, no raw codes, no false rail warnings; PC lead
 - **After build 35: phone checks for permission screen, Health check kept, Delete all my data** — to do · DRIVELOG · PC · Lead<br>Built, never tried on a phone. Delete all data erases the app's data: owner's choice to try it<br>Must: Each tried once or cancelled on the owner's word; PC lead records
-- **Check on the Mac: tap-to-connect notice and the Faults bar with results** — to do · DRIVELOG · MAC · Lead<br>Paused on the owner's word. Passed tests and typecheck; these two were not seen on screen<br>Must: Seen on the Mac with no car cable; Mac lead
 - **Mac capture tools: open safety findings on gear and pedal commands, early stop after a module error** — to do · DRIVELOG · PC · Lead<br>Paused on the owner's word. Bench tool only, not the app. Fix before the next car session<br>Must: Each finding fixed with a test or closed with a reason; second reviewer
 - **Database signals batch 0: counts per chassis, engine computer and engine** — to do · DRIVELOG · MAC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Run the coverage tool on the Mac<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Database signals batch 1: show each reading's source wherever listed, recorded or exported** — to do · DRIVELOG · PC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Owner: 'Show as database'<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
@@ -254,7 +253,7 @@ As of Dec 26, 7:30 PM. Made by `board.py`; do not edit this page.
 - **Build 35 to iPhone (after the next-build merges)** — paused · DRIVELOG · MAC · Lead<br>Merges are done (c59bdb4). Needs the journey run, then the owner's ask. Then install and open on Mac<br>Must: Installed build opens on the phone, checked by the owner. Blocker: merges, journeys
 - **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Owner stopped Drive Log work Dec 26, close to usage limit. Do not restart without the owner<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead
 
-<details><summary>77 done or cancelled</summary>
+<details><summary>78 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -333,6 +332,7 @@ As of Dec 26, 7:30 PM. Made by `board.py`; do not edit this page.
 - **Next build list (not a build request)** — cancelled · DRIVELOG · PC · Lead<br>Duplicate. Kept in the row 'One current next-build list'
 - **Next build: journey tests as one run on the final version** — cancelled · DRIVELOG · MAC · Lead<br>Duplicate. Kept in the row 'Next build: full journey run'
 - **Build 35: install on iPhone and open on Mac** — cancelled · DRIVELOG · MAC · Lead<br>Duplicate of the row: Build 35 to iPhone
+- **Check on the Mac: tap-to-connect notice and the Faults bar with results** — cancelled · DRIVELOG · MAC · Lead<br>Duplicate of the Mac lead's Faults bar row; tap-to-connect notice already passed on the Mac<br>Must: Seen on the Mac with no car cable; Mac lead
 
 </details>
 

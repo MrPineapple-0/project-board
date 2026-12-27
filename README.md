@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 3:43 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 3:44 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -69,6 +69,7 @@ As of Dec 27, 3:43 PM. Made by `board.py`; do not edit this page.
 - **Full read-only backup of the head unit before flash** — to do · Mac support<br>Size check, status screen, review first. Your yes before any run<br>Must: Proof: size report, review, read and compare
 - **Visit B: one combined stick (preflight, disk check, readings, screens, rehearsal, backup)** — to do · CIC PC lead<br>Needs disk look result from visit A first. Adds engine fault read; preview and installer backup as separate sticks. Then freeze-gated build and your yes per file<br>Must: Proof: each part own pass or fail
 - **Visit C: feature turn-on checks and on-screen checklist** — to do · CIC PC lead<br>Order and coverage table in the plan. Live gear off before driving. Update and restore stay computer proof only<br>Must: Proof: every MVP sign-off row maps to a check
+- **Live gear while driving and 2C extra readings: build and review before freeze** — to do · CIC PC lead<br>Chosen by owner; held until reviewed and lifted. After today's run result<br>Must: Proof: review verdict, stated stop conditions
 
 <details><summary>80 done or cancelled</summary>
 

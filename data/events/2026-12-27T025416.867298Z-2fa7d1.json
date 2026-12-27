@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T02:54:16.867298Z", "by": "CIC PC lead", "task": "Live screens step 2: fix 4 failing tests and merge trial, address and HUD changes", "owner": null, "state": "done", "note": "1a37d285, reviewed; partial tests pass; not merged into the integration branch; full check not run", "req": null, "on": null}

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 5:01 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 5:07 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -36,7 +36,6 @@ As of Dec 27, 5:01 PM. Made by `board.py`; do not edit this page.
 - **Live screens step 4: performance screens to the mocks, with renders** — working · PC agent perf-screens<br>Started<br>Must: Proof: renders from real code beside each mock, differences listed, reviewer checks, you look
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
 - **One combined temporary test, then install; HUD next** — working · CIC PC lead<br>Dec 27: live-gear test written to the stick and verified, not run. Parked, engine idling, foot on brake while shifting, never moving. Disk look after, separate yes
-- **Final temporary test: Mac builds and writes the one stick** — working · Mac support<br>Fixed file written and verified Dec 27; not run. Waiting for the car run<br>Must: Proof: ZIP SHA-256 and stick check
 - **Requirements sign-off gate before any flash** — working · PC agent<br>Table of every requirement and feature; then your sign-off. No flash before it<br>Must: Proof: every item has a state; deferrals carry your words
 - **Path to final flash** — working · CIC PC lead<br>Owner answers recorded Dec 27: backup read twice; removal test in the install visit; speed, boost, live gear on after install; extra readings on after review. PC lead to record and assign. Plan: docs/lead/PLAN-TO-INSTALL.md
 - **Full backup of the CIC before any flash** — working · Mac support<br>Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes
@@ -73,7 +72,7 @@ As of Dec 27, 5:01 PM. Made by `board.py`; do not edit this page.
 - **Visit C: feature turn-on checks and on-screen checklist** — to do · CIC PC lead<br>Order and coverage table in the plan. Live gear off before driving. Update and restore stay computer proof only<br>Must: Proof: every MVP sign-off row maps to a check
 - **Live gear while driving and 2C extra readings: build and review before freeze** — to do · CIC PC lead<br>Chosen by owner; held until reviewed and lifted. After today's run result<br>Must: Proof: review verdict, stated stop conditions
 
-<details><summary>80 done or cancelled</summary>
+<details><summary>81 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -148,6 +147,7 @@ As of Dec 27, 5:01 PM. Made by `board.py`; do not edit this page.
 - **Confirm every reading for first install: what exists, and one stationary confirmation stick** — done, unchecked · CIC Mac support<br>Folded into the one final temporary test (Dec 27)<br>Must: Proof: table with evidence per value; reviewed stick; values compared with the cluster on the car
 - **Final temporary test: build one combined stick** — done, unchecked · PC agent<br>Built; partial tests pass; not reviewed yet<br>Must: Proof: branch, partial tests, separate pass/fail per part
 - **Final temporary test: one review of the combined stick** — done, unchecked · PC agent<br>Passed after 4 fixes<br>Must: Proof: written verdict
+- **Final temporary test: Mac builds and writes the one stick** — done, unchecked · Mac support<br>Ran Dec 27: readings and live screens passed. Gear D shows then blinks to a dash; sent to the PC lead. P, N, R by eye still to confirm<br>Must: Proof: ZIP SHA-256 and stick check
 - **Probe stick, value reads, car data lists** — cancelled · CIC PC lead<br>Duplicate. Probe stick is kept in 'Phase 1: probe stick so the unit reads rpm, coolant, gear itself'; value reads and car data lists are kept in that row and 'Phase 3: car pack, freeze, checks, install files'
 - **Freeze, install files, visit 2** — cancelled · CIC PC lead<br>No date; NO-GO. Frozen code builds on PC and Mac. Still needed: owner's trial runs, coding backup, proven disk check, recovery accepted
 - **Prepare rehearsal stick version 9** — cancelled · CIC PC lead<br>Duplicate of the PC lead's row 'Rehearsal stick version 9'

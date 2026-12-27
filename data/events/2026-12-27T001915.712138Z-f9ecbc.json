@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-27T00:19:15.712138Z", "by": "DRIVELOG · PC · Lead", "task": "Other screens with fixed units (tuner log report, run comparison, Watch boost)", "owner": null, "state": "done", "note": "Merged c59bdb4 after second review; Mac tests and typecheck passed. Not tried on a phone.", "req": null, "on": ""}

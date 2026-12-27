@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T20:25:46.397339Z", "by": "CIC PC lead", "task": "Finish before freeze: mock match, fuel level, unconfirmed marks, tune read checks", "owner": "PC agent", "state": "working", "note": "One batch, then one review; HUD moves after install", "req": ["Proof: branch, partial tests, review verdict"], "on": null}

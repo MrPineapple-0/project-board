@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 1:13 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 1:17 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -37,6 +37,7 @@ As of Dec 27, 1:13 PM. Made by `board.py`; do not edit this page.
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
 - **Confirm every reading for first install: what exists, and one stationary confirmation stick** — working · CIC Mac support<br>Reviewed and lifted 02:00 ET (D80). Waiting on your run order: trial stick first, then this one<br>Must: Proof: table with evidence per value; reviewed stick; values compared with the cluster on the car
 - **One combined temporary test, then install; HUD next** — working · no owner<br>Dec 27 owner decision: fold the trial and confirmation checks into one final temporary test with its own pass/fail per part; speed, boost and gear number ship on even if unconfirmed. PC lead asked for the plan and build. Nothing to run yet
+- **Final temporary test: build one combined stick** — working · PC agent<br>Est. about 3-4 h from 13:10 ET with review<br>Must: Proof: branch, partial tests, separate pass/fail per part
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Does it need the second gear pass? Not to be built, and the second pass does not use it. It is not a step in PLAN-TO-INSTALL.md. Its own map is final only after two matching passes. Blocker: gear reading via the unit and Mac build. No ETA<br>Must: Proof: Linux tests and full check, SH4 build, ZIP, rev-code review; runs only on the owner's yes

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 12:40 AM. Made by `board.py`; do not edit this page.
+As of Dec 27, 12:49 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -35,6 +35,7 @@ As of Dec 27, 12:40 AM. Made by `board.py`; do not edit this page.
 - **Live screens step 4: performance screens to the mocks, with renders** — working · PC agent perf-screens<br>Started<br>Must: Proof: renders from real code beside each mock, differences listed, reviewer checks, you look
 - **Temporary live-value trial stick (rpm and coolant)** — working · CIC Mac support<br>Status screen added and reviewed; Mac rebuilding. It will ask your yes for the exact file. Parked only<br>Must: Proof: on the car, live rpm and coolant match the cluster; nothing written to the unit
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
+- **Freeze and the one full check** — working · PC agent fullcheck<br>Screens reviewed; folding them in, then the whole check script end to end<br>Must: Proof: full check green and an independent re-run agrees
 - **Confirmation stick: which missing values exist and can be proven before install** — working · CIC Mac support<br>Assigned at your request; table and estimate to come. Read-only; your yes before any stick<br>Must: Proof: table with evidence per value; reviewed stick; values compared with the cluster on the car
 - **Confirm every reading for first install: what exists, and one stationary confirmation stick** — working · no owner<br>Table and stick being built, about 3 hours from start. No stick write before review and owner yes
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
@@ -60,7 +61,6 @@ As of Dec 27, 12:40 AM. Made by `board.py`; do not edit this page.
 - **HUD: every stock display keeps working beside gear, rpm and boost** — to do · CIC PC lead<br>Study done (HUD-STOCK-COEXIST.md): none proven safe yet; music list and speed/cruise overlap unknown; values only publish while the CIC Deck screen is open. Fixes not started; car proof needs the parked test<br>Must: Proof: a table and design with a check per stock item (speed, cruise, wheel music list, arrows, warnings, limit), then the parked test on the car; owner checks
 - **HUD parked test needs a confirmed gear reading** — to do · CIC Mac support<br>Park confirmed: the unit's own reading matches the cable reads. N, R and D still to be read by the unit itself<br>Must: Proof: the unit itself reads the gearbox on the car and it matches the cluster
 - **HUD adds on top of the stock display: map stock areas, then place gear, rpm and boost only in free space** — to do · CIC Mac support<br>Stock program draws nothing on the HUD itself; free space unknown from the files. Needs a parked visit: HUD coding read and photos with guidance on, with your yes<br>Must: Proof: table of stock elements and free areas; design uses only free space; PC check per item; parked test on the car. Stock program file is never shared
-- **Freeze and the one full check** — to do · CIC PC lead<br>Blocked by screen fixes and their review. Estimate: done 3 to 4 hours from 00:30 ET<br>Must: Proof: full check green and an independent re-run agrees
 - **Performance screens: complete and redesigned** — to do · CIC PC lead<br>Built on a PC branch; not reviewed. Clear faults built, off, and refuses today. Audit running; fixes follow<br>Must: Proof: renders from real code at both sizes, features list, reviewer checks, you approve; Proof: renders from real code at both sizes; table of every image element; independent audit; you approve
 
 <details><summary>72 done or cancelled</summary>

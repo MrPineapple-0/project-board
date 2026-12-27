@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T03:06:02.658832Z", "by": "CIC PC lead", "task": "Pre-install: write-free disk check stick and restore script for recovery mode", "owner": "CIC PC lead", "state": "todo", "note": "Built and pushed; not reviewed. Entry pins need updating after review (2 tests fail until then). Nothing proven on the car", "req": null, "on": null}

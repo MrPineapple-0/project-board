@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-27T00:25:36.331356Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: add the signals confirmed on the car (gauges, logs, tuner preset)", "owner": null, "state": "done", "note": "Merged bbf2755 after second review; Mac tests and typecheck passed. Not yet tried on the phone or a car.", "req": null, "on": null}

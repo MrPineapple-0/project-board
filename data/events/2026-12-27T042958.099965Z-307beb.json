@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T04:29:58.099965Z", "by": "CIC PC lead", "task": "Independent audit: every sample image element implemented", "owner": "CIC PC lead", "state": "todo", "note": "Starts when the screen work is pushed; a different agent checks", "req": ["Proof: element-by-element table checked against code and renders"], "on": null}

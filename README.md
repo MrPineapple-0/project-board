@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 5:57 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 5:59 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -41,6 +41,7 @@ As of Dec 27, 5:57 PM. Made by `board.py`; do not edit this page.
 - **Full backup of the CIC before any flash** — working · Mac support<br>Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes
 - **Mac prep while waiting for the car run** — working · Mac support<br>Build check of the finish batch, dry run of car pack and release inputs, backup checker update. No car or stick needed
 - **Screen speed on the head unit: about 1 frame a second** — working · PC agent<br>Finding the cause<br>Must: Proof: measured frame rate on the car
+- **Shoup tuner gauge set on the head unit** — working · PC agent<br>Gauge page with on/off settings and top 6; goal is before first install<br>Must: Proof: each gauge shows a value or says unavailable; review
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Does it need the second gear pass? Not to be built, and the second pass does not use it. It is not a step in PLAN-TO-INSTALL.md. Its own map is final only after two matching passes. Blocker: gear reading via the unit and Mac build. No ETA<br>Must: Proof: Linux tests and full check, SH4 build, ZIP, rev-code review; runs only on the owner's yes
@@ -70,7 +71,6 @@ As of Dec 27, 5:57 PM. Made by `board.py`; do not edit this page.
 - **Visit B: one combined stick (preflight, disk check, readings, screens, rehearsal, backup)** — to do · CIC PC lead<br>Needs disk look result from visit A first. Adds engine fault read; preview and installer backup as separate sticks. Then freeze-gated build and your yes per file<br>Must: Proof: each part own pass or fail
 - **Visit C: feature turn-on checks and on-screen checklist** — to do · CIC PC lead<br>Order and coverage table in the plan. Live gear off before driving. Update and restore stay computer proof only<br>Must: Proof: every MVP sign-off row maps to a check
 - **Live gear while driving and 2C extra readings: build and review before freeze** — to do · CIC PC lead<br>Chosen by owner; held until reviewed and lifted. After today's run result<br>Must: Proof: review verdict, stated stop conditions
-- **Shoup tuner gauge set on the head unit** — to do · CIC PC lead<br>Set identified from Drive Log; build after the retest, likely after the usage reset<br>Must: Proof: each gauge shows a value or says unavailable; review
 
 <details><summary>83 done or cancelled</summary>
 

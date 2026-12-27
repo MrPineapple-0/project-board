@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T05:08:55.105271Z", "by": "CIC PC lead", "task": "Pre-install: write-free disk check stick and restore script for recovery mode", "owner": "CIC Mac support", "state": "working", "note": "Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven", "req": null, "on": null}

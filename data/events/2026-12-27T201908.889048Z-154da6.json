@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T20:19:08.889048Z", "by": "CIC PC lead", "task": "Full read-only backup of the head unit before flash", "owner": "Mac support", "state": "todo", "note": "Size check, status screen, review first. Your yes before any run", "req": ["Proof: size report, review, read and compare"], "on": null}

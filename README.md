@@ -19,6 +19,7 @@ As of Dec 26, 7:27 PM. Made by `board.py`; do not edit this page.
 - **Drive Log: one VIN rule for share buttons? Keep as now (Scan full VIN, Health check last 6, Faults none), or one rule**<br>Not changed. Does not block the build
 - **Drive Log: three verification choices (standard readings marked? demote on a disagreeing drive? thresholds ok?)**<br>Open since the drive-log verification work
 - **Drive Log: judge boost against pressure before throttle, or manifold pressure as now?**<br>Changes boost findings only
+- **Drive Log database goal: do E-series cars, coding data and state or block values count?**<br>Assumed no until answered
 
 ## CIC Deck — Car visit done: gear P N R D read. Stick install blocker fixed in code, not yet built or run on the car. Install stays NO-GO
 

@@ -56,14 +56,13 @@ As of Dec 27, 6:38 PM. Made by `board.py`; do not edit this page.
 - **HUD adds on top of the stock display: map stock areas, then place gear, rpm and boost only in free space** — to do · CIC Mac support<br>Stock program draws nothing on the HUD itself; free space unknown from the files. Needs a parked visit: HUD coding read and photos with guidance on, with your yes<br>Must: Proof: table of stock elements and free areas; design uses only free space; PC check per item; parked test on the car. Stock program file is never shared
 - **Requirements sign-off gate before any flash** — to do · PC agent<br>Table written; waits for the frozen code, then your sign-off<br>Must: Proof: every item has a state; deferrals carry your words
 - **Catch head-unit differences before a visit: car facts, test fakes, preflight** — to do · CIC PC lead<br>After today's visit; from the temporary-folder failure<br>Must: Proof: tests fail on the old script; preflight reports all failures
-- **Full read-only backup of the head unit before flash** — to do · Mac support<br>Size check, status screen, review first. Your yes before any run<br>Must: Proof: size report, review, read and compare
 - **After MVP (after the first flash install)** — to do · CIC PC lead<br>Not started until the first install is done
 - **Visit B: one combined stick (preflight, disk check, readings, screens, rehearsal, backup)** — to do · CIC PC lead<br>Needs disk look result from visit A first. Adds engine fault read; preview and installer backup as separate sticks. Then freeze-gated build and your yes per file<br>Must: Proof: each part own pass or fail
 - **Visit C: feature turn-on checks and on-screen checklist** — to do · CIC PC lead<br>Order and coverage table in the plan. Live gear off before driving. Update and restore stay computer proof only<br>Must: Proof: every MVP sign-off row maps to a check
 - **Live gear while driving and 2C extra readings: build and review before freeze** — to do · CIC PC lead<br>Chosen by owner; held until reviewed and lifted. After today's run result<br>Must: Proof: review verdict, stated stop conditions
 - **Standard scanner reads for lambda, trims, air flow, pedal** — to do · CIC PC lead<br>You approved adding them; starts after the gauge page<br>Must: Need: read-only, allowed-list, limits. Accept: review, no other request possible, values checked on the car
 
-<details><summary>93 done or cancelled</summary>
+<details><summary>94 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -158,6 +157,7 @@ As of Dec 27, 6:38 PM. Made by `board.py`; do not edit this page.
 - **Remaining steps to the final flash, with owner and time for each** — cancelled · CIC PC lead<br>Replaced by the install plan<br>Must: Proof: each step closed on its own row with its proof; the owner sees mocked screens and HUD with live data on the car
 - **Live screens step 1: accept this car's engine software version** — cancelled · PC agent engine-id<br>Not needed: the unit's own engine reply matches the existing data. The earlier mismatch finding was wrong<br>Must: Proof: only this version and the old one accepted; rpm and coolant plausible; reviewer checks
 - **Confirmation stick: which missing values exist and can be proven before install** — cancelled · CIC Mac support<br>Duplicate of 'Confirm every reading for first install'<br>Must: Proof: table with evidence per value; reviewed stick; values compared with the cluster on the car
+- **Full read-only backup of the head unit before flash** — cancelled · Mac support<br>Duplicate of: Full backup of the CIC before any flash<br>Must: Proof: size report, review, read and compare
 
 </details>
 

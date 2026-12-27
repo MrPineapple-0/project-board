@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 7:19 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 7:21 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -220,7 +220,6 @@ As of Dec 26, 7:19 PM. Made by `board.py`; do not edit this page.
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo<br>Must: Log and capture exist and channels are compared; checked by PC lead. Blocker: car visit and owner
 - **Build 35 to iPhone (after the next-build merges)** — waiting on PC merges of the next-build work · DRIVELOG · MAC · Lead<br>Owner's words as relayed by the Mac lead: 'add the signals and push to app'. Not said to the PC session directly. No build or CI run yet; Mac app stays closed with a car cable in until tap-to-connect is merged<br>Must: Installed build opens on the phone, checked by the owner. Blocker: merges, journeys
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — working · DRIVELOG · MAC · Lead<br>Full run Dec 26 read the whole list; no new confirmed readings, more answer with unknown meaning. Waiting on the PC's changes<br>Must: Tested on the simulated car; report has no VIN; Recording replays offline with no differences; Mac lead. ETA: next car session
-- **Next build: full journey run** — working · DRIVELOG · MAC · Lead<br>Final head c59bdb4; Mac lead running the full test and journey run<br>Must: All journeys pass or are listed as known gaps on the final commit; Mac lead. ETA: after the merges, today
 - **Next build: add the signals confirmed on the car (gauges, logs, tuner preset)** — working · DRIVELOG · PC · Lead<br>Reviewed and fixed (328a830). Mac typecheck asked. On the phone it applies after a Car check run in the app<br>Must: Tests and typecheck pass on the combined commit, then merged; Mac and PC leads. ETA: today
 - **Next build: show the relative pedal (0 at rest) instead of the raw pedal reading** — working · DRIVELOG · PC · Lead<br>Written and reviewed (38368b7): calculated 0-at-rest value. Mac typecheck asked<br>Must: Tests and typecheck pass and the phone shows 0 with foot off; owner check. ETA: merge today
 - **Next build: fixes from today's drive (slow boost sampling, raw names, fuel rail warnings)** — working · DRIVELOG · PC · Lead<br>Reviewed; all next-build work combined (bac2890). Mac typecheck asked, then merge<br>Must: Next drive log samples boost about once a second and names no raw codes; PC lead. ETA: merge today
@@ -228,6 +227,7 @@ As of Dec 26, 7:19 PM. Made by `board.py`; do not edit this page.
 - **GOAL: every public BMW database signal in the app, for every model in the database** — working · DRIVELOG · PC · Lead<br>Database 19,417 readable signals (289 engine-computer and module files); app bundles 997 definitions in 12 engine families plus the car's own file; car-checked 18 BMW signals, one family. 9 batches proposed. Per-model gap needs a coverage run on the Mac<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
+- **Next build: full journey run** — paused · DRIVELOG · MAC · Lead<br>Paused by the owner. Full run on c59bdb4 was stopped part way and must be restarted. Build 35 not made<br>Must: All journeys pass or are listed as known gaps on the final commit; Mac lead. ETA: after the merges, today
 
 <details><summary>73 done or cancelled</summary>
 

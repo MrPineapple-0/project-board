@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-27T00:30:16.356423Z", "by": "DRIVELOG · PC · Lead", "task": "Future: decode the answered but unknown readings from the car (with proof per item)", "owner": null, "state": "cancelled", "note": "Duplicate of the Mac lead's row on unknown-meaning readings; PC list is in docs/planning/signals-after-build35.md.", "req": null, "on": null}

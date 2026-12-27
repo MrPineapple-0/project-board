@@ -23,7 +23,7 @@ As of Dec 27, 5:08 PM. Made by `board.py`; do not edit this page.
 - **Drive Log database goal: do E-series cars, coding data and state or block values count?**<br>Assumed no until answered
 - **Full backup, not due yet (before the flash, after visit B is built): accept one read of the disk, or have a second compare pass added? A second pass roughly doubles disk reading time. Recommended: add it, the plan asked for read and compare**
 
-## CIC Deck — Final temporary test stick written, awaiting your run. Cable read gear P N R D earlier. Install stays NO-GO
+## CIC Deck — Live screens ran on the car and passed. Gear D blinks; fix before freeze. Install stays NO-GO
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>Blocker: final candidate review of merge conflicts, then the freeze (needs the gear reading). No date<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named; Proof: full check log on the final commit; rev-code re-runs independently

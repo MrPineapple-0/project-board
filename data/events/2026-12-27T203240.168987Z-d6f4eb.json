@@ -1,0 +1,1 @@
+{"p": "owner", "kind": "wait", "at": "2026-12-27T20:32:40.168987Z", "by": "CIC PC lead", "what": "Full backup, not due yet (before the flash, after visit B is built): accept one read of the disk, or have a second compare pass added? A second pass roughly doubles disk reading time. Recommended: add it, the plan asked for read and compare", "note": "", "close": null, "when": null}

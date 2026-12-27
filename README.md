@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 5:25 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 5:31 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -70,6 +70,7 @@ As of Dec 27, 5:25 PM. Made by `board.py`; do not edit this page.
 - **Visit B: one combined stick (preflight, disk check, readings, screens, rehearsal, backup)** — to do · CIC PC lead<br>Needs disk look result from visit A first. Adds engine fault read; preview and installer backup as separate sticks. Then freeze-gated build and your yes per file<br>Must: Proof: each part own pass or fail
 - **Visit C: feature turn-on checks and on-screen checklist** — to do · CIC PC lead<br>Order and coverage table in the plan. Live gear off before driving. Update and restore stay computer proof only<br>Must: Proof: every MVP sign-off row maps to a check
 - **Live gear while driving and 2C extra readings: build and review before freeze** — to do · CIC PC lead<br>Chosen by owner; held until reviewed and lifted. After today's run result<br>Must: Proof: review verdict, stated stop conditions
+- **Screen speed on the head unit: about 1 frame a second** — to do · CIC PC lead<br>Found in the Dec 27 test; fix before freeze<br>Must: Proof: measured frame rate on the car
 
 <details><summary>82 done or cancelled</summary>
 

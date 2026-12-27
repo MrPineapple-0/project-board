@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T20:14:25.275108Z", "by": "CIC PC lead", "task": "Catch head-unit differences before a visit: car facts, test fakes, preflight", "owner": "CIC PC lead", "state": "todo", "note": "After today's visit; from the temporary-folder failure", "req": ["Proof: tests fail on the old script; preflight reports all failures"], "on": null}

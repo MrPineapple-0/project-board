@@ -66,6 +66,7 @@ As of Dec 27, 3:30 PM. Made by `board.py`; do not edit this page.
 - **Final temporary test: one car visit** — to do · You<br>Combined stick, then disk look; parked in P<br>Must: Proof: results from the stick
 - **Catch head-unit differences before a visit: car facts, test fakes, preflight** — to do · CIC PC lead<br>After today's visit; from the temporary-folder failure<br>Must: Proof: tests fail on the old script; preflight reports all failures
 - **Full read-only backup of the head unit before flash** — to do · Mac support<br>Size check, status screen, review first. Your yes before any run<br>Must: Proof: size report, review, read and compare
+- **Visit B: one combined stick (preflight, disk check, readings, screens, rehearsal, backup)** — to do · CIC PC lead<br>Blocker: today's run result, then freeze and full check. Visit C is install<br>Must: Proof: each part own pass or fail
 
 <details><summary>80 done or cancelled</summary>
 

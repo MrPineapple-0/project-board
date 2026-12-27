@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 11:29 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 11:30 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -60,6 +60,7 @@ As of Dec 26, 11:29 PM. Made by `board.py`; do not edit this page.
 - **HUD parked test needs a confirmed gear reading** — to do · CIC Mac support<br>Park confirmed: the unit's own reading matches the cable reads. N, R and D still to be read by the unit itself<br>Must: Proof: the unit itself reads the gearbox on the car and it matches the cluster
 - **HUD adds on top of the stock display: map stock areas, then place gear, rpm and boost only in free space** — to do · CIC Mac support<br>Stock program draws nothing on the HUD itself; free space unknown from the files. Needs a parked visit: HUD coding read and photos with guidance on, with your yes<br>Must: Proof: table of stock elements and free areas; design uses only free space; PC check per item; parked test on the car. Stock program file is never shared
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — to do · CIC PC lead<br>Built and pushed; not reviewed. Entry pins need updating after review (2 tests fail until then). Nothing proven on the car<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
+- **Independent audit: every sample image element implemented** — to do · CIC PC lead<br>Starts when the screen work is pushed; a different agent checks<br>Must: Proof: element-by-element table checked against code and renders
 
 <details><summary>71 done or cancelled</summary>
 

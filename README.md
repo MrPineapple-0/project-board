@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 8:12 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:14 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -52,6 +52,7 @@ As of Dec 26, 8:12 PM. Made by `board.py`; do not edit this page.
 - **HUD proof on the car, including rpm** — to do · CIC PC lead<br>Blocker: gear not confirmed (the HUD draws nothing until it is), no install, no HUD run on the car<br>Must: Proof: car photos or film showing gear, rpm and boost in the HUD following the car, parked day and night then a drive; speed stays the factory readout; factory arrows and warnings intact. Checked by the owner and a reviewer of the photos
 - **Recovery mode: check the restore script works with the recovery image's tools; consider a boot counter** — to do · CIC PC lead<br>From Mac desk reading c178bf0a; some tools may be missing there. Before freeze<br>Must: Proof: each command the restore script uses is listed as present or replaced, with a PC test; reviewer checks. Boot counter: a written yes or no with reason
 - **Enable every confirmed signal in the CIC screens and car data** — to do · CIC PC lead<br>Waits on the unit's own read (probe run); nothing is confirmed on the unit yet. No date<br>Must: Proof: list of signals confirmed on the car, each enabled with a PC test; anything unconfirmed stays marked; reviewer checks
+- **Fix 4 test failures in the merged candidate** — to do · CIC PC lead<br>Merge was clean; 4 tests fail, so no full check yet. About 1 h<br>Must: Proof: those tests pass on the merged branch; a reviewer checks
 
 <details><summary>66 done or cancelled</summary>
 

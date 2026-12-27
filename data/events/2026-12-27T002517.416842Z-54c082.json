@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-27T00:25:17.416842Z", "by": "DRIVELOG · MAC · Lead", "task": "Next build: full journey run", "owner": null, "state": "paused", "note": "Pending. Unit tests passed (2093) on c59bdb4; journeys stopped part way, rerun all. Then report to PC.", "req": null, "on": null}

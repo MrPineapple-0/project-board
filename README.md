@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 5:07 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 5:08 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -35,7 +35,7 @@ As of Dec 27, 5:07 PM. Made by `board.py`; do not edit this page.
 - **Remaining steps to the final flash, with owner and time for each** — working · CIC PC lead<br>Replaced by the ordered computer tasks in docs/lead/PLAN-TO-INSTALL.md (13 steps with owners). No time estimates<br>Must: Proof: each step closed on its own row with its proof; the owner sees mocked screens and HUD with live data on the car
 - **Live screens step 4: performance screens to the mocks, with renders** — working · PC agent perf-screens<br>Started<br>Must: Proof: renders from real code beside each mock, differences listed, reviewer checks, you look
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
-- **One combined temporary test, then install; HUD next** — working · CIC PC lead<br>Dec 27: live-gear test written to the stick and verified, not run. Parked, engine idling, foot on brake while shifting, never moving. Disk look after, separate yes
+- **One combined temporary test, then install; HUD next** — working · CIC PC lead<br>Test passed on the car: readings and live screens. Gear D blinks; fixing before freeze
 - **Requirements sign-off gate before any flash** — working · PC agent<br>Table of every requirement and feature; then your sign-off. No flash before it<br>Must: Proof: every item has a state; deferrals carry your words
 - **Path to final flash** — working · CIC PC lead<br>Owner answers recorded Dec 27: backup read twice; removal test in the install visit; speed, boost, live gear on after install; extra readings on after review. PC lead to record and assign. Plan: docs/lead/PLAN-TO-INSTALL.md
 - **Full backup of the CIC before any flash** — working · Mac support<br>Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes

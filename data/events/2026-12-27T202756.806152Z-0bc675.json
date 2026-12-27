@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T20:27:56.806152Z", "by": "CIC PC lead", "task": "Full backup of the CIC before any flash", "owner": null, "state": null, "note": "Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes", "req": null, "on": null}

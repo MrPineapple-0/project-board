@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T20:13:20.822104Z", "by": "CIC PC lead", "task": "Requirements sign-off gate before any flash", "owner": "PC agent", "state": "working", "note": "Table of every requirement and feature; then your sign-off. No flash before it", "req": ["Proof: every item has a state; deferrals carry your words"], "on": null}

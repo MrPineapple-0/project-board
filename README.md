@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 5:18 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 5:19 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -37,7 +37,7 @@ As of Dec 27, 5:18 PM. Made by `board.py`; do not edit this page.
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
 - **One combined temporary test, then install; HUD next** — working · CIC PC lead<br>Test passed on the car: readings and live screens. Gear D blinks; fixing before freeze
 - **Requirements sign-off gate before any flash** — working · PC agent<br>Table of every requirement and feature; then your sign-off. No flash before it<br>Must: Proof: every item has a state; deferrals carry your words
-- **Path to final flash** — working · CIC PC lead<br>Owner: PC lead fixes open bugs and prepares the final test; disk look approved, to be written when the stick is back in the Mac
+- **Path to final flash** — working · CIC PC lead<br>Disk look written to the stick, not run. PC lead is fixing the open bugs; then freeze, then the combined final test
 - **Full backup of the CIC before any flash** — working · Mac support<br>Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes
 - **Finish before freeze: mock match, fuel level, unconfirmed marks, tune read checks** — working · PC agent<br>Fixing 5 test failures, the gear blink and the unsupported-car-data flag<br>Must: Proof: branch, partial tests, review verdict
 - **Mac prep while waiting for the car run** — working · Mac support<br>Build check of the finish batch, dry run of car pack and release inputs, backup checker update. No car or stick needed

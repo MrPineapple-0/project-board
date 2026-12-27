@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 1:47 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 2:13 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -36,7 +36,7 @@ As of Dec 27, 1:47 PM. Made by `board.py`; do not edit this page.
 - **Temporary live-value trial stick (rpm and coolant)** — working · CIC Mac support<br>Status screen added and reviewed; Mac rebuilding. It will ask your yes for the exact file. Parked only<br>Must: Proof: on the car, live rpm and coolant match the cluster; nothing written to the unit
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
 - **Confirm every reading for first install: what exists, and one stationary confirmation stick** — working · CIC Mac support<br>Reviewed and lifted 02:00 ET (D80). Waiting on your run order: trial stick first, then this one<br>Must: Proof: table with evidence per value; reviewed stick; values compared with the cluster on the car
-- **One combined temporary test, then install; HUD next** — working · CIC PC lead<br>Reviewed. Mac building files. Then your yes to the exact file
+- **One combined temporary test, then install; HUD next** — working · CIC PC lead<br>Dec 27: live-gear test written to the stick and verified, not run. Parked, engine idling, foot on brake while shifting, never moving. Disk look after, separate yes
 - **Final temporary test: Mac builds and writes the one stick** — working · Mac support<br>Building the files; write only after your yes<br>Must: Proof: ZIP SHA-256 and stick check
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check

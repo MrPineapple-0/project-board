@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 8:56 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:57 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -24,6 +24,7 @@ As of Dec 26, 8:56 PM. Made by `board.py`; do not edit this page.
 ## CIC Deck — Car visit done: gear P N R D read. Stick install blocker fixed in code, not yet built or run on the car. Install stays NO-GO
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
+- **HUD parked test needs a confirmed gear reading** — needs you · CIC Mac support<br>Cannot be settled without the car: probe version 4 run, then gear confirmation<br>Must: Proof: the unit itself reads the gearbox on the car and it matches the cluster
 - **Combined branch and the one full check** — waiting on the freeze · PC agent combined<br>Blocker: final candidate review of merge conflicts, then the freeze (needs the gear reading). No date<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named; Proof: full check log on the final commit; rev-code re-runs independently
 - **Gear reading** — working · CIC PC lead<br>Replay and driving logs cannot replace the second parked pass or the unit's own read: they cannot prove the labels repeat, the gear number while moving, or that the unit itself can read it (docs/lead/results/gear-replay-20261226.md; Drive Log data has no gearbox reads). Needs both<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
 - **Phase 2: parked visit, second gear pass and probe** — working · CIC Mac support<br>Second probe written and verified Dec 26, asks the gearbox too. Not run yet: parked only, engine off, no cable<br>Must: Proof: second P, R, N, D pass matches the first with the cluster filmed, and the probe report is saved. CIC PC lead checks the captures

@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-27T00:26:14.554527Z", "by": "DRIVELOG · MAC · Lead", "task": "After build 35: check boost on a real drive", "owner": "DRIVELOG · MAC · Lead", "state": "todo", "note": "Owner drives and logs; confirm boost is sampled about once a second and target moves.", "req": null, "on": null}

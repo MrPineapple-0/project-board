@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-27T00:18:02.658867Z", "by": "DRIVELOG · PC · Lead", "task": "Older leftover: permission screen moves on while the location prompt is up", "owner": null, "state": "done", "note": "Merged c59bdb4 after second review; Mac tests and typecheck passed. Not tried on a phone.", "req": null, "on": ""}

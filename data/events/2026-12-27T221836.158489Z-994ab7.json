@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T22:18:36.158489Z", "by": "CIC PC lead", "task": "Finish before freeze: mock match, fuel level, unconfirmed marks, tune read checks", "owner": "PC agent", "state": "working", "note": "Fixing 5 test failures, the gear blink and the unsupported-car-data flag", "req": null, "on": null}

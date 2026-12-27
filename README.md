@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 4:29 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 4:30 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -291,6 +291,7 @@ As of Dec 27, 4:29 PM. Made by `board.py`; do not edit this page.
 - **MVP exit 1: critical signals on every engine (MHD-style set)** — paused · DRIVELOG · PC · Lead<br>Owner Dec 27. Bundled gap: boost target missing in 3 engine families; BMW boost actual in only 2<br>Must: Every engine family has each critical signal or a named reason; every turbo engine has boost target and actual; actual reads past 22 psi
 - **MVP exit 2: self-test on first connect to a new engine** — paused · DRIVELOG · PC · Lead<br>Owner Dec 27. Parked, read-only. Design first<br>Must: Runs once per install and engine type; each signal answered, refused or implausible; no writes; tested on demo and owner car
 - **MVP exit 3: self-test report to server, one per install and engine type** — paused · DRIVELOG · PC · Lead<br>Owner Dec 27. No report has reached the server yet<br>Must: One report seen arriving from a real phone; duplicates not stored; consent and contents shown; no identifying data unless the owner chooses it
+- **MVP exit 4: release gate, all F and G series** — paused · DRIVELOG · PC · Lead<br>After the database batches and exits 1 to 3<br>Must: Support list per engine says confirmed, database only or missing; no open safety finding
 
 <details><summary>79 done or cancelled</summary>
 

@@ -289,6 +289,7 @@ As of Dec 27, 4:29 PM. Made by `board.py`; do not edit this page.
 - **Build 35 to iPhone (after the next-build merges)** — paused · DRIVELOG · MAC · Lead<br>Merges are done (c59bdb4). Needs the journey run, then the owner's ask. Then install and open on Mac<br>Must: Installed build opens on the phone, checked by the owner. Blocker: merges, journeys
 - **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Owner stopped Drive Log work Dec 26, close to usage limit. Do not restart without the owner<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead
 - **MVP exit 1: critical signals on every engine (MHD-style set)** — paused · DRIVELOG · PC · Lead<br>Owner Dec 27. Bundled gap: boost target missing in 3 engine families; BMW boost actual in only 2<br>Must: Every engine family has each critical signal or a named reason; every turbo engine has boost target and actual; actual reads past 22 psi
+- **MVP exit 2: self-test on first connect to a new engine** — paused · DRIVELOG · PC · Lead<br>Owner Dec 27. Parked, read-only. Design first<br>Must: Runs once per install and engine type; each signal answered, refused or implausible; no writes; tested on demo and owner car
 
 <details><summary>79 done or cancelled</summary>
 

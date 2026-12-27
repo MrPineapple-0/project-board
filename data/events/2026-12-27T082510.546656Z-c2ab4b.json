@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T08:25:10.546656Z", "by": "CIC PC lead", "task": "Freeze and the one full check", "owner": null, "state": null, "note": "Installer tests: 1 of 482 failed; only those parts are being rerun (not a second full run). Owner: PC agent fullcheck. Estimate about 04:00 ET", "req": null, "on": null}

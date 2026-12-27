@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 11:21 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 11:29 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -35,7 +35,7 @@ As of Dec 26, 11:21 PM. Made by `board.py`; do not edit this page.
 - **Live screens step 4: performance screens to the mocks, with renders** — working · PC agent perf-screens<br>Started<br>Must: Proof: renders from real code beside each mock, differences listed, reviewer checks, you look
 - **Temporary live-value trial stick (rpm and coolant)** — working · CIC Mac support<br>Status screen added and reviewed; Mac rebuilding. It will ask your yes for the exact file. Parked only<br>Must: Proof: on the car, live rpm and coolant match the cluster; nothing written to the unit
 - **Freeze and the one full check** — working · PC agent freeze<br>Started: review and merge the pre-install work, then the one full check<br>Must: Proof: full check green and an independent re-run agrees
-- **Performance screens: complete and redesigned** — working · PC agent screens<br>Peaks, timers, warning colours, clearer layout; renders for your approval<br>Must: Proof: renders from real code at both sizes, features list, reviewer checks, you approve
+- **Performance screens: complete and redesigned** — working · PC agent screens<br>Everything in your sample images, mocked and built, incl. fault clearing (off by default). Items without a data source get listed<br>Must: Proof: renders from real code at both sizes, features list, reviewer checks, you approve; Proof: renders from real code at both sizes; table of every image element; independent audit; you approve
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Does it need the second gear pass? Not to be built, and the second pass does not use it. It is not a step in PLAN-TO-INSTALL.md. Its own map is final only after two matching passes. Blocker: gear reading via the unit and Mac build. No ETA<br>Must: Proof: Linux tests and full check, SH4 build, ZIP, rev-code review; runs only on the owner's yes

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 6:11 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 6:14 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -41,7 +41,6 @@ As of Dec 27, 6:11 PM. Made by `board.py`; do not edit this page.
 - **Full backup of the CIC before any flash** — working · Mac support<br>Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes
 - **Mac prep while waiting for the car run** — working · Mac support<br>Build check of the finish batch, dry run of car pack and release inputs, backup checker update. No car or stick needed
 - **Screen speed on the head unit: about 1 frame a second** — working · PC agent<br>Finding the cause<br>Must: Proof: measured frame rate on the car
-- **Shoup tuner gauge set on the head unit** — working · CIC PC lead<br>Built, reviewed, merged; host tests only; waiting on your choice about unproven readings<br>Must: Proof: each gauge shows a value or says unavailable; review; Need: page of all gauges, on/off settings, saved top 6, unconfirmed marks, Unavailable where no route. Accept: tests, review, values or Unavailable on the car, top 6 first
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Does it need the second gear pass? Not to be built, and the second pass does not use it. It is not a step in PLAN-TO-INSTALL.md. Its own map is final only after two matching passes. Blocker: gear reading via the unit and Mac build. No ETA<br>Must: Proof: Linux tests and full check, SH4 build, ZIP, rev-code review; runs only on the owner's yes
@@ -73,7 +72,7 @@ As of Dec 27, 6:11 PM. Made by `board.py`; do not edit this page.
 - **Live gear while driving and 2C extra readings: build and review before freeze** — to do · CIC PC lead<br>Chosen by owner; held until reviewed and lifted. After today's run result<br>Must: Proof: review verdict, stated stop conditions
 - **Standard scanner reads for lambda, trims, air flow, pedal** — to do · CIC PC lead<br>You approved adding them; starts after the gauge page<br>Must: Need: read-only, allowed-list, limits. Accept: review, no other request possible, values checked on the car
 
-<details><summary>83 done or cancelled</summary>
+<details><summary>84 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -151,6 +150,7 @@ As of Dec 27, 6:11 PM. Made by `board.py`; do not edit this page.
 - **Final temporary test: Mac builds and writes the one stick** — done, unchecked · Mac support<br>Written and run<br>Must: Proof: ZIP SHA-256 and stick check
 - **Final temporary test: one car visit** — done, unchecked · You<br>Ran Dec 27; passed<br>Must: Proof: results from the stick
 - **Finish before freeze: mock match, fuel level, unconfirmed marks, tune read checks** — done, unchecked · PC agent<br>Fixed and reviewed; not yet tried on the car<br>Must: Proof: branch, partial tests, review verdict
+- **Shoup tuner gauge set on the head unit** — done, unchecked · CIC PC lead<br>Merged; you chose to include unproven readings, starred, in the first install. Not yet tried on the car<br>Must: Proof: each gauge shows a value or says unavailable; review; Need: page of all gauges, on/off settings, saved top 6, unconfirmed marks, Unavailable where no route. Accept: tests, review, values or Unavailable on the car, top 6 first
 - **Probe stick, value reads, car data lists** — cancelled · CIC PC lead<br>Duplicate. Probe stick is kept in 'Phase 1: probe stick so the unit reads rpm, coolant, gear itself'; value reads and car data lists are kept in that row and 'Phase 3: car pack, freeze, checks, install files'
 - **Freeze, install files, visit 2** — cancelled · CIC PC lead<br>No date; NO-GO. Frozen code builds on PC and Mac. Still needed: owner's trial runs, coding backup, proven disk check, recovery accepted
 - **Prepare rehearsal stick version 9** — cancelled · CIC PC lead<br>Duplicate of the PC lead's row 'Rehearsal stick version 9'

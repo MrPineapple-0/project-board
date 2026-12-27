@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T02:54:42.048259Z", "by": "CIC PC lead", "task": "Freeze and the one full check", "owner": "CIC PC lead", "state": "todo", "note": "Runs after your trial run, so a change from the trial does not waste it", "req": ["Proof: full check green and an independent re-run agrees"], "on": null}

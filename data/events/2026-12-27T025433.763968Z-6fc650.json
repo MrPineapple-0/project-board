@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T02:54:33.763968Z", "by": "CIC PC lead", "task": "Pre-install: write-free disk check stick and restore script for recovery mode", "owner": "PC agent preinstall", "state": "working", "note": "Started", "req": ["Proof: PC tests; refuses when something is missing; reviewer checks"], "on": null}

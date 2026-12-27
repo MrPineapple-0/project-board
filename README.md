@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:54 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 10:06 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -34,7 +34,6 @@ As of Dec 26, 9:54 PM. Made by `board.py`; do not edit this page.
 - **Remaining steps to the final flash, with owner and time for each** — working · CIC PC lead<br>12 steps in docs/lead/PLAN-TO-INSTALL.md. PC work about 1 to 3 h per item plus one full check; car steps have no date (need your visit and yes; speed, boost and gear number need a drive)<br>Must: Proof: each step closed on its own row with its proof; the owner sees mocked screens and HUD with live data on the car
 - **Live screens step 4: performance screens to the mocks, with renders** — working · PC agent perf-screens<br>Started<br>Must: Proof: renders from real code beside each mock, differences listed, reviewer checks, you look
 - **Temporary live-value trial stick (rpm and coolant)** — working · CIC Mac support<br>Building; the Mac will ask your yes for the exact file. Parked only<br>Must: Proof: on the car, live rpm and coolant match the cluster; nothing written to the unit
-- **Pre-install: write-free disk check stick and restore script for recovery mode** — working · PC agent preinstall<br>Started<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Does it need the second gear pass? Not to be built, and the second pass does not use it. It is not a step in PLAN-TO-INSTALL.md. Its own map is final only after two matching passes. Blocker: gear reading via the unit and Mac build. No ETA<br>Must: Proof: Linux tests and full check, SH4 build, ZIP, rev-code review; runs only on the owner's yes
@@ -58,6 +57,7 @@ As of Dec 26, 9:54 PM. Made by `board.py`; do not edit this page.
 - **HUD: every stock display keeps working beside gear, rpm and boost** — to do · CIC PC lead<br>Study done (HUD-STOCK-COEXIST.md): none proven safe yet; music list and speed/cruise overlap unknown; values only publish while the CIC Deck screen is open. Fixes not started; car proof needs the parked test<br>Must: Proof: a table and design with a check per stock item (speed, cruise, wheel music list, arrows, warnings, limit), then the parked test on the car; owner checks
 - **HUD parked test needs a confirmed gear reading** — to do · CIC Mac support<br>Park confirmed: the unit's own reading matches the cable reads. N, R and D still to be read by the unit itself<br>Must: Proof: the unit itself reads the gearbox on the car and it matches the cluster
 - **HUD adds on top of the stock display: map stock areas, then place gear, rpm and boost only in free space** — to do · CIC Mac support<br>Stock program draws nothing on the HUD itself; free space unknown from the files. Needs a parked visit: HUD coding read and photos with guidance on, with your yes<br>Must: Proof: table of stock elements and free areas; design uses only free space; PC check per item; parked test on the car. Stock program file is never shared
+- **Pre-install: write-free disk check stick and restore script for recovery mode** — to do · CIC PC lead<br>Built and pushed; not reviewed. Entry pins need updating after review (2 tests fail until then). Nothing proven on the car<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
 - **Freeze and the one full check** — to do · CIC PC lead<br>Runs after your trial run, so a change from the trial does not waste it<br>Must: Proof: full check green and an independent re-run agrees
 
 <details><summary>71 done or cancelled</summary>

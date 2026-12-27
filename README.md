@@ -221,7 +221,7 @@ As of Dec 26, 7:26 PM. Made by `board.py`; do not edit this page.
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
 - **Mac check: Faults bar with scan results** — to do · DRIVELOG · MAC · Lead<br>Not checked: the demo scan button stays off while the demo car moves
-- **After build 35: check boost on a real drive** — to do · no owner<br>Future: owner drives, log in the app; confirm actual boost is sampled and target moves under load
+- **After build 35: check boost on a real drive** — to do · DRIVELOG · MAC · Lead<br>Owner drives and logs; confirm boost is sampled about once a second and target moves
 - **Tuner fields still unconfirmed** — to do · no owner<br>Future: wastegate base/P/D, MSV duration, fuel mode, torque limiter not found; ignition angles to sample while revving
 - **Identify unknown-meaning engine readings** — to do · no owner<br>Future: sample them at a car visit with the engine changing state, parked
 - **Old agent folders with uncommitted edits on the Mac** — to do · no owner<br>Future: five old folders, left untouched; owner or their sessions to decide keep or drop

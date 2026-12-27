@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T02:52:42.403449Z", "by": "CIC PC lead", "task": "Live screens step 2: fix 4 failing tests and merge trial, address and HUD changes", "owner": "PC review agent", "state": null, "note": "Merged and pushed, partial tests pass; independent review running; Mac building the trial stick. Full check not run", "req": null, "on": null}

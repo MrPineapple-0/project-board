@@ -58,6 +58,7 @@ As of Dec 26, 9:54 PM. Made by `board.py`; do not edit this page.
 - **HUD: every stock display keeps working beside gear, rpm and boost** — to do · CIC PC lead<br>Study done (HUD-STOCK-COEXIST.md): none proven safe yet; music list and speed/cruise overlap unknown; values only publish while the CIC Deck screen is open. Fixes not started; car proof needs the parked test<br>Must: Proof: a table and design with a check per stock item (speed, cruise, wheel music list, arrows, warnings, limit), then the parked test on the car; owner checks
 - **HUD parked test needs a confirmed gear reading** — to do · CIC Mac support<br>Park confirmed: the unit's own reading matches the cable reads. N, R and D still to be read by the unit itself<br>Must: Proof: the unit itself reads the gearbox on the car and it matches the cluster
 - **HUD adds on top of the stock display: map stock areas, then place gear, rpm and boost only in free space** — to do · CIC Mac support<br>Stock program draws nothing on the HUD itself; free space unknown from the files. Needs a parked visit: HUD coding read and photos with guidance on, with your yes<br>Must: Proof: table of stock elements and free areas; design uses only free space; PC check per item; parked test on the car. Stock program file is never shared
+- **Freeze and the one full check** — to do · CIC PC lead<br>Runs after your trial run, so a change from the trial does not waste it<br>Must: Proof: full check green and an independent re-run agrees
 
 <details><summary>71 done or cancelled</summary>
 

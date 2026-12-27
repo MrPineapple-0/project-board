@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T02:36:13.471744Z", "by": "CIC PC lead", "task": "Live screens step 4: performance screens to the mocks, with renders", "owner": "PC agent perf-screens", "state": "working", "note": "Started", "req": ["Proof: renders from real code beside each mock, differences listed, reviewer checks, you look"], "on": null}

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 3:34 AM. Made by `board.py`; do not edit this page.
+As of Dec 27, 4:35 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -127,7 +127,7 @@ As of Dec 27, 3:34 AM. Made by `board.py`; do not edit this page.
 - **HUD: stock displays always win (design and code)** — done, unchecked · PC agent hud-coexist<br>d65dc198: reviewed, endless-polling fix added, PC tests only, not merged. Old values may stay on the HUD when guidance state is unknown. Stock positions and music list are car-only<br>Must: Proof: PC tests for yield rules, reviewer checks; then the parked test per item
 - **HUD: values keep publishing with the CIC Deck screen closed** — done, unchecked · PC agent hud-coexist<br>d65dc198: reviewed, endless-polling fix added, PC tests only, not merged. Old values may stay on the HUD when guidance state is unknown. Stock positions and music list are car-only<br>Must: Proof: PC test shows publishing with the screen closed and gates unchanged; reviewer checks
 - **Live screens step 2: fix 4 failing tests and merge trial, address and HUD changes** — done, unchecked · PC review agent<br>1a37d285, reviewed; partial tests pass; not merged into the integration branch; full check not run<br>Must: Proof: the 4 tests pass, merge reviewed, no safety check loosened
-- **Freeze and the one full check** — done, unchecked · PC agent fullcheck<br>Ran end to end: 3 test failures, fixed; failed parts rerun and pass. Not rerun whole. Mac builds not yet checked<br>Must: Proof: full check green and an independent re-run agrees
+- **Freeze and the one full check** — done, unchecked · PC agent fullcheck<br>Ran end to end; failures fixed. Mac builds match at 91b224ce after one reviewed pin; mksh passes. Not yet packaged<br>Must: Proof: full check green and an independent re-run agrees
 - **Performance screens: complete and redesigned** — done, unchecked · CIC PC lead<br>Audit fixes reviewed; on the candidate branch. Unproven values starred; needs your look and the car<br>Must: Proof: renders from real code at both sizes, features list, reviewer checks, you approve; Proof: renders from real code at both sizes; table of every image element; independent audit; you approve
 - **Independent audit: every sample image element implemented** — done, unchecked · PC agent audit<br>Done: screens not fully implemented; fixes being made (screens-audit report)<br>Must: Proof: element-by-element table checked against code and renders
 - **Probe stick, value reads, car data lists** — cancelled · CIC PC lead<br>Duplicate. Probe stick is kept in 'Phase 1: probe stick so the unit reads rpm, coolant, gear itself'; value reads and car data lists are kept in that row and 'Phase 3: car pack, freeze, checks, install files'

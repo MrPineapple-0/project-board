@@ -1,11 +1,10 @@
 # Project board
 
-As of Dec 26, 7:02 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 7:03 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
 - **Read Application S/W, H/W Version and Parts Number off the radio's own ECU Information screen: ignition on, radio off, hold RADIO+MEDIA+MENU, pick 3**<br>Zero risk, zero tools, already queued; owner said this will have to be tomorrow - noted, not blocking other work meanwhile. This is a version/part-number check, not something that settles RAM size by itself - no public source or on-screen/USB/label method answers RAM size (32+16MB vs 64+64MB) or bus width directly; the Parts Number might be cross-referenced to a known hardware spec sheet later, but that is not confirmed yet. Directly unblocks the board's M7 gate row (RAM/CPU fit decision) and the paused decoder-speed-research row; also blocks the CarPlay-image design. The radio stays in the dash, no spare exists for this purpose, and the owner has said he cannot pull it himself
-- **Drive Log: check the Mac screen for a pop-up blocking the Drive Log window**<br>The Mac build shows no window; the screen recheck waits on it
 
 ## Yours later, not yet
 
@@ -306,7 +305,7 @@ As of Dec 26, 7:02 PM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>48 closed items you were asked for</summary>
+<details><summary>49 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Cable test at the car (Park, then in gear)**<br>Done 26 December: P, N, R, D read with cluster confirmed, no warnings
@@ -356,5 +355,6 @@ As of Dec 26, 7:02 PM. Made by `board.py`; do not edit this page.
 - **Drive Log: use your car's own floored pedal reading for full-throttle rules? Yes or no**<br>Owner: 'yes, use my car's floored value'
 - **Drive Log: merge the cable-bench temporary-list readings, or leave unmerged?**<br>Owner delegated to Oversight: 'Decide and deliver for me'
 - **Drive Log: choose any older items to put in the next build**<br>Owner delegated to Oversight: 'Decide and deliver for me'
+- **Drive Log: check the Mac screen for a pop-up blocking the Drive Log window**<br>Mac lead reports the pop-up was answered
 
 </details>

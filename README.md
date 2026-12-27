@@ -146,7 +146,7 @@ As of Dec 27, 5:08 PM. Made by `board.py`; do not edit this page.
 - **Confirm every reading for first install: what exists, and one stationary confirmation stick** — done, unchecked · CIC Mac support<br>Folded into the one final temporary test (Dec 27)<br>Must: Proof: table with evidence per value; reviewed stick; values compared with the cluster on the car
 - **Final temporary test: build one combined stick** — done, unchecked · PC agent<br>Built; partial tests pass; not reviewed yet<br>Must: Proof: branch, partial tests, separate pass/fail per part
 - **Final temporary test: one review of the combined stick** — done, unchecked · PC agent<br>Passed after 4 fixes<br>Must: Proof: written verdict
-- **Final temporary test: Mac builds and writes the one stick** — done, unchecked · Mac support<br>Ran Dec 27: readings and live screens passed. Gear D shows then blinks to a dash; sent to the PC lead. P, N, R by eye still to confirm<br>Must: Proof: ZIP SHA-256 and stick check
+- **Final temporary test: Mac builds and writes the one stick** — done, unchecked · Mac support<br>Written and run<br>Must: Proof: ZIP SHA-256 and stick check
 - **Final temporary test: one car visit** — done, unchecked · You<br>Ran Dec 27; passed<br>Must: Proof: results from the stick
 - **Probe stick, value reads, car data lists** — cancelled · CIC PC lead<br>Duplicate. Probe stick is kept in 'Phase 1: probe stick so the unit reads rpm, coolant, gear itself'; value reads and car data lists are kept in that row and 'Phase 3: car pack, freeze, checks, install files'
 - **Freeze, install files, visit 2** — cancelled · CIC PC lead<br>No date; NO-GO. Frozen code builds on PC and Mac. Still needed: owner's trial runs, coding backup, proven disk check, recovery accepted

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 7:28 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 7:29 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -240,6 +240,7 @@ As of Dec 26, 7:28 PM. Made by `board.py`; do not edit this page.
 - **Database signals batch 1: show each reading's source wherever listed, recorded or exported** — to do · DRIVELOG · PC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Owner: 'Show as database'<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Database signals batch 2: add the signals missing from the reads file** — to do · DRIVELOG · MAC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Signing needs the owner's word<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Database signals batch 3: gearbox, battery and motor readings as gauges and in recordings** — to do · DRIVELOG · PC · Lead<br>Future: after build 35. ETA set when the batch before it closes<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
+- **Database signals batch 4: other control units selectable and recordable (design first)** — to do · DRIVELOG · PC · Lead<br>Future: after build 35. ETA set when the batch before it closes<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — paused · DRIVELOG · MAC · Lead<br>Scans done Dec 26; no new readings proven. Rest waits for a car visit<br>Must: Tested on the simulated car; report has no VIN; Recording replays offline with no differences; Mac lead. ETA: next car session
 - **Next build: full journey run** — paused · DRIVELOG · MAC · Lead<br>Rerun all journeys on c59bdb4: about 50 min from earlier runs, plus reruns of any failure. Build 35 after, about 15 min<br>Must: All journeys pass or are listed as known gaps on the final commit; Mac lead. ETA: after the merges, today
 - **One current next-build list (in, out or already fixed), with stale docs corrected** — paused · DRIVELOG · PC · Lead<br>Paused Dec 26 on the owner's word; resume on the owner's word. All build 35 work is merged; full run stopped part way, no result<br>Must: Document matches the board after the merges; PC lead. ETA: today

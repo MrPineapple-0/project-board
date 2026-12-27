@@ -5,6 +5,7 @@ As of Dec 27, 3:32 PM. Made by `board.py`; do not edit this page.
 ## Waiting on you now
 
 - **Read Application S/W, H/W Version and Parts Number off the radio's own ECU Information screen: ignition on, radio off, hold RADIO+MEDIA+MENU, pick 3**<br>Zero risk, zero tools, already queued; owner said this will have to be tomorrow - noted, not blocking other work meanwhile. This is a version/part-number check, not something that settles RAM size by itself - no public source or on-screen/USB/label method answers RAM size (32+16MB vs 64+64MB) or bus width directly; the Parts Number might be cross-referenced to a known hardware spec sheet later, but that is not confirmed yet. Directly unblocks the board's M7 gate row (RAM/CPU fit decision) and the paused decoder-speed-research row; also blocks the CarPlay-image design. The radio stays in the dash, no spare exists for this purpose, and the owner has said he cannot pull it himself
+- **Full backup, not due yet (before the flash, after visit B is built): accept one read of the disk, or have a second compare pass added? A second pass roughly doubles disk reading time. Recommended: add it, the plan asked for read and compare**
 
 ## Yours later, not yet
 

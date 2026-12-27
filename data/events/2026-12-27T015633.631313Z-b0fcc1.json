@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T01:56:33.631313Z", "by": "CIC PC lead", "task": "HUD: values keep publishing with the CIC Deck screen closed", "owner": "PC agent hud-coexist", "state": "working", "note": "ETA about 45 min; car proof later", "req": ["Proof: PC test shows publishing with the screen closed and gates unchanged; reviewer checks"], "on": null}

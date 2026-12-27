@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 2:21 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 3:13 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -38,6 +38,7 @@ As of Dec 27, 2:21 PM. Made by `board.py`; do not edit this page.
 - **Confirm every reading for first install: what exists, and one stationary confirmation stick** — working · CIC Mac support<br>Reviewed and lifted 02:00 ET (D80). Waiting on your run order: trial stick first, then this one<br>Must: Proof: table with evidence per value; reviewed stick; values compared with the cluster on the car
 - **One combined temporary test, then install; HUD next** — working · CIC PC lead<br>Dec 27: live-gear test written to the stick and verified, not run. Parked, engine idling, foot on brake while shifting, never moving. Disk look after, separate yes
 - **Final temporary test: Mac builds and writes the one stick** — working · Mac support<br>Building the files; write only after your yes<br>Must: Proof: ZIP SHA-256 and stick check
+- **Path to final flash** — working · no owner<br>Due now: final temporary test on the car (written, not run). Then disk look, fixes, prevention checks, freeze and full check, rehearsal, requirements sign-off, backups, flash decision, HUD and drive. Full list: docs/lead/PLAN-TO-INSTALL.md
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Does it need the second gear pass? Not to be built, and the second pass does not use it. It is not a step in PLAN-TO-INSTALL.md. Its own map is final only after two matching passes. Blocker: gear reading via the unit and Mac build. No ETA<br>Must: Proof: Linux tests and full check, SH4 build, ZIP, rev-code review; runs only on the owner's yes

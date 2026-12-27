@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:19 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:20 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -32,7 +32,6 @@ As of Dec 26, 9:19 PM. Made by `board.py`; do not edit this page.
 - **Build the temporary stick trial with live rpm and coolant (build and PC tests only)** — working · PC review agent<br>Built and PC tested (14a77bb3); under review, ETA about 20 min. Then Mac build parts. Before a run the owner is shown the exact file, what it sends and how to undo it<br>Must: Proof: criteria T1 to T12 in TEMP-TRIAL-ACCEPTANCE.md met on host, commit and test log named; independent review. No stick or car; Proof: PC tests per acceptance list pass and an independent PC review says mergeable. Car proof only after your yes
 - **Engine identity on this car does not match the car data: find which engine file it is** — working · CIC Mac support<br>Found: same engine file, a second software index the pack tool does not list. Next: accept it from a sourced, private list and confirm each reading for it. Not started<br>Must: Proof: a sourced mapping from the engine reply to its definition file, decode confirmed for it, reviewer checks; until then no live values
 - **Remaining steps to the final flash, with owner and time for each** — working · CIC PC lead<br>12 steps in docs/lead/PLAN-TO-INSTALL.md. PC work about 1 to 3 h per item plus one full check; car steps have no date (need your visit and yes; speed, boost and gear number need a drive)<br>Must: Proof: each step closed on its own row with its proof; the owner sees mocked screens and HUD with live data on the car
-- **HUD adds on top of the stock display: map stock areas, then place gear, rpm and boost only in free space** — working · CIC Mac support<br>Stock areas mapped from the unit's software. Free space still unknown: no positions in the files. Needs HUD settings read-out and parked photos<br>Must: Proof: table of stock elements and free areas; design uses only free space; PC check per item; parked test on the car. Stock program file is never shared
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Does it need the second gear pass? Not to be built, and the second pass does not use it. It is not a step in PLAN-TO-INSTALL.md. Its own map is final only after two matching passes. Blocker: gear reading via the unit and Mac build. No ETA<br>Must: Proof: Linux tests and full check, SH4 build, ZIP, rev-code review; runs only on the owner's yes
@@ -55,6 +54,7 @@ As of Dec 26, 9:19 PM. Made by `board.py`; do not edit this page.
 - **Fix 4 test failures in the merged candidate** — to do · CIC PC lead<br>Merge was clean; 4 tests fail, so no full check yet. About 1 h<br>Must: Proof: those tests pass on the merged branch; a reviewer checks
 - **HUD: every stock display keeps working beside gear, rpm and boost** — to do · CIC PC lead<br>Study done (HUD-STOCK-COEXIST.md): none proven safe yet; music list and speed/cruise overlap unknown; values only publish while the CIC Deck screen is open. Fixes not started; car proof needs the parked test<br>Must: Proof: a table and design with a check per stock item (speed, cruise, wheel music list, arrows, warnings, limit), then the parked test on the car; owner checks
 - **HUD parked test needs a confirmed gear reading** — to do · CIC Mac support<br>Park confirmed: the unit's own reading matches the cable reads. N, R and D still to be read by the unit itself<br>Must: Proof: the unit itself reads the gearbox on the car and it matches the cluster
+- **HUD adds on top of the stock display: map stock areas, then place gear, rpm and boost only in free space** — to do · CIC Mac support<br>Stock program draws nothing on the HUD itself; free space unknown from the files. Needs a parked visit: HUD coding read and photos with guidance on, with your yes<br>Must: Proof: table of stock elements and free areas; design uses only free space; PC check per item; parked test on the car. Stock program file is never shared
 
 <details><summary>69 done or cancelled</summary>
 

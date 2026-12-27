@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 4:35 AM. Made by `board.py`; do not edit this page.
+As of Dec 27, 5:25 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -131,7 +131,7 @@ As of Dec 27, 4:35 AM. Made by `board.py`; do not edit this page.
 - **Performance screens: complete and redesigned** — done, unchecked · CIC PC lead<br>Audit fixes reviewed; on the candidate branch. Unproven values starred; needs your look and the car<br>Must: Proof: renders from real code at both sizes, features list, reviewer checks, you approve; Proof: renders from real code at both sizes; table of every image element; independent audit; you approve
 - **Independent audit: every sample image element implemented** — done, unchecked · PC agent audit<br>Done: screens not fully implemented; fixes being made (screens-audit report)<br>Must: Proof: element-by-element table checked against code and renders
 - **Probe stick, value reads, car data lists** — cancelled · CIC PC lead<br>Duplicate. Probe stick is kept in 'Phase 1: probe stick so the unit reads rpm, coolant, gear itself'; value reads and car data lists are kept in that row and 'Phase 3: car pack, freeze, checks, install files'
-- **Freeze, install files, visit 2** — cancelled · CIC PC lead<br>Duplicate. Kept in 'Phase 3: car pack, freeze, checks, install files' and 'Phase 4: install visit' (backup and ISTA fallback are on Phase 4)
+- **Freeze, install files, visit 2** — cancelled · CIC PC lead<br>No date; NO-GO. Frozen code builds on PC and Mac. Still needed: owner's trial runs, coding backup, proven disk check, recovery accepted
 - **Prepare rehearsal stick version 9** — cancelled · CIC PC lead<br>Duplicate of the PC lead's row 'Rehearsal stick version 9'
 - **Gear follow-ups: timeout shows dashes, late reply could count as current** — cancelled · CIC PC lead<br>Duplicate. Both items are acceptance lines on 'Installer and car-data support for the gear selector, and review follow-ups'
 - **Proposed look-only trial from stick: gauge pages with demo values, 60 s, parked, engine off** — cancelled · CIC PC lead<br>Replaced: live values are required. Kept row: 'Build the temporary stick trial with live rpm and coolant (build and PC tests only)'

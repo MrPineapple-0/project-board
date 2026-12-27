@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 3:22 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 3:23 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -36,7 +36,7 @@ As of Dec 27, 3:22 PM. Made by `board.py`; do not edit this page.
 - **One combined temporary test, then install; HUD next** — working · CIC PC lead<br>Dec 27: live-gear test written to the stick and verified, not run. Parked, engine idling, foot on brake while shifting, never moving. Disk look after, separate yes
 - **Final temporary test: Mac builds and writes the one stick** — working · Mac support<br>Fixed file written and verified Dec 27; not run. Waiting for the car run<br>Must: Proof: ZIP SHA-256 and stick check
 - **Requirements sign-off gate before any flash** — working · PC agent<br>Table of every requirement and feature; then your sign-off. No flash before it<br>Must: Proof: every item has a state; deferrals carry your words
-- **Path to final flash** — working · no owner<br>Due now: final temporary test on the car (written, not run). Then disk look, fixes, prevention checks, freeze and full check, rehearsal, requirements sign-off, backups, flash decision, HUD and drive. Full list: docs/lead/PLAN-TO-INSTALL.md
+- **Path to final flash** — working · CIC PC lead<br>No date. Blocker: your result from the written test stick
 - **Full backup of the CIC before any flash** — working · no owner<br>Required before the flash (Dec 27). Maps and music included. Still needs: size check on the car, review, status screen, a separate yes. PC lead asked to assign
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check

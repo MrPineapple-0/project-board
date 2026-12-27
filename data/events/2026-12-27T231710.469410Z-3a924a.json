@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T23:17:10.469410Z", "by": "CIC · MAC · Support", "task": "Path to final flash", "owner": null, "state": "working", "note": "Gear retest ran Dec 27: car read D, P and N (R not yet). Screen was much slower than the earlier run, so values blink; must be fixed before the freeze.", "req": null, "on": null}

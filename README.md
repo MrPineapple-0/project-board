@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 3:25 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 3:27 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -37,7 +37,7 @@ As of Dec 27, 3:25 PM. Made by `board.py`; do not edit this page.
 - **Final temporary test: Mac builds and writes the one stick** — working · Mac support<br>Fixed file written and verified Dec 27; not run. Waiting for the car run<br>Must: Proof: ZIP SHA-256 and stick check
 - **Requirements sign-off gate before any flash** — working · PC agent<br>Table of every requirement and feature; then your sign-off. No flash before it<br>Must: Proof: every item has a state; deferrals carry your words
 - **Path to final flash** — working · CIC PC lead<br>No date. Blocker: your result from the written test stick
-- **Full backup of the CIC before any flash** — working · Mac support<br>Being built. Blocker: size check on the car, then review and your yes
+- **Full backup of the CIC before any flash** — working · Mac support<br>Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes
 - **Finish before freeze: mock match, fuel level, unconfirmed marks, tune read checks** — working · PC agent<br>One batch, then one review; HUD moves after install<br>Must: Proof: branch, partial tests, review verdict
 - **After MVP (after the first flash install)** — working · no owner<br>Later, not blocking the first install: HUD, range and consumption, lamp states, faults of other modules, tune live control, other cars, package manager, DPF page, confirming speed/boost/gear number by driving
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check

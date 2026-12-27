@@ -1,10 +1,11 @@
 # Project board
 
-As of Dec 26, 7:39 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 7:41 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
 - **Read Application S/W, H/W Version and Parts Number off the radio's own ECU Information screen: ignition on, radio off, hold RADIO+MEDIA+MENU, pick 3**<br>Zero risk, zero tools, already queued; owner said this will have to be tomorrow - noted, not blocking other work meanwhile. This is a version/part-number check, not something that settles RAM size by itself - no public source or on-screen/USB/label method answers RAM size (32+16MB vs 64+64MB) or bus width directly; the Parts Number might be cross-referenced to a known hardware spec sheet later, but that is not confirmed yet. Directly unblocks the board's M7 gate row (RAM/CPU fit decision) and the paused decoder-speed-research row; also blocks the CarPlay-image design. The radio stays in the dash, no spare exists for this purpose, and the owner has said he cannot pull it himself
+- **Pick one: a music-only test stick (tests only whether the radio's USB port recognizes a stick at all, NOT update safety), or hold off testing USB update safety entirely until a genuinely safe method is found**<br>Oversight's call, relayed: neither stick is being built until you decide. The deliberately-refused stick is rejected outright (not flash-write-free - rewrites Boot Info regardless of refusal, docs/media-precheck.md). The music-only stick is safe but doesn't test what you actually asked about (update/refusal-path safety) - just confirms the USB port reads a file at all
 
 ## Yours later, not yet
 

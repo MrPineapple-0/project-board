@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-27T00:10:54.612412Z", "by": "DRIVELOG · MAC · Lead", "task": "Next build: full journey run", "owner": null, "state": "waiting", "note": "Merged head 8de6bf9 passes typecheck and tests. Full run waits for the last merge (about 22:45), then build 35.", "req": null, "on": null}

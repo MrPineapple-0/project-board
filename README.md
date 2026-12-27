@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:11 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:12 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -53,7 +53,7 @@ As of Dec 26, 9:11 PM. Made by `board.py`; do not edit this page.
 - **Enable every confirmed signal in the CIC screens and car data** — to do · CIC PC lead<br>Waits on the unit's own read (probe run); nothing is confirmed on the unit yet. No date<br>Must: Proof: list of signals confirmed on the car, each enabled with a PC test; anything unconfirmed stays marked; reviewer checks
 - **Fix 4 test failures in the merged candidate** — to do · CIC PC lead<br>Merge was clean; 4 tests fail, so no full check yet. About 1 h<br>Must: Proof: those tests pass on the merged branch; a reviewer checks
 - **HUD: every stock display keeps working beside gear, rpm and boost** — to do · CIC PC lead<br>Study done (HUD-STOCK-COEXIST.md): none proven safe yet; music list and speed/cruise overlap unknown; values only publish while the CIC Deck screen is open. Fixes not started; car proof needs the parked test<br>Must: Proof: a table and design with a check per stock item (speed, cruise, wheel music list, arrows, warnings, limit), then the parked test on the car; owner checks
-- **HUD parked test needs a confirmed gear reading** — to do · CIC Mac support<br>The unit reads the gearbox itself (probe 4). Still to confirm the position values against the cluster for each gear<br>Must: Proof: the unit itself reads the gearbox on the car and it matches the cluster
+- **HUD parked test needs a confirmed gear reading** — to do · CIC Mac support<br>Park confirmed: the unit's own reading matches the cable reads. N, R and D still to be read by the unit itself<br>Must: Proof: the unit itself reads the gearbox on the car and it matches the cluster
 
 <details><summary>69 done or cancelled</summary>
 

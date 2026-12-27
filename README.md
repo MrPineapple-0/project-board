@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 7:22 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 7:23 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -227,7 +227,7 @@ As of Dec 26, 7:22 PM. Made by `board.py`; do not edit this page.
 - **GOAL: every public BMW database signal in the app, for every model in the database** — working · DRIVELOG · PC · Lead<br>Database 19,417 readable signals (289 engine-computer and module files); app bundles 997 definitions in 12 engine families plus the car's own file; car-checked 18 BMW signals, one family. 9 batches proposed. Per-model gap needs a coverage run on the Mac<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
-- **Next build: full journey run** — paused · DRIVELOG · MAC · Lead<br>Paused by the owner. Full run on c59bdb4 was stopped part way and must be restarted. Build 35 not made<br>Must: All journeys pass or are listed as known gaps on the final commit; Mac lead. ETA: after the merges, today
+- **Next build: full journey run** — paused · DRIVELOG · MAC · Lead<br>Paused Dec 26 on the owner's word; resume on the owner's word. All build 35 work is merged; full run stopped part way, no result<br>Must: All journeys pass or are listed as known gaps on the final commit; Mac lead. ETA: after the merges, today
 
 <details><summary>73 done or cancelled</summary>
 

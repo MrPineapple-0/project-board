@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T02:35:57.485623Z", "by": "CIC PC lead", "task": "Live screens step 1: accept this car's engine software version", "owner": "PC agent engine-id", "state": "working", "note": "Plan and criteria in GOAL-LIVE-SCREENS.md", "req": ["Proof: only this version and the old one accepted; rpm and coolant plausible; reviewer checks"], "on": null}

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 4:37 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 5:01 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -40,7 +40,6 @@ As of Dec 27, 4:37 PM. Made by `board.py`; do not edit this page.
 - **Requirements sign-off gate before any flash** — working · PC agent<br>Table of every requirement and feature; then your sign-off. No flash before it<br>Must: Proof: every item has a state; deferrals carry your words
 - **Path to final flash** — working · CIC PC lead<br>Owner answers recorded Dec 27: backup read twice; removal test in the install visit; speed, boost, live gear on after install; extra readings on after review. PC lead to record and assign. Plan: docs/lead/PLAN-TO-INSTALL.md
 - **Full backup of the CIC before any flash** — working · Mac support<br>Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes
-- **Finish before freeze: mock match, fuel level, unconfirmed marks, tune read checks** — working · PC agent<br>One batch, then one review; HUD moves after install<br>Must: Proof: branch, partial tests, review verdict
 - **Mac prep while waiting for the car run** — working · Mac support<br>Build check of the finish batch, dry run of car pack and release inputs, backup checker update. No car or stick needed
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
@@ -68,6 +67,7 @@ As of Dec 27, 4:37 PM. Made by `board.py`; do not edit this page.
 - **Final temporary test: one car visit** — to do · You<br>Combined stick, then disk look; parked in P<br>Must: Proof: results from the stick
 - **Catch head-unit differences before a visit: car facts, test fakes, preflight** — to do · CIC PC lead<br>After today's visit; from the temporary-folder failure<br>Must: Proof: tests fail on the old script; preflight reports all failures
 - **Full read-only backup of the head unit before flash** — to do · Mac support<br>Size check, status screen, review first. Your yes before any run<br>Must: Proof: size report, review, read and compare
+- **Finish before freeze: mock match, fuel level, unconfirmed marks, tune read checks** — to do · CIC PC lead<br>Built; 5 test failures to fix in the pre-freeze batch, after the run result<br>Must: Proof: branch, partial tests, review verdict
 - **After MVP (after the first flash install)** — to do · CIC PC lead<br>Not started until the first install is done
 - **Visit B: one combined stick (preflight, disk check, readings, screens, rehearsal, backup)** — to do · CIC PC lead<br>Needs disk look result from visit A first. Adds engine fault read; preview and installer backup as separate sticks. Then freeze-gated build and your yes per file<br>Must: Proof: each part own pass or fail
 - **Visit C: feature turn-on checks and on-screen checklist** — to do · CIC PC lead<br>Order and coverage table in the plan. Live gear off before driving. Update and restore stay computer proof only<br>Must: Proof: every MVP sign-off row maps to a check

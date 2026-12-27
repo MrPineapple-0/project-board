@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 8:54 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:56 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -33,6 +33,7 @@ As of Dec 26, 8:54 PM. Made by `board.py`; do not edit this page.
 - **Engine identity on this car does not match the car data: find which engine file it is** — working · CIC Mac support<br>Found: same engine file, a second software index the pack tool does not list. Next: accept it from a sourced, private list and confirm each reading for it. Not started<br>Must: Proof: a sourced mapping from the engine reply to its definition file, decode confirmed for it, reviewer checks; until then no live values
 - **Remaining steps to the final flash, with owner and time for each** — working · CIC PC lead<br>12 steps in docs/lead/PLAN-TO-INSTALL.md. PC work about 1 to 3 h per item plus one full check; car steps have no date (need your visit and yes; speed, boost and gear number need a drive)<br>Must: Proof: each step closed on its own row with its proof; the owner sees mocked screens and HUD with live data on the car
 - **Probe version 4: ask the gearbox after the unit identifies the engine** — working · CIC Mac support<br>Version 3 run: the unit read the engine itself (identity and 13 values). Version 4 pushed; review and build on the Mac, then your yes<br>Must: Proof: reviewed file; on the car the screen shows DONE with engine and gearbox answers
+- **HUD: stock displays always win (design and code)** — working · PC agent hud-coexist<br>ETA about 45 min. Speed, cruise, limit, warnings and music list positions can only be settled on the car<br>Must: Proof: PC tests for yield rules, reviewer checks; then the parked test per item
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Stick gear logger: car build, ZIP and review** — to do · CIC PC lead<br>Does it need the second gear pass? Not to be built, and the second pass does not use it. It is not a step in PLAN-TO-INSTALL.md. Its own map is final only after two matching passes. Blocker: gear reading via the unit and Mac build. No ETA<br>Must: Proof: Linux tests and full check, SH4 build, ZIP, rev-code review; runs only on the owner's yes

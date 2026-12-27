@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T01:22:07.476130Z", "by": "CIC · MAC · Support", "task": "Phase 2: parked visit, second gear pass and probe", "owner": null, "state": "working", "note": "Probe run Dec 26: the unit read the engine by itself. Gearbox not asked (one address stayed silent), so a small probe change is needed.", "req": null, "on": null}

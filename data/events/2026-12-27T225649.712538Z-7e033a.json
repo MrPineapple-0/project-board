@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T22:56:49.712538Z", "by": "CIC PC lead", "task": "Shoup tuner gauge set on the head unit", "owner": "CIC PC lead", "state": "todo", "note": "Set identified from Drive Log; build after the retest, likely after the usage reset", "req": ["Proof: each gauge shows a value or says unavailable; review"], "on": null}

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 9:42 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 9:52 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -32,7 +32,7 @@ As of Dec 26, 9:42 PM. Made by `board.py`; do not edit this page.
 - **Build the temporary stick trial with live rpm and coolant (build and PC tests only)** — working · PC review agent<br>Built and PC tested (14a77bb3); under review, ETA about 20 min. Then Mac build parts. Before a run the owner is shown the exact file, what it sends and how to undo it<br>Must: Proof: criteria T1 to T12 in TEMP-TRIAL-ACCEPTANCE.md met on host, commit and test log named; independent review. No stick or car; Proof: PC tests per acceptance list pass and an independent PC review says mergeable. Car proof only after your yes
 - **Engine identity on this car does not match the car data: find which engine file it is** — working · CIC Mac support<br>Found: same engine file, a second software index the pack tool does not list. Next: accept it from a sourced, private list and confirm each reading for it. Not started<br>Must: Proof: a sourced mapping from the engine reply to its definition file, decode confirmed for it, reviewer checks; until then no live values
 - **Remaining steps to the final flash, with owner and time for each** — working · CIC PC lead<br>12 steps in docs/lead/PLAN-TO-INSTALL.md. PC work about 1 to 3 h per item plus one full check; car steps have no date (need your visit and yes; speed, boost and gear number need a drive)<br>Must: Proof: each step closed on its own row with its proof; the owner sees mocked screens and HUD with live data on the car
-- **Live screens step 2: fix 4 failing tests and merge trial, address and HUD changes** — working · PC agent merge-fix<br>Started<br>Must: Proof: the 4 tests pass, merge reviewed, no safety check loosened
+- **Live screens step 2: fix 4 failing tests and merge trial, address and HUD changes** — working · PC review agent<br>Merged and pushed, partial tests pass; independent review running; Mac building the trial stick. Full check not run<br>Must: Proof: the 4 tests pass, merge reviewed, no safety check loosened
 - **Live screens step 4: performance screens to the mocks, with renders** — working · PC agent perf-screens<br>Started<br>Must: Proof: renders from real code beside each mock, differences listed, reviewer checks, you look
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check

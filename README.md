@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 6:14 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 6:17 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -37,7 +37,7 @@ As of Dec 27, 6:14 PM. Made by `board.py`; do not edit this page.
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
 - **One combined temporary test, then install; HUD next** — working · CIC PC lead<br>Test passed on the car: readings and live screens. Gear D blinks; fixing before freeze
 - **Requirements sign-off gate before any flash** — working · PC agent<br>Table of every requirement and feature; then your sign-off. No flash before it<br>Must: Proof: every item has a state; deferrals carry your words
-- **Path to final flash** — working · CIC PC lead<br>Gear retest stick written Dec 27 on the owner's word; not run yet. Mac host tests still finishing
+- **Path to final flash** — working · CIC PC lead<br>Gear retest ran Dec 27: car read D, P and N (R not yet). Screen was much slower than the earlier run, so values blink; must be fixed before the freeze
 - **Full backup of the CIC before any flash** — working · Mac support<br>Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes
 - **Mac prep while waiting for the car run** — working · Mac support<br>Build check of the finish batch, dry run of car pack and release inputs, backup checker update. No car or stick needed
 - **Screen speed on the head unit: about 1 frame a second** — working · PC agent<br>Finding the cause<br>Must: Proof: measured frame rate on the car

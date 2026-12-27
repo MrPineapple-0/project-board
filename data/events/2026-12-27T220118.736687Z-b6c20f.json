@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T22:01:18.736687Z", "by": "CIC PC lead", "task": "Finish before freeze: mock match, fuel level, unconfirmed marks, tune read checks", "owner": "CIC PC lead", "state": "todo", "note": "Built; 5 test failures to fix in the pre-freeze batch, after the run result", "req": null, "on": null}

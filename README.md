@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 7:29 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 7:30 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -224,6 +224,7 @@ As of Dec 26, 7:29 PM. Made by `board.py`; do not edit this page.
 - **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>All built except one VIN rule for the share buttons: it would add the VIN somewhere or remove it somewhere, so it needs the owner. Rest in review<br>Must: Owner picks in or out for each; checked by PC lead. Blocker: owner
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo<br>Must: Log and capture exist and channels are compared; checked by PC lead. Blocker: car visit and owner
 - **Decide: verification marks on standard readings, demoting on a disagreeing drive, thresholds** — needs you · DRIVELOG · PC · Lead<br>Three open choices from the drive-log verification work
+- **Decide: compare boost target with pressure before throttle instead of manifold pressure** — needs you · DRIVELOG · PC · Lead<br>Affects how boost tracking is judged. Unchanged today<br>Must: Owner's answer recorded; PC lead
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
 - **Mac check: Faults bar with scan results** — to do · DRIVELOG · MAC · Lead<br>Not checked: the demo scan button stays off while the demo car moves

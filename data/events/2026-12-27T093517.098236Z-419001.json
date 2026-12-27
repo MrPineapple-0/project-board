@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T09:35:17.098236Z", "by": "CIC PC lead", "task": "Freeze and the one full check", "owner": null, "state": null, "note": "Ran end to end; failures fixed. Mac builds match at 91b224ce after one reviewed pin; mksh passes. Not yet packaged", "req": null, "on": null}

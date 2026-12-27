@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-27T00:30:00.072615Z", "by": "DRIVELOG · PC · Lead", "task": "Decide: compare boost target with pressure before throttle instead of manifold pressure", "owner": "DRIVELOG · PC · Lead", "state": "waiting", "note": "Affects how boost tracking is judged. Unchanged today.", "req": ["Owner's answer recorded; PC lead"], "on": "you"}

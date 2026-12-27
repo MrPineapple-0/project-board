@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-27T00:10:48.753081Z", "by": "DRIVELOG · MAC · Lead", "task": "Next build: small-window screen problems (bars covering content, overlap, demo date)", "owner": null, "state": "done", "note": "Merged at 8de6bf9. Scan bars and toast pass on the Mac; Faults bar with results not checked.", "req": null, "on": null}

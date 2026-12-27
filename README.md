@@ -1,11 +1,10 @@
 # Project board
 
-As of Dec 26, 8:23 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 8:24 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
 - **Read Application S/W, H/W Version and Parts Number off the radio's own ECU Information screen: ignition on, radio off, hold RADIO+MEDIA+MENU, pick 3**<br>Zero risk, zero tools, already queued; owner said this will have to be tomorrow - noted, not blocking other work meanwhile. This is a version/part-number check, not something that settles RAM size by itself - no public source or on-screen/USB/label method answers RAM size (32+16MB vs 64+64MB) or bus width directly; the Parts Number might be cross-referenced to a known hardware spec sheet later, but that is not confirmed yet. Directly unblocks the board's M7 gate row (RAM/CPU fit decision) and the paused decoder-speed-research row; also blocks the CarPlay-image design. The radio stays in the dash, no spare exists for this purpose, and the owner has said he cannot pull it himself
-- **Pick one: a music-only test stick (tests only whether the radio's USB port recognizes a stick at all, NOT update safety), or hold off testing USB update safety entirely until a genuinely safe method is found**<br>UPDATED with a third option found since this was first asked: there IS a Yes/No question before any update request is sent, and declining with No sends no command - but it is NOT a zero-write test either (the radio already writes to its hard disk and messages its second processor before the question appears), and one wrong touch on Yes leaves the radio stuck in update mode with no approved stick to recover it. update-map's own advice: don't use this as a first test either. So the real choice is still between the music-only stick (lower risk, not reviewed yet) and holding off - the question-screen approach is not a safer third option, just a different one with its own real risk
 
 ## Yours later, not yet
 
@@ -340,7 +339,7 @@ As of Dec 26, 8:23 PM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>49 closed items you were asked for</summary>
+<details><summary>50 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Cable test at the car (Park, then in gear)**<br>Done 26 December: P, N, R, D read with cluster confirmed, no warnings
@@ -391,5 +390,6 @@ As of Dec 26, 8:23 PM. Made by `board.py`; do not edit this page.
 - **Drive Log: merge the cable-bench temporary-list readings, or leave unmerged?**<br>Owner delegated to Oversight: 'Decide and deliver for me'
 - **Drive Log: choose any older items to put in the next build**<br>Owner delegated to Oversight: 'Decide and deliver for me'
 - **Drive Log: check the Mac screen for a pop-up blocking the Drive Log window**<br>Mac lead reports the pop-up was answered
+- **Pick one: a music-only test stick (tests only whether the radio's USB port recognizes a stick at all, NOT update safety), or hold off testing USB update safety entirely until a genuinely safe method is found**<br>Owner's answer, verbatim (relayed via oversight): "Yes, skip it" - no test stick of either kind gets built. Holding off entirely
 
 </details>

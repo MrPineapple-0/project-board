@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T08:33:59.089390Z", "by": "CIC PC lead", "task": "Freeze and the one full check", "owner": null, "state": "done", "note": "Ran end to end: 3 test failures, fixed; failed parts rerun and pass. Not rerun whole. Mac builds not yet checked", "req": null, "on": null}

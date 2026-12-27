@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-27T02:10:55.791487Z", "by": "CIC PC lead", "task": "Probe version 4: ask the gearbox after the unit identifies the engine", "owner": null, "state": "done", "note": "Ran on the car: the unit read the engine (identity and 13 values) and the gearbox (identity and gear position) itself", "req": null, "on": null}

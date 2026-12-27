@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 7:12 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 7:13 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -235,6 +235,7 @@ As of Dec 26, 7:12 PM. Made by `board.py`; do not edit this page.
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
 - **From the car logs: list further signals that could be added, with proof per item** — to do · DRIVELOG · PC · Lead<br>Answered but undecoded reads from the Dec 26 runs. A list only; nothing added without proof and the owner's yes. ETA Dec 27<br>Must: A list with, per item, the request, what was seen to change, and what proof is still needed; checked by PC lead
+- **GOAL: every public BMW database signal in the app, for every model in the database** — to do · DRIVELOG · PC · Lead<br>Owner goal Dec 26. Lead to post: counts (in database, in app, confirmed on a car), the gap per model, batches with ETA. Label question for the owner is open<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass
 
 <details><summary>65 done or cancelled</summary>
 

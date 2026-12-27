@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 26, 7:25 PM. Made by `board.py`; do not edit this page.
+As of Dec 26, 7:26 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -221,7 +221,6 @@ As of Dec 26, 7:25 PM. Made by `board.py`; do not edit this page.
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — working · DRIVELOG · MAC · Lead<br>Full run Dec 26 read the whole list; no new confirmed readings, more answer with unknown meaning. Waiting on the PC's changes<br>Must: Tested on the simulated car; report has no VIN; Recording replays offline with no differences; Mac lead. ETA: next car session
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
-- **Build 35: install on iPhone and open on Mac** — to do · no owner<br>Pending: needs the journey run and the owner's ask. Quit the old Mac app first; phone plugged and unlocked
 - **Mac check: Faults bar with scan results** — to do · no owner<br>Pending: not checked; the demo scan button stays off while the demo car moves
 - **After build 35: check boost on a real drive** — to do · no owner<br>Future: owner drives, log in the app; confirm actual boost is sampled and target moves under load
 - **Tuner fields still unconfirmed** — to do · no owner<br>Future: wastegate base/P/D, MSV duration, fuel mode, torque limiter not found; ignition angles to sample while revving
@@ -232,7 +231,7 @@ As of Dec 26, 7:25 PM. Made by `board.py`; do not edit this page.
 - **Build 35 to iPhone (after the next-build merges)** — paused · DRIVELOG · MAC · Lead<br>Paused on the owner's word. All planned work merged. Needs the full run first, then only on the owner's word<br>Must: Installed build opens on the phone, checked by the owner. Blocker: merges, journeys
 - **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Paused Dec 26 on the owner's word; resume on the owner's word. All build 35 work is merged; full run stopped part way, no result<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead
 
-<details><summary>76 done or cancelled</summary>
+<details><summary>77 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -310,6 +309,7 @@ As of Dec 26, 7:25 PM. Made by `board.py`; do not edit this page.
 - **Cable-bench temporary-list readings: test first, then decide merge** — cancelled · DRIVELOG · PC · Lead<br>Decided Dec 26 by Oversight on the owner's delegation: stays unmerged. Can be merged later<br>Must: Owner says merge or leave; checked by PC lead. Blocker: owner
 - **Next build list (not a build request)** — cancelled · DRIVELOG · PC · Lead<br>Duplicate. Kept in the row 'One current next-build list'
 - **Next build: journey tests as one run on the final version** — cancelled · DRIVELOG · MAC · Lead<br>Duplicate. Kept in the row 'Next build: full journey run'
+- **Build 35: install on iPhone and open on Mac** — cancelled · DRIVELOG · MAC · Lead<br>Duplicate of the row: Build 35 to iPhone
 
 </details>
 

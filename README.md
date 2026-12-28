@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 10:55 AM. Made by `board.py`; do not edit this page.
+As of Dec 28, 10:58 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -33,6 +33,7 @@ As of Dec 28, 10:55 AM. Made by `board.py`; do not edit this page.
 - **Full backup of the CIC before any flash** — working · Mac support<br>Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes
 - **Mac prep while waiting for the car run** — working · Mac support<br>Build check of the finish batch, dry run of car pack and release inputs, backup checker update. No car or stick needed
 - **Restore proof before install** — working · CIC PC lead<br>Fixes pushed, unreviewed; one long test set still running; computer proof only
+- **Freeze changes: default switches, two readings, cylinder labels** — working · CIC PC lead<br>Code, tests, independent review
 - **Signal dataset (private)** — working · CIC PC lead
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
@@ -63,7 +64,6 @@ As of Dec 28, 10:55 AM. Made by `board.py`; do not edit this page.
 - **Next build: gear R, combined reads, faster page changes, slow values expiring** — to do · CIC PC lead
 - **Merge, review and freeze** — to do · CIC PC lead<br>Waits on restore proof and merge review
 - **Gear 1-8 reading, car parked** — to do · You<br>Read-only cable tool reviewed; not run; needs your yes
-- **Freeze changes: default switches, two readings, cylinder labels** — to do · CIC PC lead<br>Code, tests, independent review
 - **Install package build and review** — to do · CIC PC lead<br>Not built yet
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 

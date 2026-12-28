@@ -64,6 +64,7 @@ As of Dec 28, 10:55 AM. Made by `board.py`; do not edit this page.
 - **Merge, review and freeze** — to do · CIC PC lead<br>Waits on restore proof and merge review
 - **Gear 1-8 reading, car parked** — to do · You<br>Read-only cable tool reviewed; not run; needs your yes
 - **Freeze changes: default switches, two readings, cylinder labels** — to do · CIC PC lead<br>Code, tests, independent review
+- **Install package build and review** — to do · CIC PC lead<br>Not built yet
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 
 <details><summary>98 done or cancelled</summary>

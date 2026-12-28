@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 3:21 PM. Made by `board.py`; do not edit this page.
+As of Dec 28, 3:22 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -75,6 +75,7 @@ As of Dec 28, 3:21 PM. Made by `board.py`; do not edit this page.
 - **Shared signals A1: fix six layout gaps** — to do · Drive Log PC<br>After usage reset
 - **Shared signals A2: review the 673 new feed entries** — to do · CIC PC lead<br>After A1; feed stays as is meanwhile
 - **Shared signals A3: publish corrected pack** — to do · Drive Log PC<br>After A2
+- **One combined visit** — to do · no owner<br>Superseded: old stick replaced by the new visit stick line; do not use the old file
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 
 <details><summary>100 done or cancelled</summary>

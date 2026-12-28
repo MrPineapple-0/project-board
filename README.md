@@ -22,6 +22,7 @@ As of Dec 28, 12:17 PM. Made by `board.py`; do not edit this page.
 - **Drive Log: judge boost against pressure before throttle, or manifold pressure as now?**<br>Changes boost findings only
 - **Drive Log database goal: do E-series cars, coding data and state or block values count?**<br>Assumed no until answered
 - **Full backup, not due yet (before the flash, after visit B is built): accept one read of the disk, or have a second compare pass added? A second pass roughly doubles disk reading time. Recommended: add it, the plan asked for read and compare**
+- **Drive Log: upload the new BMW data to the rented server (needs your sign-in)**<br>Only needed once a new app build exists. PC can prepare the upload folder
 
 ## CIC Deck — Live screens ran on the car and passed. Gear D blinks; fix before freeze. Install stays NO-GO
 

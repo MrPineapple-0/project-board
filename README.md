@@ -72,11 +72,10 @@ As of Dec 28, 3:41 PM. Made by `board.py`; do not edit this page.
 - **Capture missing tuning readings (read-only)** — to do · Drive Log Mac, CIC Mac<br>Assigned; reviewed before any car run
 - **Shared signals 4: unit, replay and MHD checks** — to do · CIC PC lead
 - **Shared signals 5: release publishing and app switch-over** — to do · Drive Log, CIC<br>Apps match by address; every change tracked
-- **Shared signals A3: publish corrected pack** — to do · Drive Log PC<br>After A2
 - **One combined visit** — to do · no owner<br>Superseded: old stick replaced by the new visit stick line; do not use the old file
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 
-<details><summary>102 done or cancelled</summary>
+<details><summary>103 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -166,6 +165,7 @@ As of Dec 28, 3:41 PM. Made by `board.py`; do not edit this page.
 - **Shared signals 1: combine datasets** — done, unchecked · CIC PC lead<br>Combined; nothing published; apps unchanged
 - **Shared signals A1: fix six layout gaps** — done, unchecked · Drive Log PC<br>14 tests pass; CIC review not done; byte order and range still empty
 - **Shared signals A2: review the 673 new feed entries** — done, unchecked · CIC PC lead<br>Automatic checks: keep 629, fix 3 units, remove 41; not car-verified
+- **Shared signals A3: publish corrected pack** — done, unchecked · Drive Log PC<br>632 reads on PC feeds; previous pack kept; not checked by CIC
 - **Probe stick, value reads, car data lists** — cancelled · CIC PC lead<br>Duplicate. Probe stick is kept in 'Phase 1: probe stick so the unit reads rpm, coolant, gear itself'; value reads and car data lists are kept in that row and 'Phase 3: car pack, freeze, checks, install files'
 - **Freeze, install files, visit 2** — cancelled · CIC PC lead<br>No date; NO-GO. Frozen code builds on PC and Mac. Still needed: owner's trial runs, coding backup, proven disk check, recovery accepted
 - **Combined branch and the one full check** — cancelled · PC agent combined<br>Covered by: Phase 3: car pack, freeze, checks, install files<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named; Proof: full check log on the final commit; rev-code re-runs independently

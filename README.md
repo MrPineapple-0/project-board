@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 10:21 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 11:21 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -32,7 +32,7 @@ As of Dec 27, 10:21 PM. Made by `board.py`; do not edit this page.
 - **Full backup of the CIC before any flash** — working · Mac support<br>Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes
 - **Mac prep while waiting for the car run** — working · Mac support<br>Build check of the finish batch, dry run of car pack and release inputs, backup checker update. No car or stick needed
 - **Restore proof before install** — working · CIC PC lead<br>Fixes pushed, unreviewed; one long test set still running; computer proof only
-- **One combined visit: disk look, practice install, full backup** — working · CIC Mac support<br>Build blocked: stale pins and two interruption faults being fixed
+- **One combined visit: disk look, practice install, full backup** — working · CIC Mac support<br>Build fixes assigned to Mac; nothing pushed as of 04:21Z; status asked; no ETA yet. Not waiting on owner
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Blocker: freeze (no unreviewed merge to main). No date<br>Must: Proof: main branch front page no longer points at the old write-code archives; reviewed before merge, checked by rev-code

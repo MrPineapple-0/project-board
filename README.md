@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 2:42 PM. Made by `board.py`; do not edit this page.
+As of Dec 28, 2:43 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -70,6 +70,7 @@ As of Dec 28, 2:42 PM. Made by `board.py`; do not edit this page.
 - **Shared signals 2: common layout, history, change list** — to do · Drive Log<br>After weekly usage reset; CIC reviews
 - **Shared signals 3: review all conflicts and names** — to do · CIC PC lead<br>All engines; owner engine first
 - **Shared signals 4: unit, replay and MHD checks** — to do · CIC PC lead
+- **Shared signals 5: release publishing and app switch-over** — to do · Drive Log, CIC<br>Apps match by address; every change tracked
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 
 <details><summary>99 done or cancelled</summary>

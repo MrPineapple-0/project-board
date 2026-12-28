@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 2:21 AM. Made by `board.py`; do not edit this page.
+As of Dec 28, 10:55 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -61,6 +61,7 @@ As of Dec 28, 2:21 AM. Made by `board.py`; do not edit this page.
 - **Standard scanner reads for lambda, trims, air flow, pedal** — to do · PC agent<br>Same agent, after live gear<br>Must: Need: read-only, allowed-list, limits. Accept: review, no other request possible, values checked on the car
 - **Next build: gear R, combined reads, faster page changes, slow values expiring** — to do · CIC PC lead
 - **Merge, review and freeze** — to do · CIC PC lead<br>Waits on restore proof and merge review
+- **Gear 1-8 reading, car parked** — to do · You<br>Read-only cable tool reviewed; not run; needs your yes
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 
 <details><summary>98 done or cancelled</summary>

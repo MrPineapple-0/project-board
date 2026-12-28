@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 3:37 PM. Made by `board.py`; do not edit this page.
+As of Dec 28, 3:41 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -310,7 +310,6 @@ As of Dec 28, 3:37 PM. Made by `board.py`; do not edit this page.
 - **Database signals batch 6: car check on the owner's car for confirmed labels** — to do · DRIVELOG · PC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Needs the owner and the car<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Database signals batch 7: confirm the rest of the owner's engine family** — to do · DRIVELOG · PC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Needs drives<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Database signals batch 8: modules on the owner's car, then other engine families** — to do · DRIVELOG · PC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Needs other cars or testers<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
-- **Shared signal dataset step 2: six review fixes before any release** — to do · DRIVELOG · PC · Lead<br>After the weekly reset: software overlay in key; review status per entry; served file built from edits with keys and release number; retired entries in database; linked address changes; byte order and range. Branch claude/fg-shared-signals. Release nothing<br>Must: All six closed with tests and CIC's review passes
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — paused · DRIVELOG · MAC · Lead<br>Scans done Dec 26; no new readings proven. Rest waits for a car visit<br>Must: Tested on the simulated car; report has no VIN; Recording replays offline with no differences; Mac lead. ETA: next car session
 - **One current next-build list (in, out or already fixed), with stale docs corrected** — paused · DRIVELOG · PC · Lead<br>Paused Dec 26 on the owner's word; resume on the owner's word. All build 35 work is merged; full run stopped part way, no result<br>Must: Document matches the board after the merges; PC lead. ETA: today
 - **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Owner stopped Drive Log work Dec 26, close to usage limit. Do not restart without the owner<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead
@@ -320,7 +319,7 @@ As of Dec 28, 3:37 PM. Made by `board.py`; do not edit this page.
 - **MVP exit 4: release gate, all F and G series** — paused · DRIVELOG · PC · Lead<br>After the database batches and exits 1 to 3<br>Must: Support list per engine says confirmed, database only or missing; no open safety finding
 - **MVP exit 5: server page of signal status by engine code and type** — paused · DRIVELOG · PC · Lead<br>Owner Dec 27. Private signed-in page; reports verify signals, unconfirmed ones flagged<br>Must: A real report changes statuses; page lists signal name, address, decoding, status and car count per engine; unconfirmed flagged; app picks up verified status; no identifying data public
 
-<details><summary>83 done or cancelled</summary>
+<details><summary>84 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -396,6 +395,7 @@ As of Dec 28, 3:37 PM. Made by `board.py`; do not edit this page.
 - **From the car logs: list further signals that could be added, with proof per item** — done, unchecked · DRIVELOG · PC · Lead<br>List written (claude/fg-signals d52121d), with the proof each item still needs. Nothing added<br>Must: A list with, per item, the request, what was seen to change, and what proof is still needed; checked by PC lead
 - **Diagnosis improvement step 1: replay scorecard with planted faults (baseline)** — done, unchecked · DRIVELOG · PC · Lead<br>Baseline 793a3d0 (own branch): 20 of 23 planted faults named; 3 missed, 2 false alarms. Synthetic drives only; full test suite not run<br>Must: Scorecard test passes and prints found, missed and false alarms per fault; PC lead checks
 - **Diagnosis fix: boost short from tip-in rated as slow spool** — done, unchecked · DRIVELOG · PC · Lead<br>Shipped in build 35 (420d119) after second review and Mac unit tests. Not tried on a car<br>Must: Second reviewer passes; scorecard unchanged or better; Mac tests pass; then merge
+- **Shared signal dataset step 2: six review fixes before any release** — done, unchecked · DRIVELOG · PC · Lead<br>Fixed (d74bb95, own branch, unit tests pass); corrected pack 2026-12-28-r1 published to both PC feeds on the owner's yes: 632 readings, none car-checked. CIC has not re-reviewed the fixes. Rented server unchanged<br>Must: All six closed with tests and CIC's review passes
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
 - **Cable-bench temporary-list readings: test first, then decide merge** — cancelled · DRIVELOG · PC · Lead<br>Decided Dec 26 by Oversight on the owner's delegation: stays unmerged. Can be merged later<br>Must: Owner says merge or leave; checked by PC lead. Blocker: owner

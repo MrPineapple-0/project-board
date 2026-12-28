@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 11:22 PM. Made by `board.py`; do not edit this page.
+As of Dec 28, 2:21 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -26,13 +26,13 @@ As of Dec 27, 11:22 PM. Made by `board.py`; do not edit this page.
 ## CIC Deck — Live screens ran on the car and passed. Gear D blinks; fix before freeze. Install stays NO-GO
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
+- **One combined visit: disk look, practice install, full backup** — needs you · You<br>Stick written 05:21Z, not run. Two inserts; second one engine off with charger, long backup
 - **Gear reading** — working · CIC PC lead<br>Replay and driving logs cannot replace the second parked pass or the unit's own read: they cannot prove the labels repeat, the gear number while moving, or that the unit itself can read it (docs/lead/results/gear-replay-20261226.md; Drive Log data has no gearbox reads). Needs both<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
 - **Path to final flash** — working · CIC PC lead<br>Speed-fix stick ran Dec 27: screens far faster, values no longer blinking. Engine refused combined reads (falls back to single). Gear R still not read. Full-screen redraw still about 1 s
 - **Full backup of the CIC before any flash** — working · Mac support<br>Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes
 - **Mac prep while waiting for the car run** — working · Mac support<br>Build check of the finish batch, dry run of car pack and release inputs, backup checker update. No car or stick needed
 - **Restore proof before install** — working · CIC PC lead<br>Fixes pushed, unreviewed; one long test set still running; computer proof only
-- **One combined visit: disk look, practice install, full backup** — working · CIC Mac support<br>Mac pushed fixes; tests and repeat build running, about 30 min from 04:25Z (rough). Then PC review, then owner's yes
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Blocker: freeze (no unreviewed merge to main). No date<br>Must: Proof: main branch front page no longer points at the old write-code archives; reviewed before merge, checked by rev-code

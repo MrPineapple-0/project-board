@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 12:52 PM. Made by `board.py`; do not edit this page.
+As of Dec 28, 1:22 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -37,6 +37,7 @@ As of Dec 28, 12:52 PM. Made by `board.py`; do not edit this page.
 - **Restore proof before install** — working · CIC PC lead<br>Fixes pushed, unreviewed; one long test set still running; computer proof only
 - **Freeze changes: default switches, two readings, cylinder labels** — working · CIC PC lead<br>Built; one fix to be re-reviewed; cylinder labels stay, marked unverified
 - **Signal dataset (private)** — working · CIC PC lead
+- **Visit stick did not start: find why** — working · CIC PC lead<br>No folder, no screen: autorun did not fire; no file fault found yet; one retry after a restart is the next check
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Blocker: freeze (no unreviewed merge to main). No date<br>Must: Proof: main branch front page no longer points at the old write-code archives; reviewed before merge, checked by rev-code

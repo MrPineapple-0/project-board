@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 12:04 PM. Made by `board.py`; do not edit this page.
+As of Dec 28, 12:10 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -65,6 +65,7 @@ As of Dec 28, 12:04 PM. Made by `board.py`; do not edit this page.
 - **Merge, review and freeze** — to do · CIC PC lead<br>Waits on restore proof and merge review
 - **Gear 1-8 reading, car parked** — to do · You<br>Read-only cable tool reviewed; not run; needs your yes
 - **Install package build and review** — to do · CIC PC lead<br>Not built yet
+- **Capture missing tuning readings (read-only)** — to do · Drive Log Mac, CIC Mac<br>Assigned; reviewed before any car run
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 
 <details><summary>98 done or cancelled</summary>

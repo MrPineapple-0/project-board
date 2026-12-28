@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 4:26 PM. Made by `board.py`; do not edit this page.
+As of Dec 28, 4:40 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -28,6 +28,7 @@ As of Dec 28, 4:26 PM. Made by `board.py`; do not edit this page.
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
 - **One combined visit: disk look, practice install, full backup** — needs you · You<br>Stick written 05:21Z, not run. Two inserts; second one engine off with charger, long backup
+- **Freeze check and final combined test stick** — needs you · You<br>Stick d9f84bfb written and verified; run the car visit
 - **Gear reading** — working · CIC PC lead<br>Replay and driving logs cannot replace the second parked pass or the unit's own read: they cannot prove the labels repeat, the gear number while moving, or that the unit itself can read it (docs/lead/results/gear-replay-20261226.md; Drive Log data has no gearbox reads). Needs both<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
 - **Path to final flash** — working · CIC PC lead<br>Speed-fix stick ran Dec 27: screens far faster, values no longer blinking. Engine refused combined reads (falls back to single). Gear R still not read. Full-screen redraw still about 1 s
@@ -39,7 +40,6 @@ As of Dec 28, 4:26 PM. Made by `board.py`; do not edit this page.
 - **Shared signals 2: common layout, history, change list** — working · Drive Log PC<br>Asked; CIC reviews
 - **Shared signals 3: review all conflicts and names** — working · CIC PC lead<br>All decided by rules: 1,444 unresolved and excluded; not applied to a pack yet
 - **Shared signals 4: unit, replay and MHD checks** — working · CIC PC lead<br>5,897 pass, 15,381 listed; replay weak
-- **Freeze check and final combined test stick** — working · CIC PC lead<br>Reviewed; Mac building the file; then your yes
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Blocker: freeze (no unreviewed merge to main). No date<br>Must: Proof: main branch front page no longer points at the old write-code archives; reviewed before merge, checked by rev-code

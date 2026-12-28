@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 3:11 PM. Made by `board.py`; do not edit this page.
+As of Dec 28, 3:20 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -72,6 +72,7 @@ As of Dec 28, 3:11 PM. Made by `board.py`; do not edit this page.
 - **Capture missing tuning readings (read-only)** — to do · Drive Log Mac, CIC Mac<br>Assigned; reviewed before any car run
 - **Shared signals 4: unit, replay and MHD checks** — to do · CIC PC lead
 - **Shared signals 5: release publishing and app switch-over** — to do · Drive Log, CIC<br>Apps match by address; every change tracked
+- **Shared signals A1: fix six layout gaps** — to do · Drive Log PC<br>After usage reset
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 
 <details><summary>100 done or cancelled</summary>

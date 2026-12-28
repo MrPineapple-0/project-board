@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-28T18:54:23.017451Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: full journey run", "owner": null, "state": "cancelled", "note": "Owner rule Dec 28 (given to the Mac lead): partial journeys only. Build 35 runs full unit tests, typecheck and four journeys; the rest not run.", "req": null, "on": null}

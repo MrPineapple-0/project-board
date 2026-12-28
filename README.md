@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 10:58 AM. Made by `board.py`; do not edit this page.
+As of Dec 28, 11:11 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -33,7 +33,7 @@ As of Dec 28, 10:58 AM. Made by `board.py`; do not edit this page.
 - **Full backup of the CIC before any flash** — working · Mac support<br>Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes
 - **Mac prep while waiting for the car run** — working · Mac support<br>Build check of the finish batch, dry run of car pack and release inputs, backup checker update. No car or stick needed
 - **Restore proof before install** — working · CIC PC lead<br>Fixes pushed, unreviewed; one long test set still running; computer proof only
-- **Freeze changes: default switches, two readings, cylinder labels** — working · CIC PC lead<br>Code, tests, independent review
+- **Freeze changes: default switches, two readings, cylinder labels** — working · CIC PC lead<br>Built; one fix to be re-reviewed; cylinder labels stay, marked unverified
 - **Signal dataset (private)** — working · CIC PC lead
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check

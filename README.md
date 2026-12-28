@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 1:50 PM. Made by `board.py`; do not edit this page.
+As of Dec 28, 1:54 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -303,7 +303,6 @@ As of Dec 28, 1:50 PM. Made by `board.py`; do not edit this page.
 - **Database signals batch 8: modules on the owner's car, then other engine families** — to do · DRIVELOG · PC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Needs other cars or testers<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Diagnosis fix: boost short from tip-in rated as slow spool** — to do · DRIVELOG · PC · Lead<br>Fixed on claude/fg-scorecard 153e5cd; scorecard 20 to 22 of 23. Needs second review (and whether the rule version is raised), Mac typecheck, merge<br>Must: Second reviewer passes; scorecard unchanged or better; Mac tests pass; then merge
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — paused · DRIVELOG · MAC · Lead<br>Scans done Dec 26; no new readings proven. Rest waits for a car visit<br>Must: Tested on the simulated car; report has no VIN; Recording replays offline with no differences; Mac lead. ETA: next car session
-- **Next build: full journey run** — paused · DRIVELOG · MAC · Lead<br>Rerun all journeys on c59bdb4: about 50 min from earlier runs, plus reruns of any failure. Build 35 after, about 15 min<br>Must: All journeys pass or are listed as known gaps on the final commit; Mac lead. ETA: after the merges, today
 - **One current next-build list (in, out or already fixed), with stale docs corrected** — paused · DRIVELOG · PC · Lead<br>Paused Dec 26 on the owner's word; resume on the owner's word. All build 35 work is merged; full run stopped part way, no result<br>Must: Document matches the board after the merges; PC lead. ETA: today
 - **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Owner stopped Drive Log work Dec 26, close to usage limit. Do not restart without the owner<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead
 - **MVP exit 1: critical signals on every engine (MHD-style set)** — paused · DRIVELOG · PC · Lead<br>Owner Dec 27. Bundled gap: boost target missing in 3 engine families; BMW boost actual in only 2<br>Must: Every engine family has each critical signal or a named reason; every turbo engine has boost target and actual; actual reads past 22 psi
@@ -312,7 +311,7 @@ As of Dec 28, 1:50 PM. Made by `board.py`; do not edit this page.
 - **MVP exit 4: release gate, all F and G series** — paused · DRIVELOG · PC · Lead<br>After the database batches and exits 1 to 3<br>Must: Support list per engine says confirmed, database only or missing; no open safety finding
 - **MVP exit 5: server page of signal status by engine code and type** — paused · DRIVELOG · PC · Lead<br>Owner Dec 27. Private signed-in page; reports verify signals, unconfirmed ones flagged<br>Must: A real report changes statuses; page lists signal name, address, decoding, status and car count per engine; unconfirmed flagged; app picks up verified status; no identifying data public
 
-<details><summary>80 done or cancelled</summary>
+<details><summary>81 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -391,6 +390,7 @@ As of Dec 28, 1:50 PM. Made by `board.py`; do not edit this page.
 - **Cable-bench temporary-list readings: test first, then decide merge** — cancelled · DRIVELOG · PC · Lead<br>Decided Dec 26 by Oversight on the owner's delegation: stays unmerged. Can be merged later<br>Must: Owner says merge or leave; checked by PC lead. Blocker: owner
 - **Next build list (not a build request)** — cancelled · DRIVELOG · PC · Lead<br>Duplicate. Kept in the row 'One current next-build list'
 - **Next build: journey tests as one run on the final version** — cancelled · DRIVELOG · MAC · Lead<br>Duplicate. Kept in the row 'Next build: full journey run'
+- **Next build: full journey run** — cancelled · DRIVELOG · MAC · Lead<br>Owner rule Dec 28 (given to the Mac lead): partial journeys only. Build 35 runs full unit tests, typecheck and four journeys; the rest not run<br>Must: All journeys pass or are listed as known gaps on the final commit; Mac lead. ETA: after the merges, today
 - **Build 35: install on iPhone and open on Mac** — cancelled · DRIVELOG · MAC · Lead<br>Duplicate of the row: Build 35 to iPhone
 - **Check on the Mac: tap-to-connect notice and the Faults bar with results** — cancelled · DRIVELOG · MAC · Lead<br>Duplicate of the Mac lead's Faults bar row; tap-to-connect notice already passed on the Mac<br>Must: Seen on the Mac with no car cable; Mac lead
 - **Future: decode the answered but unknown readings from the car (with proof per item)** — cancelled · DRIVELOG · PC · Lead<br>Duplicate of the Mac lead's row on unknown-meaning readings; PC list is in docs/planning/signals-after-build35.md<br>Must: Each item has evidence or stays unadded; second reviewer

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-28T18:22:21.487055Z", "by": "CIC PC lead", "task": "Visit stick did not start: find why", "owner": "CIC PC lead", "state": "working", "note": "No folder, no screen: autorun did not fire; no file fault found yet; one retry after a restart is the next check", "req": null, "on": null}

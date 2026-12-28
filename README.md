@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 3:05 PM. Made by `board.py`; do not edit this page.
+As of Dec 28, 3:08 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -308,6 +308,7 @@ As of Dec 28, 3:05 PM. Made by `board.py`; do not edit this page.
 - **Database signals batch 7: confirm the rest of the owner's engine family** — to do · DRIVELOG · PC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Needs drives<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Database signals batch 8: modules on the owner's car, then other engine families** — to do · DRIVELOG · PC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Needs other cars or testers<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Diagnosis fix: boost short from tip-in rated as slow spool** — to do · DRIVELOG · PC · Lead<br>Fixed on claude/fg-scorecard 153e5cd; scorecard 20 to 22 of 23. Needs second review (and whether the rule version is raised), Mac typecheck, merge<br>Must: Second reviewer passes; scorecard unchanged or better; Mac tests pass; then merge
+- **Shared signal dataset step 2: six review fixes before any release** — to do · DRIVELOG · PC · Lead<br>After the weekly reset: software overlay in key; review status per entry; served file built from edits with keys and release number; retired entries in database; linked address changes; byte order and range. Branch claude/fg-shared-signals. Release nothing<br>Must: All six closed with tests and CIC's review passes
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — paused · DRIVELOG · MAC · Lead<br>Scans done Dec 26; no new readings proven. Rest waits for a car visit<br>Must: Tested on the simulated car; report has no VIN; Recording replays offline with no differences; Mac lead. ETA: next car session
 - **One current next-build list (in, out or already fixed), with stale docs corrected** — paused · DRIVELOG · PC · Lead<br>Paused Dec 26 on the owner's word; resume on the owner's word. All build 35 work is merged; full run stopped part way, no result<br>Must: Document matches the board after the merges; PC lead. ETA: today
 - **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Owner stopped Drive Log work Dec 26, close to usage limit. Do not restart without the owner<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead

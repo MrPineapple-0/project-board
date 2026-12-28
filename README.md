@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 4:10 PM. Made by `board.py`; do not edit this page.
+As of Dec 28, 4:21 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -72,11 +72,10 @@ As of Dec 28, 4:10 PM. Made by `board.py`; do not edit this page.
 - **Install package build and review** — to do · CIC PC lead<br>Not built yet
 - **Capture missing tuning readings (read-only)** — to do · Drive Log Mac, CIC Mac<br>Assigned; reviewed before any car run
 - **Shared signals 5: release publishing and app switch-over** — to do · Drive Log, CIC<br>Apps match by address; every change tracked
-- **One combined visit** — to do · no owner<br>Superseded: old stick replaced by the new visit stick line; do not use the old file
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 - **New visit stick: write and run** — paused · You<br>Held: a final combined stick replaces it; do not run it
 
-<details><summary>103 done or cancelled</summary>
+<details><summary>104 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -181,6 +180,7 @@ As of Dec 28, 4:10 PM. Made by `board.py`; do not edit this page.
 - **Live screens step 1: accept this car's engine software version** — cancelled · PC agent engine-id<br>Not needed: the unit's own engine reply matches the existing data. The earlier mismatch finding was wrong<br>Must: Proof: only this version and the old one accepted; rpm and coolant plausible; reviewer checks
 - **Confirmation stick: which missing values exist and can be proven before install** — cancelled · CIC Mac support<br>Duplicate of 'Confirm every reading for first install'<br>Must: Proof: table with evidence per value; reviewed stick; values compared with the cluster on the car
 - **Full read-only backup of the head unit before flash** — cancelled · Mac support<br>Duplicate of: Full backup of the CIC before any flash<br>Must: Proof: size report, review, read and compare
+- **One combined visit** — cancelled · CIC PC lead<br>Superseded by the final combined test stick
 
 </details>
 

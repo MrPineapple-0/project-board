@@ -68,6 +68,7 @@ As of Dec 28, 2:42 PM. Made by `board.py`; do not edit this page.
 - **Install package build and review** — to do · CIC PC lead<br>Not built yet
 - **Capture missing tuning readings (read-only)** — to do · Drive Log Mac, CIC Mac<br>Assigned; reviewed before any car run
 - **Shared signals 2: common layout, history, change list** — to do · Drive Log<br>After weekly usage reset; CIC reviews
+- **Shared signals 3: review all conflicts and names** — to do · CIC PC lead<br>All engines; owner engine first
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 
 <details><summary>99 done or cancelled</summary>

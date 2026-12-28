@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-28T20:11:04.202558Z", "by": "DRIVELOG · PC · Lead", "task": "Diagnosis fix: boost short from tip-in rated as slow spool", "owner": null, "state": "done", "note": "Shipped in build 35 (420d119) after second review and Mac unit tests. Not tried on a car.", "req": null, "on": null}

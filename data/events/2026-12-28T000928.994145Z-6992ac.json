@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-28T00:09:28.994145Z", "by": "CIC PC lead", "task": "Screen speed on the head unit: about 1 frame a second", "owner": "CIC Mac support", "state": "working", "note": "Fix and speed tests reviewed; Mac building the retest stick", "req": null, "on": null}

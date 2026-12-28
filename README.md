@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 27, 7:09 PM. Made by `board.py`; do not edit this page.
+As of Dec 27, 7:45 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -28,7 +28,7 @@ As of Dec 27, 7:09 PM. Made by `board.py`; do not edit this page.
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
 - **Gear reading** — working · CIC PC lead<br>Replay and driving logs cannot replace the second parked pass or the unit's own read: they cannot prove the labels repeat, the gear number while moving, or that the unit itself can read it (docs/lead/results/gear-replay-20261226.md; Drive Log data has no gearbox reads). Needs both<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
-- **Path to final flash** — working · CIC PC lead<br>Gear retest ran Dec 27: car read D, P and N (R not yet). Screen was much slower than the earlier run, so values blink; must be fixed before the freeze
+- **Path to final flash** — working · CIC PC lead<br>Speed-fix stick ran Dec 27: screens far faster, values no longer blinking. Engine refused combined reads (falls back to single). Gear R still not read. Full-screen redraw still about 1 s
 - **Full backup of the CIC before any flash** — working · Mac support<br>Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes
 - **Mac prep while waiting for the car run** — working · Mac support<br>Build check of the finish batch, dry run of car pack and release inputs, backup checker update. No car or stick needed
 - **Screen speed on the head unit: about 1 frame a second** — working · CIC Mac support<br>Fix and speed tests reviewed; Mac building the retest stick<br>Must: Proof: measured frame rate on the car

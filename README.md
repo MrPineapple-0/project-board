@@ -72,10 +72,9 @@ As of Dec 28, 2:43 PM. Made by `board.py`; do not edit this page.
 - **Shared signals 3: review all conflicts and names** — to do · CIC PC lead<br>All engines; owner engine first
 - **Shared signals 4: unit, replay and MHD checks** — to do · CIC PC lead
 - **Shared signals 5: release publishing and app switch-over** — to do · Drive Log, CIC<br>Apps match by address; every change tracked
-- **Shared signals 1: combine datasets** — to do · CIC PC lead
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 
-<details><summary>99 done or cancelled</summary>
+<details><summary>100 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -162,6 +161,7 @@ As of Dec 28, 2:43 PM. Made by `board.py`; do not edit this page.
 - **Screen speed on the head unit: about 1 frame a second** — done, unchecked · CIC PC lead<br>Fixed on the car: live frames about 30-80 ms. Full screen changes still about 1 s; tracked for the next build<br>Must: Proof: measured frame rate on the car
 - **Shoup tuner gauge set on the head unit** — done, unchecked · CIC PC lead<br>Merged; you chose to include unproven readings, starred, in the first install. Not yet tried on the car<br>Must: Proof: each gauge shows a value or says unavailable; review; Need: page of all gauges, on/off settings, saved top 6, unconfirmed marks, Unavailable where no route. Accept: tests, review, values or Unavailable on the car, top 6 first
 - **Visit stick did not start: find why** — done, unchecked · CIC PC lead<br>Cause: a shell built-in name clash; fixed and reviewed; new file to be built, then your yes
+- **Shared signals 1: combine datasets** — done, unchecked · CIC PC lead<br>Combined; nothing published; apps unchanged
 - **Probe stick, value reads, car data lists** — cancelled · CIC PC lead<br>Duplicate. Probe stick is kept in 'Phase 1: probe stick so the unit reads rpm, coolant, gear itself'; value reads and car data lists are kept in that row and 'Phase 3: car pack, freeze, checks, install files'
 - **Freeze, install files, visit 2** — cancelled · CIC PC lead<br>No date; NO-GO. Frozen code builds on PC and Mac. Still needed: owner's trial runs, coding backup, proven disk check, recovery accepted
 - **Combined branch and the one full check** — cancelled · PC agent combined<br>Covered by: Phase 3: car pack, freeze, checks, install files<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named; Proof: full check log on the final commit; rev-code re-runs independently

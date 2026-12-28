@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 1:22 PM. Made by `board.py`; do not edit this page.
+As of Dec 28, 1:50 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -277,10 +277,10 @@ As of Dec 28, 1:22 PM. Made by `board.py`; do not edit this page.
 - **Older leftover: cause of one gearbox sweep error on the Mac bench tool unknown** — blocked on a car session · DRIVELOG · PC · Lead<br>Cannot be found without the car. Bench tool only, not the app; not in build 35<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>All built except one VIN rule for the share buttons: it would add the VIN somewhere or remove it somewhere, so it needs the owner. Rest in review<br>Must: Owner picks in or out for each; checked by PC lead. Blocker: owner
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo<br>Must: Log and capture exist and channels are compared; checked by PC lead. Blocker: car visit and owner
-- **Build 35 to iPhone (after the next-build merges)** — needs you · DRIVELOG · MAC · Lead<br>Owner asked for the build Dec 28. PC preparing one candidate branch. Needs the Mac lead resumed by the owner in its own chat<br>Must: Installed build opens on the phone, checked by the owner. Blocker: merges, journeys
 - **Decide: verification marks on standard readings, demoting on a disagreeing drive, thresholds** — needs you · DRIVELOG · PC · Lead<br>Three open choices from the drive-log verification work
 - **Decide: compare boost target with pressure before throttle instead of manifold pressure** — needs you · DRIVELOG · PC · Lead<br>Affects how boost tracking is judged. Unchanged today<br>Must: Owner's answer recorded; PC lead
 - **Master signal database on the server: merge CIC's signals, mapped to every engine that defines them** — needs you · DRIVELOG · PC · Lead<br>Published on both PC feeds. Rented server still serves the older data: needs the owner's upload. App code waiting for Mac typecheck, then merge and a new build<br>Must: Every shared row is in the master or listed with a reason; app can select each with its source; only car-checked ones say confirmed; second reviewer
+- **Build 35 to iPhone (after the next-build merges)** — working · DRIVELOG · MAC · Lead<br>Candidate 8602607 ready: new readings, diagnosis fixes, warm-up question, pedal rest, unproven boost target. Mac typecheck and full run next<br>Must: Installed build opens on the phone, checked by the owner. Blocker: merges, journeys
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
 - **Mac check: Faults bar with scan results** — to do · DRIVELOG · MAC · Lead<br>Not checked: the demo scan button stays off while the demo car moves

@@ -40,6 +40,7 @@ As of Dec 28, 3:36 PM. Made by `board.py`; do not edit this page.
 - **Shared signals 2: common layout, history, change list** — working · Drive Log PC<br>Asked; CIC reviews
 - **Shared signals 3: review all conflicts and names** — working · CIC PC lead<br>Sorting all differences first
 - **Shared signals A1: fix six layout gaps** — working · Drive Log PC<br>Owner: start now
+- **Shared signals A2: review the 673 new feed entries** — working · CIC PC lead<br>Automatic checks running
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Blocker: freeze (no unreviewed merge to main). No date<br>Must: Proof: main branch front page no longer points at the old write-code archives; reviewed before merge, checked by rev-code
@@ -73,7 +74,6 @@ As of Dec 28, 3:36 PM. Made by `board.py`; do not edit this page.
 - **Capture missing tuning readings (read-only)** — to do · Drive Log Mac, CIC Mac<br>Assigned; reviewed before any car run
 - **Shared signals 4: unit, replay and MHD checks** — to do · CIC PC lead
 - **Shared signals 5: release publishing and app switch-over** — to do · Drive Log, CIC<br>Apps match by address; every change tracked
-- **Shared signals A2: review the 673 new feed entries** — to do · CIC PC lead<br>After A1; feed stays as is meanwhile
 - **Shared signals A3: publish corrected pack** — to do · Drive Log PC<br>After A2
 - **One combined visit** — to do · no owner<br>Superseded: old stick replaced by the new visit stick line; do not use the old file
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval

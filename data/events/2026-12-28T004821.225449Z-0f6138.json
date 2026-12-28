@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-28T00:48:21.225449Z", "by": "CIC PC lead", "task": "Screen speed on the head unit: about 1 frame a second", "owner": "CIC PC lead", "state": "done", "note": "Fixed on the car: live frames about 30-80 ms. Full screen changes still about 1 s; tracked for the next build", "req": null, "on": null}

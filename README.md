@@ -73,6 +73,7 @@ As of Dec 28, 3:20 PM. Made by `board.py`; do not edit this page.
 - **Shared signals 4: unit, replay and MHD checks** — to do · CIC PC lead
 - **Shared signals 5: release publishing and app switch-over** — to do · Drive Log, CIC<br>Apps match by address; every change tracked
 - **Shared signals A1: fix six layout gaps** — to do · Drive Log PC<br>After usage reset
+- **Shared signals A2: review the 673 new feed entries** — to do · CIC PC lead<br>After A1; feed stays as is meanwhile
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 
 <details><summary>100 done or cancelled</summary>

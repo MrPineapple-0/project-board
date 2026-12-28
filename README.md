@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 3:08 PM. Made by `board.py`; do not edit this page.
+As of Dec 28, 3:10 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -285,7 +285,6 @@ As of Dec 28, 3:08 PM. Made by `board.py`; do not edit this page.
 - **Decide: verification marks on standard readings, demoting on a disagreeing drive, thresholds** — needs you · DRIVELOG · PC · Lead<br>Three open choices from the drive-log verification work
 - **Decide: compare boost target with pressure before throttle instead of manifold pressure** — needs you · DRIVELOG · PC · Lead<br>Affects how boost tracking is judged. Unchanged today<br>Must: Owner's answer recorded; PC lead
 - **Master signal database on the server: merge CIC's signals, mapped to every engine that defines them** — needs you · DRIVELOG · PC · Lead<br>Published on both PC feeds. Rented server still serves the older data: needs the owner's upload. App code waiting for Mac typecheck, then merge and a new build<br>Must: Every shared row is in the master or listed with a reason; app can select each with its source; only car-checked ones say confirmed; second reviewer
-- **Build 35 to iPhone (after the next-build merges)** — working · DRIVELOG · MAC · Lead<br>Merged 420d119. Unit tests, typecheck and bench pass on Mac; no journeys run (owner: skip). Mac lead building and installing<br>Must: Installed build opens on the phone, checked by the owner. Blocker: merges, journeys
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
 - **Mac check: Faults bar with scan results** — to do · DRIVELOG · MAC · Lead<br>Not checked: the demo scan button stays off while the demo car moves
@@ -318,7 +317,7 @@ As of Dec 28, 3:08 PM. Made by `board.py`; do not edit this page.
 - **MVP exit 4: release gate, all F and G series** — paused · DRIVELOG · PC · Lead<br>After the database batches and exits 1 to 3<br>Must: Support list per engine says confirmed, database only or missing; no open safety finding
 - **MVP exit 5: server page of signal status by engine code and type** — paused · DRIVELOG · PC · Lead<br>Owner Dec 27. Private signed-in page; reports verify signals, unconfirmed ones flagged<br>Must: A real report changes statuses; page lists signal name, address, decoding, status and car count per engine; unconfirmed flagged; app picks up verified status; no identifying data public
 
-<details><summary>81 done or cancelled</summary>
+<details><summary>82 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -383,6 +382,7 @@ As of Dec 28, 3:08 PM. Made by `board.py`; do not edit this page.
 - **Use today's car captures as offline replays (with CIC)** — done, unchecked · DRIVELOG · PC · Lead<br>Drive Log: all 3 complete recordings from today replay offline with no differences (Mac lead's report). CIC given location and format; its own use is on CIC's side
 - **Next build: show the relative pedal (0 at rest) instead of the raw pedal reading** — done, unchecked · DRIVELOG · PC · Lead<br>Merged bbf2755 after second review; Mac tests and typecheck passed. Not yet tried on the phone or a car<br>Must: Tests and typecheck pass and the phone shows 0 with foot off; owner check. ETA: merge today
 - **Next build: fixes from today's drive (slow boost sampling, raw names, fuel rail warnings)** — done, unchecked · DRIVELOG · PC · Lead<br>Merged bbf2755 after second review; Mac tests and typecheck passed. Not yet tried on the phone or a car<br>Must: Next drive log samples boost about once a second and names no raw codes; PC lead. ETA: merge today
+- **Build 35 to iPhone (after the next-build merges)** — done, unchecked · DRIVELOG · MAC · Lead<br>Installed and launched Dec 28. Unit tests and typecheck passed; journeys skipped on the owner's word; not tried on a car<br>Must: Installed build opens on the phone, checked by the owner. Blocker: merges, journeys
 - **Next build: full-pedal pulls may never register on this car** — done, unchecked · DRIVELOG · PC · Lead<br>Merged after second review; Mac tests (2075) and typecheck pass. Not tried on the phone or car; owner records the floored value in the app<br>Must: A test shows a pull counted at this car's floored value; checked by second reviewer. Blocker: owner; A test shows a pull counted at this car's floored value; second reviewer checks; owner takes the floored reading in the app
 - **Older leftover: permission screen moves on while the location prompt is up** — done, unchecked · DRIVELOG · PC · Lead<br>Merged c59bdb4 after second review; Mac tests and typecheck passed. Not tried on a phone<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Older leftover: last Health check is not kept after quitting** — done, unchecked · DRIVELOG · PC · Lead<br>Merged c59bdb4 after second review; Mac tests and typecheck passed. Not tried on a phone<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead

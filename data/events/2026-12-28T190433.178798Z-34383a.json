@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-28T19:04:33.178798Z", "by": "CIC PC lead", "task": "Visit stick did not start: find why", "owner": null, "state": "done", "note": "Cause: a shell built-in name clash; fixed and reviewed; new file to be built, then your yes", "req": null, "on": null}

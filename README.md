@@ -77,6 +77,7 @@ As of Dec 29, 3:11 PM. Made by `board.py`; do not edit this page.
 - **Shared signals 5: release publishing and app switch-over** — to do · Drive Log, CIC<br>Apps match by address; every change tracked
 - **Stage two: CarPlay inside head unit and phone navigation on HUD** — to do · CIC PC lead<br>Not started; after the first install
 - **Back up head unit essentials only** — to do · CIC PC HUD<br>After stick A
+- **Install: check program and packages** — to do · CIC PC worker<br>After release description
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 - **New visit stick: write and run** — paused · You<br>Held: a final combined stick replaces it; do not run it
 

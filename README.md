@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 29, 3:06 PM. Made by `board.py`; do not edit this page.
+As of Dec 29, 3:11 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -41,6 +41,7 @@ As of Dec 29, 3:06 PM. Made by `board.py`; do not edit this page.
 - **Shared signals 3: review all conflicts and names** — working · CIC PC lead<br>All decided by rules: 1,444 unresolved and excluded; not applied to a pack yet
 - **Shared signals 4: unit, replay and MHD checks** — working · CIC PC lead<br>5,897 pass, 15,381 listed; replay weak
 - **Stick A: HUD draw, temporary screens, disk map** — working · CIC PC HUD<br>Building
+- **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Blocker: freeze (no unreviewed merge to main). No date<br>Must: Proof: main branch front page no longer points at the old write-code archives; reviewed before merge, checked by rev-code

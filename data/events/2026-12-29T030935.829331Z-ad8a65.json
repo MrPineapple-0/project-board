@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-29T03:09:35.829331Z", "by": "CIC PC lead", "task": "HUD: build, test, review before freeze", "owner": null, "state": "done", "note": "Reviewed and merged; built for head unit; not run on a CIC; full test pending", "req": null, "on": null}

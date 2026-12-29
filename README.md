@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 29, 10:33 AM. Made by `board.py`; do not edit this page.
+As of Dec 29, 11:21 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -72,7 +72,7 @@ As of Dec 29, 10:33 AM. Made by `board.py`; do not edit this page.
 - **Install package build and review** — to do · CIC PC lead<br>Not built yet
 - **Capture missing tuning readings (read-only)** — to do · Drive Log Mac, CIC Mac<br>Assigned; reviewed before any car run
 - **Shared signals 5: release publishing and app switch-over** — to do · Drive Log, CIC<br>Apps match by address; every change tracked
-- **Stage two: CarPlay inside head unit and phone navigation on HUD** — to do · no owner<br>After the first install
+- **Stage two: CarPlay inside head unit and phone navigation on HUD** — to do · CIC PC lead<br>Not started; after the first install
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 - **New visit stick: write and run** — paused · You<br>Held: a final combined stick replaces it; do not run it
 

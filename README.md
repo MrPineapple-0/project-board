@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 29, 3:11 PM. Made by `board.py`; do not edit this page.
+As of Dec 29, 6:36 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -323,6 +323,7 @@ As of Dec 29, 3:11 PM. Made by `board.py`; do not edit this page.
 - **Trip checks say too slow to judge: read what checks need faster** — to do · DRIVELOG · PC · Lead<br>Build 35 drive: throttle check needs 0.2 s, fuel rail 1.0 s; readings came slower, so both refused. No per-cylinder timing signal in the log. Diagnosis only, commit f3dceba not pushed<br>Must: Throttle and fuel rail checks can judge a normal drive, or the screen and docs say why not; second reviewer
 - **Read all engine signals through reading lists so they update fast** — to do · DRIVELOG · PC · Lead<br>Owner Dec 29: 'implement this. basically all signals for engine type should be read that way so it's quick'. Today one list of 32; engine self-sending off until the read-speed test passes. Not started<br>Must: All engine readings the app reads use lists or self-sending where the car accepts them, plain reads otherwise; lists cleared on end and after a lost link; rates measured on the car at the owner's yes; second reviewer
 - **Next build: read all engine signals the fast way (several reading lists)** — to do · DRIVELOG · PC · Lead<br>Owner request relayed by the Mac session. After the weekly reset. Not tried on a car<br>Must: Tests with a fake car incl. refusals and clearing; second reviewer; Mac typecheck; owner's parked run before merge
+- **Next build: every reading selectable as a gauge, by default on every car** — to do · DRIVELOG · PC · Lead<br>Owner approved. After the fast-reading work<br>Must: Tests show every read signal can be a gauge on any car; named gauges for useful groups; second reviewer; Mac typecheck
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — paused · DRIVELOG · MAC · Lead<br>Scans done Dec 26; no new readings proven. Rest waits for a car visit<br>Must: Tested on the simulated car; report has no VIN; Recording replays offline with no differences; Mac lead. ETA: next car session
 - **One current next-build list (in, out or already fixed), with stale docs corrected** — paused · DRIVELOG · PC · Lead<br>Paused Dec 26 on the owner's word; resume on the owner's word. All build 35 work is merged; full run stopped part way, no result<br>Must: Document matches the board after the merges; PC lead. ETA: today
 - **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Owner stopped Drive Log work Dec 26, close to usage limit. Do not restart without the owner<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead

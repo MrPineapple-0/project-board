@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 29, 2:45 PM. Made by `board.py`; do not edit this page.
+As of Dec 29, 2:46 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -294,7 +294,7 @@ As of Dec 29, 2:45 PM. Made by `board.py`; do not edit this page.
 - **Decide: verification marks on standard readings, demoting on a disagreeing drive, thresholds** — needs you · DRIVELOG · PC · Lead<br>Three open choices from the drive-log verification work
 - **Decide: compare boost target with pressure before throttle instead of manifold pressure** — needs you · DRIVELOG · PC · Lead<br>Affects how boost tracking is judged. Unchanged today<br>Must: Owner's answer recorded; PC lead
 - **Master signal database on the server: merge CIC's signals, mapped to every engine that defines them** — needs you · DRIVELOG · PC · Lead<br>Published on both PC feeds. Rented server still serves the older data: needs the owner's upload. App code waiting for Mac typecheck, then merge and a new build<br>Must: Every shared row is in the master or listed with a reason; app can select each with its source; only car-checked ones say confirmed; second reviewer
-- **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>NOT in next build: needs the car and the owner. When: at a car visit the owner agrees to. Cable module scan stays switched off until checked<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner
+- **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Owner Dec 29, at this session: 'enable this a we'll add to todo back log'. Switch ENETModuleScan.verifiedOnCar is still off. Not changed yet<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner; Scan is enabled for the ENET cable; first scan parked, one car tool at a time, at the owner's yes; result recorded
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
 - **Mac check: Faults bar with scan results** — to do · DRIVELOG · MAC · Lead<br>Not checked: the demo scan button stays off while the demo car moves
 - **After build 35: check boost on a real drive** — to do · DRIVELOG · MAC · Lead<br>Owner drives with build 35; check signal rates, boost target, zoomed graphs, warm-up note

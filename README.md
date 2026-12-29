@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 28, 8:23 PM. Made by `board.py`; do not edit this page.
+As of Dec 28, 8:31 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -312,6 +312,7 @@ As of Dec 28, 8:23 PM. Made by `board.py`; do not edit this page.
 - **Database signals batch 7: confirm the rest of the owner's engine family** — to do · DRIVELOG · PC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Needs drives<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Database signals batch 8: modules on the owner's car, then other engine families** — to do · DRIVELOG · PC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Needs other cars or testers<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Next build: boost target compared with pressure before the throttle** — to do · DRIVELOG · PC · Lead<br>Owner approved. Today target (before throttle) is compared with manifold boost. After the weekly reset<br>Must: Test shows target and actual both before-throttle, manifold boost separate; second reviewer; Mac typecheck
+- **Next build: tune checks to the real read rates (throttle, rail, cam, AI wording)** — to do · DRIVELOG · PC · Lead<br>Owner approved. After the weekly reset; final limits after the owner's read-speed test<br>Must: Tests pass, second reviewer, Mac typecheck; limits confirmed by the read-speed test
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — paused · DRIVELOG · MAC · Lead<br>Scans done Dec 26; no new readings proven. Rest waits for a car visit<br>Must: Tested on the simulated car; report has no VIN; Recording replays offline with no differences; Mac lead. ETA: next car session
 - **One current next-build list (in, out or already fixed), with stale docs corrected** — paused · DRIVELOG · PC · Lead<br>Paused Dec 26 on the owner's word; resume on the owner's word. All build 35 work is merged; full run stopped part way, no result<br>Must: Document matches the board after the merges; PC lead. ETA: today
 - **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Owner stopped Drive Log work Dec 26, close to usage limit. Do not restart without the owner<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead

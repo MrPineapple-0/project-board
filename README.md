@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 29, 2:51 PM. Made by `board.py`; do not edit this page.
+As of Dec 29, 3:06 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -297,7 +297,6 @@ As of Dec 29, 2:51 PM. Made by `board.py`; do not edit this page.
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Owner Dec 29, at this session: 'enable this a we'll add to todo back log'. Switch ENETModuleScan.verifiedOnCar is still off. Not changed yet<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner; Scan is enabled for the ENET cable; first scan parked, one car tool at a time, at the owner's yes; result recorded
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
 - **Mac check: Faults bar with scan results** — to do · DRIVELOG · MAC · Lead<br>Not checked: the demo scan button stays off while the demo car moves
-- **After build 35: check boost on a real drive** — to do · DRIVELOG · MAC · Lead<br>Owner drives with build 35. Compare 4205 and 580B minus ambient with a tuner log; check 4205 read rate, boost target, zoomed graphs, warm-up note
 - **Tuner fields still unconfirmed** — to do · DRIVELOG · MAC · Lead<br>Wastegate base/P/D, MSV duration, fuel mode, torque limiter not found; ignition angles to sample while revving
 - **Identify unknown-meaning engine readings** — to do · DRIVELOG · MAC · Lead<br>Sample at a car visit, parked, with the engine changing state
 - **Old agent folders with uncommitted edits on the Mac** — to do · DRIVELOG · MAC · Lead<br>Five old folders left untouched; keep or drop is the owner's call
@@ -331,7 +330,7 @@ As of Dec 29, 2:51 PM. Made by `board.py`; do not edit this page.
 - **MVP exit 5: server page of signal status by engine code and type** — paused · DRIVELOG · PC · Lead<br>Owner Dec 27. Private signed-in page; reports verify signals, unconfirmed ones flagged<br>Must: A real report changes statuses; page lists signal name, address, decoding, status and car count per engine; unconfirmed flagged; app picks up verified status; no identifying data public
 - **Shared dataset A6: app matches readings by key; test fails on replaced values; show review label; byte order and range** — paused · DRIVELOG · PC · Lead<br>Waiting for the weekly usage reset (Dec 29 about 22:00 EDT). Not started<br>Must: Tests pass, second reviewer, Mac typecheck
 
-<details><summary>84 done or cancelled</summary>
+<details><summary>85 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -405,6 +404,7 @@ As of Dec 29, 2:51 PM. Made by `board.py`; do not edit this page.
 - **Older leftover: wording (other makes show BMW text; two different 'self tests')** — done, unchecked · DRIVELOG · PC · Lead<br>Merged c59bdb4 after second review; Mac tests and typecheck passed. Not tried on a phone<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
 - **Enable every signal the car capture confirmed (check none is left out)** — done, unchecked · DRIVELOG · PC · Lead<br>Audit: all 97 confirmed requests can be picked as gauges and recorded (3 need the BMW data download; not all at once, by limit). Only 24 are second-reading checked; 73 rest on the owner's mark. Not tried in the app<br>Must: Each confirmed request is listed as selectable and recorded, or with the reason it is not; checked against the survey results by a second reviewer
 - **From the car logs: list further signals that could be added, with proof per item** — done, unchecked · DRIVELOG · PC · Lead<br>List written (claude/fg-signals d52121d), with the proof each item still needs. Nothing added<br>Must: A list with, per item, the request, what was seen to change, and what proof is still needed; checked by PC lead
+- **After build 35: check boost on a real drive** — done, unchecked · DRIVELOG · MAC · Lead<br>Two drives Dec 29 read. 4205 and 4AB0 read about every 0.45 s; 4AB0 moved with load (100.6 to 108 kPa). Light driving only, no hard pull; a pull and tuner-log comparison still open
 - **Diagnosis improvement step 1: replay scorecard with planted faults (baseline)** — done, unchecked · DRIVELOG · PC · Lead<br>Baseline 793a3d0 (own branch): 20 of 23 planted faults named; 3 missed, 2 false alarms. Synthetic drives only; full test suite not run<br>Must: Scorecard test passes and prints found, missed and false alarms per fault; PC lead checks
 - **Diagnosis fix: boost short from tip-in rated as slow spool** — done, unchecked · DRIVELOG · PC · Lead<br>Shipped in build 35 (420d119) after second review and Mac unit tests. Not tried on a car<br>Must: Second reviewer passes; scorecard unchanged or better; Mac tests pass; then merge
 - **Shared signal dataset step 2: six review fixes before any release** — done, unchecked · DRIVELOG · PC · Lead<br>Fixed (d74bb95, own branch, unit tests pass); corrected pack 2026-12-28-r1 published to both PC feeds on the owner's yes: 632 readings, none car-checked. CIC has not re-reviewed the fixes. Rented server unchanged<br>Must: All six closed with tests and CIC's review passes

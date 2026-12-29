@@ -70,7 +70,7 @@ As of Dec 29, 2:42 PM. Made by `board.py`; do not edit this page.
 - **Next build: gear R, combined reads, faster page changes, slow values expiring** — to do · CIC PC lead
 - **Merge, review and freeze** — to do · CIC PC lead<br>Waits on restore proof and merge review
 - **Gear 1-8 reading, car parked** — to do · You<br>Read-only cable tool reviewed; not run; needs your yes
-- **Install package build and review** — to do · CIC PC lead<br>Not built yet
+- **Install package build and review** — to do · CIC PC lead<br>Files to be ready while backup runs
 - **Capture missing tuning readings (read-only)** — to do · Drive Log Mac, CIC Mac<br>Assigned; reviewed before any car run
 - **Shared signals 5: release publishing and app switch-over** — to do · Drive Log, CIC<br>Apps match by address; every change tracked
 - **Stage two: CarPlay inside head unit and phone navigation on HUD** — to do · CIC PC lead<br>Not started; after the first install

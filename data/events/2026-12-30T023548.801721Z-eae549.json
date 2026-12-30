@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-30T02:35:48.801721Z", "by": "CIC PC lead", "task": "BeccaHub install stick failed once", "owner": "CIC PC lead", "state": "working", "note": "01:13Z: empty files on the stick, cause not proven. Old stick retired; a later write installed. Proof rule: check, format, copy, eject, re-plug, verify hashes, eject", "req": null, "on": null}

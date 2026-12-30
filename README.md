@@ -28,7 +28,6 @@ As of Dec 29, 9:35 PM. Made by `board.py`; do not edit this page.
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
 - **HUD test: drew nothing, run stopped early** — blocked on CIC PC lead · CIC PC lead<br>Park check failed; restart or battery, not proven. No rerun until reviewed
-- **One combined visit: disk look, practice install, full backup** — needs you · You<br>Stick written 05:21Z, not run. Two inserts; second one engine off with charger, long backup
 - **Freeze check and final combined test stick** — needs you · You<br>Logging stick 79031278 written and verified; run the car visit
 - **HUD test without Park check** — needs you · you<br>Built and tested on PC, not on car, no stick written. Parked only: nothing checks the gear now
 - **BeccaHub 0.1.1: screen lock fix** — needs you · you<br>Built and tested on PC, not on car. Needs your yes to write a healthy stick
@@ -86,7 +85,7 @@ As of Dec 29, 9:35 PM. Made by `board.py`; do not edit this page.
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 - **New visit stick: write and run** — paused · You<br>Held: a final combined stick replaces it; do not run it
 
-<details><summary>106 done or cancelled</summary>
+<details><summary>107 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -193,6 +192,7 @@ As of Dec 29, 9:35 PM. Made by `board.py`; do not edit this page.
 - **Live screens step 1: accept this car's engine software version** — cancelled · PC agent engine-id<br>Not needed: the unit's own engine reply matches the existing data. The earlier mismatch finding was wrong<br>Must: Proof: only this version and the old one accepted; rpm and coolant plausible; reviewer checks
 - **Confirmation stick: which missing values exist and can be proven before install** — cancelled · CIC Mac support<br>Duplicate of 'Confirm every reading for first install'<br>Must: Proof: table with evidence per value; reviewed stick; values compared with the cluster on the car
 - **Full read-only backup of the head unit before flash** — cancelled · Mac support<br>Duplicate of: Full backup of the CIC before any flash<br>Must: Proof: size report, review, read and compare
+- **One combined visit: disk look, practice install, full backup** — cancelled · You<br>Replaced by the install on the car; backup dropped by owner
 - **One combined visit** — cancelled · CIC PC lead<br>Superseded by the final combined test stick
 
 </details>

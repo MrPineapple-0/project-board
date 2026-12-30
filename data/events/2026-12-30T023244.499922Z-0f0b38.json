@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-30T02:32:44.499922Z", "by": "CIC PC lead", "task": "BeccaHub installed on the car (0.1.0)", "owner": null, "state": "done", "note": "Opens after a full restart; does not reopen after exit", "req": null, "on": null}

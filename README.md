@@ -83,6 +83,7 @@ As of Dec 30, 1:22 AM. Made by `board.py`; do not edit this page.
 - **Install: check program and packages** — to do · CIC PC worker<br>After release description
 - **BeccaHub redesign (screens)** — to do · CIC PC lead<br>After first install; not started
 - **New BeccaHub install on car** — to do · You<br>After the redesign passes; stick write and install need your yes. ETA: your visit
+- **HUD gauges parked test (first on the HUD)** — to do · You with CIC PC lead<br>Version 0.1.7 reviewed; waits for new BeccaHub install. ETA: after that visit
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 - **New visit stick: write and run** — paused · You<br>Held: a final combined stick replaces it; do not run it
 

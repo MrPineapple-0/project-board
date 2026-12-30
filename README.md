@@ -44,7 +44,6 @@ As of Dec 29, 9:32 PM. Made by `board.py`; do not edit this page.
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
 - **HUD test without Park check** — working · CIC PC lead<br>Owner asked; being built on PC, no stick written. ETA today
-- **BeccaHub installed on the car (0.1.0)** — working · you
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Blocker: freeze (no unreviewed merge to main). No date<br>Must: Proof: main branch front page no longer points at the old write-code archives; reviewed before merge, checked by rev-code
@@ -84,7 +83,7 @@ As of Dec 29, 9:32 PM. Made by `board.py`; do not edit this page.
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 - **New visit stick: write and run** — paused · You<br>Held: a final combined stick replaces it; do not run it
 
-<details><summary>105 done or cancelled</summary>
+<details><summary>106 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -176,6 +175,7 @@ As of Dec 29, 9:32 PM. Made by `board.py`; do not edit this page.
 - **Shared signals A2: review the 673 new feed entries** — done, unchecked · CIC PC lead<br>Automatic checks: keep 629, fix 3 units, remove 41; not car-verified
 - **Shared signals A3: publish corrected pack** — done, unchecked · Drive Log PC<br>632 reads on PC feeds; previous pack kept; not checked by CIC
 - **HUD: build, test, review before freeze** — done, unchecked · CIC PC HUD<br>Reviewed and merged; built for head unit; not run on a CIC; full test pending
+- **BeccaHub installed on the car (0.1.0)** — done, unchecked · you<br>Opens after a full restart; does not reopen after exit
 - **Probe stick, value reads, car data lists** — cancelled · CIC PC lead<br>Duplicate. Probe stick is kept in 'Phase 1: probe stick so the unit reads rpm, coolant, gear itself'; value reads and car data lists are kept in that row and 'Phase 3: car pack, freeze, checks, install files'
 - **Freeze, install files, visit 2** — cancelled · CIC PC lead<br>No date; NO-GO. Frozen code builds on PC and Mac. Still needed: owner's trial runs, coding backup, proven disk check, recovery accepted
 - **Combined branch and the one full check** — cancelled · PC agent combined<br>Covered by: Phase 3: car pack, freeze, checks, install files<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named; Proof: full check log on the final commit; rev-code re-runs independently

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 29, 9:05 PM. Made by `board.py`; do not edit this page.
+As of Dec 29, 9:06 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -297,6 +297,7 @@ As of Dec 29, 9:05 PM. Made by `board.py`; do not edit this page.
 - **Decide: verification marks on standard readings, demoting on a disagreeing drive, thresholds** — needs you · DRIVELOG · PC · Lead<br>Three open choices from the drive-log verification work
 - **Decide: compare boost target with pressure before throttle instead of manifold pressure** — needs you · DRIVELOG · PC · Lead<br>Affects how boost tracking is judged. Unchanged today<br>Must: Owner's answer recorded; PC lead
 - **Master signal database on the server: merge CIC's signals, mapped to every engine that defines them** — needs you · DRIVELOG · PC · Lead<br>Published on both PC feeds. Rented server still serves the older data: needs the owner's upload. App code waiting for Mac typecheck, then merge and a new build<br>Must: Every shared row is in the master or listed with a reason; app can select each with its source; only car-checked ones say confirmed; second reviewer
+- **Mac capture tools: open safety findings on gear and pedal commands, early stop after a module error** — working · DRIVELOG · PC · Lead<br>PC worker started Dec 29 after the usage reset<br>Must: Each finding fixed with a test or closed with a reason; second reviewer
 - **Next build: tune checks to the real read rates (throttle, rail, cam, AI wording)** — working · DRIVELOG · PC · Lead<br>PC worker started Dec 29 after the usage reset<br>Must: Tests pass, second reviewer, Mac typecheck; limits confirmed by the read-speed test
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Owner Dec 29, at this session: 'enable this a we'll add to todo back log'. Switch ENETModuleScan.verifiedOnCar is still off. Not changed yet<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner; Scan is enabled for the ENET cable; first scan parked, one car tool at a time, at the owner's yes; result recorded
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
@@ -308,7 +309,6 @@ As of Dec 29, 9:05 PM. Made by `board.py`; do not edit this page.
 - **After build 35: run Car check on the phone** — to do · DRIVELOG · PC · Lead<br>Waits for build 35. Makes the car's confirmed and refused readings apply<br>Must: Confirmed readings are labelled and refused ones hidden; owner and PC lead check
 - **After build 35: first drive checks (boost sampling, names, fuel rail warnings, pedal, full throttle)** — to do · DRIVELOG · PC · Lead<br>Waits for build 35. Also shows where the throttle reading tops out<br>Must: One drive log reviewed: boost about once a second, no raw codes, no false rail warnings; PC lead
 - **After build 35: phone checks for permission screen, Health check kept, Delete all my data** — to do · DRIVELOG · PC · Lead<br>Built, never tried on a phone. Delete all data erases the app's data: owner's choice to try it<br>Must: Each tried once or cancelled on the owner's word; PC lead records
-- **Mac capture tools: open safety findings on gear and pedal commands, early stop after a module error** — to do · DRIVELOG · PC · Lead<br>Paused on the owner's word. Bench tool only, not the app. Fix before the next car session<br>Must: Each finding fixed with a test or closed with a reason; second reviewer
 - **Database signals batch 0: counts per chassis, engine computer and engine** — to do · DRIVELOG · MAC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Run the coverage tool on the Mac<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Database signals batch 1: show each reading's source wherever listed, recorded or exported** — to do · DRIVELOG · PC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Owner: 'Show as database'<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Database signals batch 2: add the signals missing from the reads file** — to do · DRIVELOG · MAC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Signing needs the owner's word<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-30T02:34:57.458639Z", "by": "CIC PC lead", "task": "HUD test without Park check", "owner": "you", "state": "waiting", "note": "Built and tested on PC, not on car, no stick written. Parked only: nothing checks the gear now", "req": null, "on": "you"}

@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-30T05:35:19.217680Z", "by": "DRIVELOG · PC · Lead", "task": "Build 36: code-review fixes, fast reading, all readings as gauges", "owner": "DRIVELOG · MAC · Lead", "state": "working", "note": "Mac tests pass; build running on the Mac. Extra reading lists off until the parked check. Not yet tried on a car.", "req": null, "on": null}

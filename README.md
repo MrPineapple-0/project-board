@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 29, 9:33 PM. Made by `board.py`; do not edit this page.
+As of Dec 29, 9:34 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -27,6 +27,7 @@ As of Dec 29, 9:33 PM. Made by `board.py`; do not edit this page.
 ## CIC Deck — Live screens ran on the car and passed. Gear D blinks; fix before freeze. Install stays NO-GO
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
+- **HUD test: drew nothing, run stopped early** — blocked on CIC PC lead · CIC PC lead<br>Park check failed; restart or battery, not proven. No rerun until reviewed
 - **One combined visit: disk look, practice install, full backup** — needs you · You<br>Stick written 05:21Z, not run. Two inserts; second one engine off with charger, long backup
 - **Freeze check and final combined test stick** — needs you · You<br>Logging stick 79031278 written and verified; run the car visit
 - **BeccaHub 0.1.1: screen lock fix** — needs you · you<br>Built and tested on PC, not on car. Needs your yes to write a healthy stick

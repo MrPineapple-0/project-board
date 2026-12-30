@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-30T04:41:40.891875Z", "by": "DRIVELOG · PC · Lead", "task": "Connection, reconnect and background fixes from the Mac app test", "owner": null, "state": "done", "note": "Merged; second review; Mac tests and typecheck pass. Not built or tried on a device.", "req": null, "on": null}

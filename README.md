@@ -86,6 +86,7 @@ As of Dec 30, 1:22 AM. Made by `board.py`; do not edit this page.
 - **HUD gauges parked test (first on the HUD)** — to do · You with CIC PC lead<br>Version 0.1.7 reviewed; waits for new BeccaHub install. ETA: after that visit
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 - **New visit stick: write and run** — paused · You<br>Held: a final combined stick replaces it; do not run it
+- **CarPlay MMI install (very last; HUD arrows off)** — paused · CIC Mac support<br>Parked until BeccaHub is good. Merging arrows with gauges is backlog. No ETA
 
 <details><summary>109 done or cancelled</summary>
 

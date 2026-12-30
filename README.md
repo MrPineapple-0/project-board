@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 30, 12:35 AM. Made by `board.py`; do not edit this page.
+As of Dec 30, 12:46 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -308,6 +308,7 @@ As of Dec 30, 12:35 AM. Made by `board.py`; do not edit this page.
 - **Next build: every reading selectable as a gauge, by default on every car** — needs you · DRIVELOG · PC · Lead<br>Built, reviewed, Mac tests and typecheck pass. Unmerged: sits on fast reading, which waits for your parked list check<br>Must: Tests show every read signal can be a gauge on any car; named gauges for useful groups; second reviewer; Mac typecheck
 - **Next build: tune checks to the real read rates (throttle, rail, cam, AI wording)** — working · DRIVELOG · PC · Lead<br>PC worker started Dec 29 after the usage reset<br>Must: Tests pass, second reviewer, Mac typecheck; limits confirmed by the read-speed test
 - **Build 36: code-review fixes, fast reading, all readings as gauges** — working · DRIVELOG · MAC · Lead<br>Mac tests pass; build running on the Mac. Extra reading lists off until the parked check. Not yet tried on a car
+- **Build 36** — working · DRIVELOG · MAC · Lead<br>Built and installing
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Owner Dec 29, at this session: 'enable this a we'll add to todo back log'. Switch ENETModuleScan.verifiedOnCar is still off. Not changed yet<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner; Scan is enabled for the ENET cable; first scan parked, one car tool at a time, at the owner's yes; result recorded
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
 - **Mac check: Faults bar with scan results** — to do · DRIVELOG · MAC · Lead<br>Not checked: the demo scan button stays off while the demo car moves

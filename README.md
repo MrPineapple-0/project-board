@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 29, 9:24 PM. Made by `board.py`; do not edit this page.
+As of Dec 29, 9:25 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -79,6 +79,7 @@ As of Dec 29, 9:24 PM. Made by `board.py`; do not edit this page.
 - **Stage two: CarPlay inside head unit and phone navigation on HUD** — to do · CIC PC lead<br>Not started; after the first install
 - **Back up head unit essentials only** — to do · CIC PC HUD<br>After stick A
 - **Install: check program and packages** — to do · CIC PC worker<br>After release description
+- **BeccaHub redesign (screens)** — to do · CIC PC lead<br>After first install; not started
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 - **New visit stick: write and run** — paused · You<br>Held: a final combined stick replaces it; do not run it
 

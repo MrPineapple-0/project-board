@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-30T03:24:39.411926Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: every reading selectable as a gauge, by default on every car", "owner": null, "state": "waiting", "note": "Built, reviewed, Mac tests and typecheck pass. Unmerged: sits on fast reading, which waits for your parked list check.", "req": null, "on": "you"}

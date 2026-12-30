@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-30T02:59:32.967368Z", "by": "DRIVELOG · PC · Lead", "task": "Read all engine signals through reading lists so they update fast", "owner": null, "state": "waiting", "note": "Built, reviewed, Mac tests and typecheck pass. Unmerged until your parked list check. Simulator tests need your app build yes.", "req": null, "on": "you"}

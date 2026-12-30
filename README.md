@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 30, 1:18 AM. Made by `board.py`; do not edit this page.
+As of Dec 30, 1:22 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -45,6 +45,7 @@ As of Dec 30, 1:18 AM. Made by `board.py`; do not edit this page.
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
 - **Backup stick: small areas, system image, data** — working · CIC Mac<br>Owner approved writing it; built and tested on PC, never run on a car. Then one car run, check on computer
+- **BeccaHub redesign: all screens to the new mocks, English only** — working · CIC PC lead<br>Screens built; combining and testing now. ETA about 03:00 Dec 30 (estimate)<br>Must: Screens match mocks; reviewed; knob flows QA tested; car pack with gearbox profile
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Blocker: freeze (no unreviewed merge to main). No date<br>Must: Proof: main branch front page no longer points at the old write-code archives; reviewed before merge, checked by rev-code

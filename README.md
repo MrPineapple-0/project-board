@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 29, 9:59 PM. Made by `board.py`; do not edit this page.
+As of Dec 29, 10:00 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -30,7 +30,6 @@ As of Dec 29, 9:59 PM. Made by `board.py`; do not edit this page.
 - **HUD test: drew nothing, run stopped early** — blocked on CIC PC lead · CIC PC lead<br>Park check failed; restart or battery, not proven. No rerun until reviewed
 - **Freeze check and final combined test stick** — needs you · You<br>Logging stick 79031278 written and verified; run the car visit
 - **HUD test without Park check** — needs you · you<br>Built and tested on PC, not on car, no stick written. Parked only: nothing checks the gear now
-- **BeccaHub 0.1.1: screen lock fix** — needs you · you<br>Built and tested on PC, not on car. Needs your yes to write a healthy stick
 - **Gear reading** — working · CIC PC lead<br>Replay and driving logs cannot replace the second parked pass or the unit's own read: they cannot prove the labels repeat, the gear number while moving, or that the unit itself can read it (docs/lead/results/gear-replay-20261226.md; Drive Log data has no gearbox reads). Needs both<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
 - **Path to final flash** — working · CIC PC lead<br>Speed-fix stick ran Dec 27: screens far faster, values no longer blinking. Engine refused combined reads (falls back to single). Gear R still not read. Full-screen redraw still about 1 s
@@ -84,7 +83,7 @@ As of Dec 29, 9:59 PM. Made by `board.py`; do not edit this page.
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 - **New visit stick: write and run** — paused · You<br>Held: a final combined stick replaces it; do not run it
 
-<details><summary>108 done or cancelled</summary>
+<details><summary>109 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -177,6 +176,7 @@ As of Dec 29, 9:59 PM. Made by `board.py`; do not edit this page.
 - **Shared signals A3: publish corrected pack** — done, unchecked · Drive Log PC<br>632 reads on PC feeds; previous pack kept; not checked by CIC
 - **HUD: build, test, review before freeze** — done, unchecked · CIC PC HUD<br>Reviewed and merged; built for head unit; not run on a CIC; full test pending
 - **BeccaHub installed on the car (0.1.0)** — done, unchecked · you<br>Opens after a full restart; does not reopen after exit
+- **BeccaHub 0.1.1: screen lock fix** — done, unchecked · you<br>Owner reports it works well on the car; 0.1.1 log not read yet
 - **BeccaHub install stick failed once** — done, unchecked · CIC PC lead<br>A later stick write installed BeccaHub on the car and the CIC shows it. Cause of the failure not proven
 - **Probe stick, value reads, car data lists** — cancelled · CIC PC lead<br>Duplicate. Probe stick is kept in 'Phase 1: probe stick so the unit reads rpm, coolant, gear itself'; value reads and car data lists are kept in that row and 'Phase 3: car pack, freeze, checks, install files'
 - **Freeze, install files, visit 2** — cancelled · CIC PC lead<br>No date; NO-GO. Frozen code builds on PC and Mac. Still needed: owner's trial runs, coding backup, proven disk check, recovery accepted

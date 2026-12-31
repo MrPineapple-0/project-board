@@ -49,6 +49,7 @@ As of Dec 31, 12:22 AM. Made by `board.py`; do not edit this page.
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
 - **BeccaHub redesign and major update** — working · CIC PC lead<br>0.3.0 building now; stick estimate 31 Dec late morning; then backup and install
+- **BeccaHub update: new pages and readings** — working · CIC PC lead<br>In progress: new pages, reading check, grouped reads
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
@@ -88,7 +89,6 @@ As of Dec 31, 12:22 AM. Made by `board.py`; do not edit this page.
 - **BeccaHub redesign (screens)** — to do · CIC PC lead<br>After first install; not started
 - **New BeccaHub install on car** — to do · You<br>After review and walk-through; stick write and install need your yes. ETA: your visit
 - **HUD gauges parked test (first on the HUD)** — to do · You with CIC PC lead<br>Version 0.1.7 reviewed; waits for new BeccaHub install. ETA: after that visit
-- **BeccaHub update: new pages and readings** — to do · CIC PC lead<br>Queued after controls and themes
 - **BeccaHub update: review, screen match, full check, install stick** — to do · CIC PC lead<br>Not started. Stick write needs owner yes
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 - **New visit stick: write and run** — paused · You<br>Held: a final combined stick replaces it; do not run it

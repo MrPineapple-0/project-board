@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 31, 9:21 AM. Made by `board.py`; do not edit this page.
+As of Dec 31, 10:14 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -33,7 +33,6 @@ As of Dec 31, 9:21 AM. Made by `board.py`; do not edit this page.
 - **Backup stick: small areas, system image, data** — needs you · Owner, CIC Mac<br>Second run partial. Fix passed review; rewrite needs your yes
 - **BeccaHub redesign and major update** — needs you · CIC PC lead<br>Ready. Release checks and stress test passed. No blocker. Needs a stick written with your yes, then install
 - **HUD parked test** — needs you · Owner<br>After the new BeccaHub is on the car
-- **BeccaHub update: new pages and readings** — needs you · CIC PC lead<br>In the install files; new readings unconfirmed until tried in car
 - **Car tests by cable: value audit and safe request size** — needs you · Mac<br>Reviewed on computer. Not run on car
 - **OPTION button on app screens** — needs you · CIC PC lead<br>Not delivered to the app today. Needs one press with logs on
 - **Gear reading** — working · CIC PC lead<br>Replay and driving logs cannot replace the second parked pass or the unit's own read: they cannot prove the labels repeat, the gear number while moving, or that the unit itself can read it (docs/lead/results/gear-replay-20261226.md; Drive Log data has no gearbox reads). Needs both<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
@@ -89,6 +88,7 @@ As of Dec 31, 9:21 AM. Made by `board.py`; do not edit this page.
 - **BeccaHub redesign (screens)** — to do · CIC PC lead<br>After first install; not started
 - **New BeccaHub install on car** — to do · You<br>After review and walk-through; stick write and install need your yes. ETA: your visit
 - **HUD gauges parked test (first on the HUD)** — to do · You with CIC PC lead<br>Version 0.1.7 reviewed; waits for new BeccaHub install. ETA: after that visit
+- **BeccaHub update: new pages and readings** — to do · CIC PC lead<br>Correction: partly built. Calculated values and own tile pages are not on screen. In the next update
 - **BeccaHub update: review, screen match, full check, install stick** — to do · CIC PC lead<br>Not started. Stick write needs owner yes
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 - **New visit stick: write and run** — paused · You<br>Held: a final combined stick replaces it; do not run it

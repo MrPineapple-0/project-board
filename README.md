@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 31, 12:33 AM. Made by `board.py`; do not edit this page.
+As of Dec 31, 12:40 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -321,6 +321,7 @@ As of Dec 31, 12:33 AM. Made by `board.py`; do not edit this page.
 - **Next build: tune checks to the real read rates (throttle, rail, cam, AI wording)** — working · DRIVELOG · PC · Lead<br>PC worker started Dec 29 after the usage reset<br>Must: Tests pass, second reviewer, Mac typecheck; limits confirmed by the read-speed test
 - **Build 36: code-review fixes, fast reading, all readings as gauges** — working · DRIVELOG · MAC · Lead<br>Mac tests pass; build running on the Mac. Extra reading lists off until the parked check. Not yet tried on a car
 - **Read through the F300 temporary list (accepted by the owner's engine computer)** — working · DRIVELOG · PC · Lead<br>PC tests pass (2124). Second review and Mac typecheck pending. Not yet tried through the app on the car<br>Must: Tests, second review, Mac typecheck; speed confirmed only by a car run
+- **Build 37: faster list reading plus all pending work that needs no car** — working · DRIVELOG · PC · Lead<br>Three PC workers running; self-test follows. Mac tests, builds and installs after one final head<br>Must: PC and Mac tests pass, second review; car checks stay separate
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Owner Dec 29, at this session: 'enable this a we'll add to todo back log'. Switch ENETModuleScan.verifiedOnCar is still off. Not changed yet<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner; Scan is enabled for the ENET cable; first scan parked, one car tool at a time, at the owner's yes; result recorded
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
 - **Mac check: Faults bar with scan results** — to do · DRIVELOG · MAC · Lead<br>Not checked: the demo scan button stays off while the demo car moves

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 31, 12:52 AM. Made by `board.py`; do not edit this page.
+As of Dec 31, 2:21 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -48,7 +48,7 @@ As of Dec 31, 12:52 AM. Made by `board.py`; do not edit this page.
 - **Stick A: HUD draw, temporary screens, disk map** — working · CIC PC HUD<br>Building
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
-- **BeccaHub redesign and major update** — working · CIC PC lead<br>0.3.0 building now; stick estimate 31 Dec late morning; then backup and install
+- **BeccaHub redesign and major update** — working · CIC PC lead<br>Running. Built; car package ok. Next: review, fixes, full test. Stick 31 Dec about 07:00-11:00
 - **BeccaHub update: new pages and readings** — working · CIC PC lead<br>In progress: new pages, reading check, grouped reads
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check

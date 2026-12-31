@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 30, 9:31 PM. Made by `board.py`; do not edit this page.
+As of Dec 30, 9:32 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -86,6 +86,7 @@ As of Dec 30, 9:31 PM. Made by `board.py`; do not edit this page.
 - **New BeccaHub install on car** — to do · You<br>After review and walk-through; stick write and install need your yes. ETA: your visit
 - **HUD gauges parked test (first on the HUD)** — to do · You with CIC PC lead<br>Version 0.1.7 reviewed; waits for new BeccaHub install. ETA: after that visit
 - **BeccaHub update: new pages and readings** — to do · CIC PC lead<br>Queued after controls and themes
+- **BeccaHub update: review, screen match, full check, install stick** — to do · CIC PC lead<br>Not started. Stick write needs owner yes
 - **Screen redesign: current and new side by side** — paused · CIC PC lead<br>For after the first install; draft saved to GitHub, needs a cleanup pass<br>Must: Accept: every screen covered, no overlaps, your approval
 - **New visit stick: write and run** — paused · You<br>Held: a final combined stick replaces it; do not run it
 - **CarPlay MMI install (very last; HUD arrows off)** — paused · CIC Mac support<br>Parked until BeccaHub is good. Merging arrows with gauges is backlog. No ETA

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 31, 7:52 AM. Made by `board.py`; do not edit this page.
+As of Dec 31, 9:21 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -31,7 +31,7 @@ As of Dec 31, 7:52 AM. Made by `board.py`; do not edit this page.
 - **Freeze check and final combined test stick** — needs you · You<br>Logging stick 79031278 written and verified; run the car visit
 - **HUD test without Park check** — needs you · you<br>Built and tested on PC, not on car, no stick written. Parked only: nothing checks the gear now
 - **Backup stick: small areas, system image, data** — needs you · Owner, CIC Mac<br>Second run partial. Fix passed review; rewrite needs your yes
-- **BeccaHub redesign and major update** — needs you · CIC PC lead<br>Install files ready and checked. Needs a stick written with your yes, then install in car
+- **BeccaHub redesign and major update** — needs you · CIC PC lead<br>Ready. Release checks and stress test passed. No blocker. Needs a stick written with your yes, then install
 - **HUD parked test** — needs you · Owner<br>After the new BeccaHub is on the car
 - **BeccaHub update: new pages and readings** — needs you · CIC PC lead<br>In the install files; new readings unconfirmed until tried in car
 - **Car tests by cable: value audit and safe request size** — needs you · Mac<br>Reviewed on computer. Not run on car

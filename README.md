@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 31, 6:21 AM. Made by `board.py`; do not edit this page.
+As of Dec 31, 7:12 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -48,7 +48,7 @@ As of Dec 31, 6:21 AM. Made by `board.py`; do not edit this page.
 - **Stick A: HUD draw, temporary screens, disk map** — working · CIC PC HUD<br>Building
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
-- **BeccaHub redesign and major update** — working · CIC PC lead<br>Stick files built. App tests pass. Release checks and stress test running. No blocker. Ready about 07:00-11:00
+- **BeccaHub redesign and major update** — working · CIC PC lead<br>Install files ready and signed off. Fixing 6 small text faults, new files about 08:30. Then needs a stick
 - **BeccaHub update: new pages and readings** — working · CIC PC lead<br>Connected in simulator; small fixes, then code review
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check

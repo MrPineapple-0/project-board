@@ -30,6 +30,7 @@ As of Dec 30, 9:32 PM. Made by `board.py`; do not edit this page.
 - **HUD test: drew nothing, run stopped early** — blocked on CIC PC lead · CIC PC HUD<br>Unit restarted on last run. Cause unknown until the backup is read. No rerun
 - **Freeze check and final combined test stick** — needs you · You<br>Logging stick 79031278 written and verified; run the car visit
 - **HUD test without Park check** — needs you · you<br>Built and tested on PC, not on car, no stick written. Parked only: nothing checks the gear now
+- **Backup stick: small areas, system image, data** — needs you · CIC Mac<br>First run incomplete. Fixed stick to be rewritten and run
 - **HUD parked test** — needs you · Owner<br>After the new BeccaHub is on the car
 - **Gear reading** — working · CIC PC lead<br>Replay and driving logs cannot replace the second parked pass or the unit's own read: they cannot prove the labels repeat, the gear number while moving, or that the unit itself can read it (docs/lead/results/gear-replay-20261226.md; Drive Log data has no gearbox reads). Needs both<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
@@ -45,7 +46,6 @@ As of Dec 30, 9:32 PM. Made by `board.py`; do not edit this page.
 - **Stick A: HUD draw, temporary screens, disk map** — working · CIC PC HUD<br>Building
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
-- **Backup stick: small areas, system image, data** — working · CIC Mac<br>Owner approved writing it; built and tested on PC, never run on a car. Then one car run, check on computer
 - **BeccaHub redesign and major update** — working · CIC PC lead<br>Current build in the car. Update: controls, named tabs, settings icon, themes building in simulator. Estimate 31 Dec afternoon
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check

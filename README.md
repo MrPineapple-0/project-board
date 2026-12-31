@@ -27,7 +27,7 @@ As of Dec 31, 12:22 AM. Made by `board.py`; do not edit this page.
 ## CIC Deck — Live screens ran on the car and passed. Gear D blinks; fix before freeze. Install stays NO-GO
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
-- **HUD test: drew nothing, run stopped early** — blocked on CIC PC lead · CIC PC HUD<br>Unit restarted on last run. Cause unknown until the backup is read. No rerun
+- **HUD test: drew nothing, run stopped early** — blocked on CIC PC lead · CIC PC HUD<br>Restart cause found. Guard in review. No rerun until gauges can draw
 - **Freeze check and final combined test stick** — needs you · You<br>Logging stick 79031278 written and verified; run the car visit
 - **HUD test without Park check** — needs you · you<br>Built and tested on PC, not on car, no stick written. Parked only: nothing checks the gear now
 - **Backup stick: small areas, system image, data** — needs you · Owner, CIC Mac<br>Rewritten and verified. Next car step: run it, before any update install

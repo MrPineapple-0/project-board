@@ -49,7 +49,7 @@ As of Dec 31, 2:21 AM. Made by `board.py`; do not edit this page.
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
 - **BeccaHub redesign and major update** — working · CIC PC lead<br>Running. Built; car package ok. Next: review, fixes, full test. Stick 31 Dec about 07:00-11:00
-- **BeccaHub update: new pages and readings** — working · CIC PC lead<br>In progress: new pages, reading check, grouped reads
+- **BeccaHub update: new pages and readings** — working · CIC PC lead<br>Connected in simulator; small fixes, then code review
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check

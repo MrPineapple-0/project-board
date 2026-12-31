@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-31T02:32:09.544324Z", "by": "CIC PC lead", "task": "Installer keeps flash read-only if interrupted; log size limits", "owner": "CIC PC lead", "state": "working", "note": "Installed version lacks it: do not interrupt an install", "req": null, "on": null}

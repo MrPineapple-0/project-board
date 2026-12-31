@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-31T08:35:48.970624Z", "by": "DRIVELOG · MAC · Lead", "task": "Build 37: faster list reading plus all pending work that needs no car", "owner": null, "state": "done", "note": "Built and installed Dec 31 (d16dca8). Car checks and server steps still open.", "req": null, "on": null}

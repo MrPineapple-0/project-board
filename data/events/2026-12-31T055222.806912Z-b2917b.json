@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2026-12-31T05:52:22.806912Z", "by": "DRIVELOG · PC · Lead", "task": "MVP exit 3: self-test report to server, one per install and engine type", "owner": null, "state": "todo", "note": "Build 37: code first; each server step waits for the owner's yes.", "req": null, "on": null}

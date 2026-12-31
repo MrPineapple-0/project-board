@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 31, 7:12 AM. Made by `board.py`; do not edit this page.
+As of Dec 31, 7:52 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -31,6 +31,7 @@ As of Dec 31, 7:12 AM. Made by `board.py`; do not edit this page.
 - **Freeze check and final combined test stick** — needs you · You<br>Logging stick 79031278 written and verified; run the car visit
 - **HUD test without Park check** — needs you · you<br>Built and tested on PC, not on car, no stick written. Parked only: nothing checks the gear now
 - **Backup stick: small areas, system image, data** — needs you · Owner, CIC Mac<br>Second run partial. Fix passed review; rewrite needs your yes
+- **BeccaHub redesign and major update** — needs you · CIC PC lead<br>Install files ready and checked. Needs a stick written with your yes, then install in car
 - **HUD parked test** — needs you · Owner<br>After the new BeccaHub is on the car
 - **Car tests by cable: value audit and safe request size** — needs you · Mac<br>Reviewed on computer. Not run on car
 - **OPTION button on app screens** — needs you · CIC PC lead<br>Not delivered to the app today. Needs one press with logs on
@@ -48,7 +49,6 @@ As of Dec 31, 7:12 AM. Made by `board.py`; do not edit this page.
 - **Stick A: HUD draw, temporary screens, disk map** — working · CIC PC HUD<br>Building
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
-- **BeccaHub redesign and major update** — working · CIC PC lead<br>Install files ready and signed off. Fixing 6 small text faults, new files about 08:30. Then needs a stick
 - **BeccaHub update: new pages and readings** — working · CIC PC lead<br>Connected in simulator; small fixes, then code review
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check

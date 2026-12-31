@@ -33,6 +33,7 @@ As of Dec 31, 7:52 AM. Made by `board.py`; do not edit this page.
 - **Backup stick: small areas, system image, data** — needs you · Owner, CIC Mac<br>Second run partial. Fix passed review; rewrite needs your yes
 - **BeccaHub redesign and major update** — needs you · CIC PC lead<br>Install files ready and checked. Needs a stick written with your yes, then install in car
 - **HUD parked test** — needs you · Owner<br>After the new BeccaHub is on the car
+- **BeccaHub update: new pages and readings** — needs you · CIC PC lead<br>In the install files; new readings unconfirmed until tried in car
 - **Car tests by cable: value audit and safe request size** — needs you · Mac<br>Reviewed on computer. Not run on car
 - **OPTION button on app screens** — needs you · CIC PC lead<br>Not delivered to the app today. Needs one press with logs on
 - **Gear reading** — working · CIC PC lead<br>Replay and driving logs cannot replace the second parked pass or the unit's own read: they cannot prove the labels repeat, the gear number while moving, or that the unit itself can read it (docs/lead/results/gear-replay-20261226.md; Drive Log data has no gearbox reads). Needs both<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
@@ -49,7 +50,6 @@ As of Dec 31, 7:52 AM. Made by `board.py`; do not edit this page.
 - **Stick A: HUD draw, temporary screens, disk map** — working · CIC PC HUD<br>Building
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
-- **BeccaHub update: new pages and readings** — working · CIC PC lead<br>Connected in simulator; small fixes, then code review
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check

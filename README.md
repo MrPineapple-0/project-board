@@ -30,7 +30,7 @@ As of Dec 31, 12:22 AM. Made by `board.py`; do not edit this page.
 - **HUD test: drew nothing, run stopped early** — blocked on CIC PC lead · CIC PC HUD<br>Restart cause found. Guard in review. No rerun until gauges can draw
 - **Freeze check and final combined test stick** — needs you · You<br>Logging stick 79031278 written and verified; run the car visit
 - **HUD test without Park check** — needs you · you<br>Built and tested on PC, not on car, no stick written. Parked only: nothing checks the gear now
-- **Backup stick: small areas, system image, data** — needs you · Owner, CIC Mac<br>Rewritten and verified. Next car step: run it, before any update install
+- **Backup stick: small areas, system image, data** — needs you · Owner, CIC Mac<br>Second run partial. Fix passed review; rewrite needs your yes
 - **HUD parked test** — needs you · Owner<br>After the new BeccaHub is on the car
 - **Car tests by cable: value audit and safe request size** — needs you · Mac<br>Reviewed on computer. Not run on car
 - **OPTION button on app screens** — needs you · CIC PC lead<br>Not delivered to the app today. Needs one press with logs on

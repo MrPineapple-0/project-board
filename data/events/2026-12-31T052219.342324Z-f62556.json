@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2026-12-31T05:22:19.342324Z", "by": "CIC PC lead", "task": "HUD test: drew nothing, run stopped early", "owner": "CIC PC HUD", "state": "blocked", "note": "Restart cause found. Guard in review. No rerun until gauges can draw", "req": null, "on": null}

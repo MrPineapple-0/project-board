@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 1, 3:45 AM. Made by `board.py`; do not edit this page.
+As of Jan 1, 12:22 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -44,7 +44,7 @@ As of Jan 1, 3:45 AM. Made by `board.py`; do not edit this page.
 - **Shared signals 4: unit, replay and MHD checks** — working · CIC PC lead<br>5,897 pass, 15,381 listed; replay weak
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
-- **BeccaHub redesign and major update** — working · CIC PC lead (app builder)<br>Code review and screen re-check fixes pushed; builder finishing. Partial tests only. Left: button map, check of the fixes, one full check, simulator, install stick, merge to main
+- **BeccaHub redesign and major update** — working · CIC PC lead (app builder; separate reviewer)<br>Review of the fixes said not ready (pump warning switch, vehicle all-clear over a warning, stale readings, braking timer, failing tests). Builder fixing; full app test run going. Then re-review, button map, one full check
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **CIC MMI install package (CarPlay, Android Auto, HUD)** — working · CIC PC lead (independent reviewer)<br>Merged build with install refusals and uninstall fixes; passes computer tests with a stand-in head unit. Final review running. Never run on a car. No backup: owner's choice
 - **HUD gauges share the head-up display with CIC MMI** — working · CIC PC lead<br>Review findings fixed, unit tests only; not built for the head unit since

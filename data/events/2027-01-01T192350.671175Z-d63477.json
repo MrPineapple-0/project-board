@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "gate", "at": "2027-01-01T19:23:50.671175Z", "by": "CIC PC lead", "gate": "App fixes: one test hung, being traced. CarPlay package waits on the owner. HUD still blank. Nothing new installed"}

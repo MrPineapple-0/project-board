@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 1, 2:23 PM. Made by `board.py`; do not edit this page.
+As of Jan 1, 2:47 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -327,7 +327,6 @@ As of Jan 1, 2:23 PM. Made by `board.py`; do not edit this page.
 - **Read through the F300 temporary list (accepted by the owner's engine computer)** — working · DRIVELOG · PC · Lead<br>PC tests pass (2124). Second review and Mac typecheck pending. Not yet tried through the app on the car<br>Must: Tests, second review, Mac typecheck; speed confirmed only by a car run
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Owner Dec 29, at this session: 'enable this a we'll add to todo back log'. Switch ENETModuleScan.verifiedOnCar is still off. Not changed yet<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner; Scan is enabled for the ENET cable; first scan parked, one car tool at a time, at the owner's yes; result recorded
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
-- **Mac check: Faults bar with scan results** — to do · DRIVELOG · MAC · Lead<br>Not checked: the demo scan button stays off while the demo car moves
 - **Tuner fields still unconfirmed** — to do · DRIVELOG · MAC · Lead<br>Wastegate base/P/D, MSV duration, fuel mode, torque limiter not found; ignition angles to sample while revving
 - **Identify unknown-meaning engine readings** — to do · DRIVELOG · MAC · Lead<br>Sample at a car visit, parked, with the engine changing state
 - **Old agent folders with uncommitted edits on the Mac** — to do · DRIVELOG · MAC · Lead<br>Five old folders left untouched; keep or drop is the owner's call
@@ -351,7 +350,7 @@ As of Jan 1, 2:23 PM. Made by `board.py`; do not edit this page.
 - **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Owner stopped Drive Log work Dec 26, close to usage limit. Do not restart without the owner<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead
 - **MVP exit 4: release gate, all F and G series** — paused · DRIVELOG · PC · Lead<br>After the database batches and exits 1 to 3<br>Must: Support list per engine says confirmed, database only or missing; no open safety finding
 
-<details><summary>100 done or cancelled</summary>
+<details><summary>101 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -451,6 +450,7 @@ As of Jan 1, 2:23 PM. Made by `board.py`; do not edit this page.
 - **Next build: journey tests as one run on the final version** — cancelled · DRIVELOG · MAC · Lead<br>Duplicate. Kept in the row 'Next build: full journey run'
 - **Next build: full journey run** — cancelled · DRIVELOG · MAC · Lead<br>Owner: run journeys only when needed; skipped for build 35<br>Must: All journeys pass or are listed as known gaps on the final commit; Mac lead. ETA: after the merges, today
 - **Build 35: install on iPhone and open on Mac** — cancelled · DRIVELOG · MAC · Lead<br>Duplicate of the row: Build 35 to iPhone
+- **Mac check: Faults bar with scan results** — cancelled · DRIVELOG · MAC · Lead<br>Closed: build38b replaced that bar with one fault page under Scan; the demo scan rule already exempts the demo
 - **Check on the Mac: tap-to-connect notice and the Faults bar with results** — cancelled · DRIVELOG · MAC · Lead<br>Duplicate of the Mac lead's Faults bar row; tap-to-connect notice already passed on the Mac<br>Must: Seen on the Mac with no car cable; Mac lead
 - **Future: decode the answered but unknown readings from the car (with proof per item)** — cancelled · DRIVELOG · PC · Lead<br>Duplicate of the Mac lead's row on unknown-meaning readings; PC list is in docs/planning/signals-after-build35.md<br>Must: Each item has evidence or stays unadded; second reviewer
 

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2027-01-01T03:23:36.284541Z", "by": "CIC PC lead", "task": "Full backup of the CIC before any flash", "owner": "Owner", "state": "waiting", "note": "Partly done: 19 of 299 disk parts copied. Needed before CIC MMI", "req": null, "on": "you"}

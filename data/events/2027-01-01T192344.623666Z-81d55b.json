@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2027-01-01T19:23:44.623666Z", "by": "CIC PC lead", "task": "BeccaHub redesign and major update", "owner": null, "state": "working", "note": "A test run hung for hours; the stuck test stopped, cause being traced. Fixes not committed yet. Then re-review, button map, one full check", "req": null, "on": null}

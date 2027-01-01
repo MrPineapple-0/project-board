@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 1, 3:47 PM. Made by `board.py`; do not edit this page.
+As of Jan 1, 5:10 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -46,7 +46,7 @@ As of Jan 1, 3:47 PM. Made by `board.py`; do not edit this page.
 - **Shared signals 4: unit, replay and MHD checks** — working · CIC PC lead<br>5,897 pass, 15,381 listed; replay weak
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
-- **BeccaHub redesign and major update** — working · CIC PC lead (app builder; separate reviewer)<br>Fixes passed re-review (computer only). Button map walk running; then one full check and the stick files
+- **BeccaHub redesign and major update** — working · CIC PC lead (app builder; separate reviewer)<br>0.4.0 with HUD 0.1.28 checked, merged to main, sent to the Mac to write the stick. Computer tests only; not run on a car
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **HUD gauges share the head-up display with CIC MMI** — working · CIC PC lead<br>Review findings fixed, unit tests only; not built for the head unit since
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check

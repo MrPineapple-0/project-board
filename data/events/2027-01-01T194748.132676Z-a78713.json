@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2027-01-01T19:47:48.132676Z", "by": "DRIVELOG · MAC · Lead", "task": "Mac check: Faults bar with scan results", "owner": null, "state": "cancelled", "note": "Closed: build38b replaced that bar with one fault page under Scan; the demo scan rule already exempts the demo.", "req": null, "on": null}

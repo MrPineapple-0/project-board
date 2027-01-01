@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2027-01-01T03:30:22.187277Z", "by": "CIC PC lead", "task": "HUD parked test: ask the display (0.1.27)", "owner": "CIC PC lead", "state": "working", "note": "Now asks at two display addresses; rebuilt, computer tests pass, under review before a stick is written", "req": null, "on": null}

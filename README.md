@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 1, 2:47 PM. Made by `board.py`; do not edit this page.
+As of Jan 1, 2:54 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -322,7 +322,7 @@ As of Jan 1, 2:47 PM. Made by `board.py`; do not edit this page.
 - **Read all engine signals through reading lists so they update fast** — needs you · DRIVELOG · PC · Lead<br>Built, reviewed, Mac tests and typecheck pass. Unmerged until your parked list check. Simulator tests need your app build yes<br>Must: All engine readings the app reads use lists or self-sending where the car accepts them, plain reads otherwise; lists cleared on end and after a lost link; rates measured on the car at the owner's yes; second reviewer
 - **Next build: read all engine signals the fast way (several reading lists)** — needs you · DRIVELOG · PC · Lead<br>Built, reviewed, Mac tests and typecheck pass. Unmerged until your parked list check. Simulator tests need your app build yes<br>Must: Tests with a fake car incl. refusals and clearing; second reviewer; Mac typecheck; owner's parked run before merge
 - **Next build: every reading selectable as a gauge, by default on every car** — needs you · DRIVELOG · PC · Lead<br>Built, reviewed, Mac tests and typecheck pass. Unmerged: sits on fast reading, which waits for your parked list check<br>Must: Tests show every read signal can be a gauge on any car; named gauges for useful groups; second reviewer; Mac typecheck
-- **Build 38: connection fixes, reporting, screen cleanup, more cars, larger data** — needs you · DRIVELOG · PC · Lead<br>Merged and passing on the Mac. Screen journeys not run. No build or install yet. Server setup not done<br>Must: Owner asks for the build; car and phone checks
+- **Build 38: connection fixes, reporting, screen cleanup, more cars, larger data** — needs you · DRIVELOG · PC · Lead<br>Backlog work merged too: fault page, shorter Car tab, backup, landscape gauges, check reads. Mac: 2327 tests, 0 failures; typechecks pass. Screen journeys not run, not built<br>Must: Owner asks for the build; car and phone checks
 - **Next build: tune checks to the real read rates (throttle, rail, cam, AI wording)** — working · DRIVELOG · PC · Lead<br>PC worker started Dec 29 after the usage reset<br>Must: Tests pass, second reviewer, Mac typecheck; limits confirmed by the read-speed test
 - **Read through the F300 temporary list (accepted by the owner's engine computer)** — working · DRIVELOG · PC · Lead<br>PC tests pass (2124). Second review and Mac typecheck pending. Not yet tried through the app on the car<br>Must: Tests, second review, Mac typecheck; speed confirmed only by a car run
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Owner Dec 29, at this session: 'enable this a we'll add to todo back log'. Switch ENETModuleScan.verifiedOnCar is still off. Not changed yet<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner; Scan is enabled for the ENET cable; first scan parked, one car tool at a time, at the owner's yes; result recorded

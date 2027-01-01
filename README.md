@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 1, 2:54 PM. Made by `board.py`; do not edit this page.
+As of Jan 1, 3:07 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -46,7 +46,7 @@ As of Jan 1, 2:54 PM. Made by `board.py`; do not edit this page.
 - **Shared signals 4: unit, replay and MHD checks** — working · CIC PC lead<br>5,897 pass, 15,381 listed; replay weak
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
-- **BeccaHub redesign and major update** — working · CIC PC lead (app builder; separate reviewer)<br>A test run hung for hours; the stuck test stopped, cause being traced. Fixes not committed yet. Then re-review, button map, one full check
+- **BeccaHub redesign and major update** — working · CIC PC lead (app builder; separate reviewer)<br>Fixes committed, test hang was in the test tool, not the app. App tests pass except the button map walk, not yet run on this version. Re-review running
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **HUD gauges share the head-up display with CIC MMI** — working · CIC PC lead<br>Review findings fixed, unit tests only; not built for the head unit since
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check

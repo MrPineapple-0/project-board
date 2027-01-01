@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 31, 8:48 PM. Made by `board.py`; do not edit this page.
+As of Dec 31, 10:22 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -24,7 +24,7 @@ As of Dec 31, 8:48 PM. Made by `board.py`; do not edit this page.
 - **Full backup, not due yet (before the flash, after visit B is built): accept one read of the disk, or have a second compare pass added? A second pass roughly doubles disk reading time. Recommended: add it, the plan asked for read and compare**
 - **Drive Log: upload the new BMW data to the rented server (needs your sign-in)**<br>Only needed once a new app build exists. PC can prepare the upload folder
 
-## CIC Deck — Live screens ran on the car and passed. Gear D blinks; fix before freeze. Install stays NO-GO
+## CIC Deck — BeccaHub 0.4.0 in progress, CIC MMI package in progress, HUD still blank. Nothing new to install yet
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
 - **HUD test: drew nothing, run stopped early** — blocked on CIC PC lead · CIC PC HUD<br>New gauges 0.1.10 passed review; needs the new install stick and a parked test

@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2027-01-01T20:07:31.063628Z", "by": "CIC PC lead", "task": "BeccaHub redesign and major update", "owner": null, "state": "working", "note": "Fixes committed, test hang was in the test tool, not the app. App tests pass except the button map walk, not yet run on this version. Re-review running", "req": null, "on": null}

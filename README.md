@@ -29,6 +29,7 @@ As of Dec 31, 10:23 PM. Made by `board.py`; do not edit this page.
 ## CIC Deck — BeccaHub 0.4.0 in progress, CIC MMI package in progress, HUD still blank. Nothing new to install yet
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
+- **Full backup of the CIC before any flash** — needs you · Owner<br>Partly done: 19 of 299 disk parts copied. Needed before CIC MMI
 - **Freeze check and final combined test stick** — needs you · You<br>Logging stick 79031278 written and verified; run the car visit
 - **Backup stick: small areas, system image, data** — needs you · Owner, CIC Mac<br>Second run partial. Fix passed review; rewrite needs your yes
 - **Car tests by cable: value audit and safe request size** — needs you · Mac<br>Reviewed on computer. Not run on car
@@ -37,7 +38,6 @@ As of Dec 31, 10:23 PM. Made by `board.py`; do not edit this page.
 - **Gear reading** — working · CIC PC lead<br>Replay and driving logs cannot replace the second parked pass or the unit's own read: they cannot prove the labels repeat, the gear number while moving, or that the unit itself can read it (docs/lead/results/gear-replay-20261226.md; Drive Log data has no gearbox reads). Needs both<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
 - **Path to final flash** — working · CIC PC lead<br>Speed-fix stick ran Dec 27: screens far faster, values no longer blinking. Engine refused combined reads (falls back to single). Gear R still not read. Full-screen redraw still about 1 s
-- **Full backup of the CIC before any flash** — working · Mac support<br>Reviewed OK. About 80 GB, fits the stick. No restore. Needs: your choice on the single read, built-file check, your yes
 - **Mac prep while waiting for the car run** — working · Mac support<br>Build check of the finish batch, dry run of car pack and release inputs, backup checker update. No car or stick needed
 - **Restore proof before install** — working · CIC PC lead<br>Fixes pushed, unreviewed; one long test set still running; computer proof only
 - **Freeze changes: default switches, two readings, cylinder labels** — working · CIC PC lead<br>Built; one fix to be re-reviewed; cylinder labels stay, marked unverified

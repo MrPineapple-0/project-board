@@ -25,7 +25,7 @@ As of Jan 1, 2:23 PM. Made by `board.py`; do not edit this page.
 - **Full backup, not due yet (before the flash, after visit B is built): accept one read of the disk, or have a second compare pass added? A second pass roughly doubles disk reading time. Recommended: add it, the plan asked for read and compare**
 - **Drive Log: upload the new BMW data to the rented server (needs your sign-in)**<br>Only needed once a new app build exists. PC can prepare the upload folder
 
-## CIC Deck — App fixes in review round 2. CarPlay package waits on the owner. HUD still blank. Nothing new installed
+## CIC Deck — App fixes: one test hung, being traced. CarPlay package waits on the owner. HUD still blank. Nothing new installed
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
 - **Freeze check and final combined test stick** — needs you · You<br>Logging stick 79031278 written and verified; run the car visit

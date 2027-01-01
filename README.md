@@ -48,7 +48,7 @@ As of Dec 31, 10:22 PM. Made by `board.py`; do not edit this page.
 - **Stick A: HUD draw, temporary screens, disk map** — working · CIC PC HUD<br>Building
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
-- **BeccaHub redesign and major update** — working · CIC PC lead<br>Mocks approved. Building: screens, car drawing, car data. Then review, tests, install files
+- **BeccaHub redesign and major update** — working · CIC PC lead (app builder)<br>0.4.0: review findings fixed; remaining screens in progress; then screen re-check, one full check, install stick. ETA: no estimate yet
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check

@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 31, 4:24 PM. Made by `board.py`; do not edit this page.
+As of Dec 31, 8:47 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -331,7 +331,6 @@ As of Dec 31, 4:24 PM. Made by `board.py`; do not edit this page.
 - **After build 35: run Car check on the phone** — to do · DRIVELOG · PC · Lead<br>Waits for build 35. Makes the car's confirmed and refused readings apply<br>Must: Confirmed readings are labelled and refused ones hidden; owner and PC lead check
 - **After build 35: first drive checks (boost sampling, names, fuel rail warnings, pedal, full throttle)** — to do · DRIVELOG · PC · Lead<br>Waits for build 35. Also shows where the throttle reading tops out<br>Must: One drive log reviewed: boost about once a second, no raw codes, no false rail warnings; PC lead
 - **After build 35: phone checks for permission screen, Health check kept, Delete all my data** — to do · DRIVELOG · PC · Lead<br>Built, never tried on a phone. Delete all data erases the app's data: owner's choice to try it<br>Must: Each tried once or cancelled on the owner's word; PC lead records
-- **Database signals batch 0: counts per chassis, engine computer and engine** — to do · DRIVELOG · MAC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Run the coverage tool on the Mac<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Database signals batch 1: show each reading's source wherever listed, recorded or exported** — to do · DRIVELOG · PC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Owner: 'Show as database'<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Database signals batch 2: add the signals missing from the reads file** — to do · DRIVELOG · MAC · Lead<br>Future: after build 35. ETA set when the batch before it closes. Signing needs the owner's word<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Database signals batch 3: gearbox, battery and motor readings as gauges and in recordings** — to do · DRIVELOG · PC · Lead<br>Future: after build 35. ETA set when the batch before it closes<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
@@ -353,7 +352,7 @@ As of Dec 31, 4:24 PM. Made by `board.py`; do not edit this page.
 - **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Owner stopped Drive Log work Dec 26, close to usage limit. Do not restart without the owner<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead
 - **MVP exit 4: release gate, all F and G series** — paused · DRIVELOG · PC · Lead<br>After the database batches and exits 1 to 3<br>Must: Support list per engine says confirmed, database only or missing; no open safety finding
 
-<details><summary>94 done or cancelled</summary>
+<details><summary>95 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -429,6 +428,7 @@ As of Dec 31, 4:24 PM. Made by `board.py`; do not edit this page.
 - **From the car logs: list further signals that could be added, with proof per item** — done, unchecked · DRIVELOG · PC · Lead<br>List written (claude/fg-signals d52121d), with the proof each item still needs. Nothing added<br>Must: A list with, per item, the request, what was seen to change, and what proof is still needed; checked by PC lead
 - **After build 35: check boost on a real drive** — done, unchecked · DRIVELOG · MAC · Lead<br>Two drives Dec 29 read. 4205 and 4AB0 read about every 0.45 s; 4AB0 moved with load (100.6 to 108 kPa). Light driving only, no hard pull; a pull and tuner-log comparison still open
 - **Mac capture tools: open safety findings on gear and pedal commands, early stop after a module error** — done, unchecked · DRIVELOG · PC · Lead<br>Merged; second review; Mac build, tests and fake-server rehearsals pass. No car<br>Must: Each finding fixed with a test or closed with a reason; second reviewer
+- **Database signals batch 0: counts per chassis, engine computer and engine** — done, unchecked · DRIVELOG · MAC · Lead<br>Checked in code Dec 31: built on PC (batch 2 adds nothing usable). Car checks separate. Not reviewed on a car<br>Must: Counts posted and the batch's signals visible with source, tests pass; PC lead
 - **Master signal database on the server: merge CIC's signals, mapped to every engine that defines them** — done, unchecked · DRIVELOG · PC · Lead<br>Rented server now serves pack 2026-12-28-r2 (owner's yes); previous release kept<br>Must: Every shared row is in the master or listed with a reason; app can select each with its source; only car-checked ones say confirmed; second reviewer
 - **Diagnosis improvement step 1: replay scorecard with planted faults (baseline)** — done, unchecked · DRIVELOG · PC · Lead<br>Baseline 793a3d0 (own branch): 20 of 23 planted faults named; 3 missed, 2 false alarms. Synthetic drives only; full test suite not run<br>Must: Scorecard test passes and prints found, missed and false alarms per fault; PC lead checks
 - **Diagnosis fix: boost short from tip-in rated as slow spool** — done, unchecked · DRIVELOG · PC · Lead<br>Shipped in build 35 (420d119) after second review and Mac unit tests. Not tried on a car<br>Must: Second reviewer passes; scorecard unchanged or better; Mac tests pass; then merge

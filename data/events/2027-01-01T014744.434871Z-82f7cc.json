@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2027-01-01T01:47:44.434871Z", "by": "DRIVELOG · PC · Lead", "task": "Database signals batch 2: add the signals missing from the reads file", "owner": null, "state": "done", "note": "Checked in code Dec 31: built on PC (batch 2 adds nothing usable). Car checks separate. Not reviewed on a car.", "req": null, "on": null}

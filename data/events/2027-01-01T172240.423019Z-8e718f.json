@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2027-01-01T17:22:40.423019Z", "by": "CIC PC lead", "task": "CIC MMI install package (CarPlay, Android Auto, HUD)", "owner": null, "state": "waiting", "note": "Computer tests pass on the final build; never run on a car. Not written to a stick", "req": null, "on": "you"}

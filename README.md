@@ -1,12 +1,11 @@
 # Project board
 
-As of Jan 1, 12:22 AM. Made by `board.py`; do not edit this page.
+As of Jan 1, 12:23 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
 - **Read Application S/W, H/W Version and Parts Number off the radio's own ECU Information screen: ignition on, radio off, hold RADIO+MEDIA+MENU, pick 3**<br>Zero risk, zero tools, already queued; owner said this will have to be tomorrow - noted, not blocking other work meanwhile. This is a version/part-number check, not something that settles RAM size by itself - no public source or on-screen/USB/label method answers RAM size (32+16MB vs 64+64MB) or bus width directly; the Parts Number might be cross-referenced to a known hardware spec sheet later, but that is not confirmed yet. Directly unblocks the board's M7 gate row (RAM/CPU fit decision) and the paused decoder-speed-research row; also blocks the CarPlay-image design. The radio stays in the dash, no spare exists for this purpose, and the owner has said he cannot pull it himself
 - **Send one full MHD log with every channel on (turbo car), so the critical signal list is complete**<br>Drive Log stays paused; needed when it resumes
-- **HUD test: say yes to writing the test stick**<br>Parked, draws nothing, about 2 minutes. No date
 - **Finish the full head-unit backup before any CIC MMI install**<br>19 of 299 disk parts so far; there is no restore if it will not start
 
 ## Yours later, not yet
@@ -457,7 +456,7 @@ As of Jan 1, 12:22 AM. Made by `board.py`; do not edit this page.
 
 </details>
 
-<details><summary>51 closed items you were asked for</summary>
+<details><summary>52 closed items you were asked for</summary>
 
 - **Do not use the written rehearsal stick**<br>Overwritten with version 8 (8b81b5a3), verified and ejected
 - **Cable test at the car (Park, then in gear)**<br>Done 26 December: P, N, R, D read with cluster confirmed, no warnings
@@ -510,5 +509,6 @@ As of Jan 1, 12:22 AM. Made by `board.py`; do not edit this page.
 - **Drive Log: check the Mac screen for a pop-up blocking the Drive Log window**<br>Mac lead reports the pop-up was answered
 - **Pick one: a music-only test stick (tests only whether the radio's USB port recognizes a stick at all, NOT update safety), or hold off testing USB update safety entirely until a genuinely safe method is found**<br>Owner's answer, verbatim (relayed via oversight): "Yes, skip it" - no test stick of either kind gets built. Holding off entirely
 - **Drive Log: resume the Mac lead in its own chat so it can build 35**<br>Mac lead resumed and answered
+- **HUD test: say yes to writing the test stick**<br>Yes given; no stick was plugged in and owner set it aside for now
 
 </details>

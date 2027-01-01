@@ -1,6 +1,6 @@
 # Project board
 
-As of Dec 31, 10:22 PM. Made by `board.py`; do not edit this page.
+As of Dec 31, 10:23 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -42,7 +42,6 @@ As of Dec 31, 10:22 PM. Made by `board.py`; do not edit this page.
 - **Shared signals 2: common layout, history, change list** — working · Drive Log PC<br>Asked; CIC reviews
 - **Shared signals 3: review all conflicts and names** — working · CIC PC lead<br>All decided by rules: 1,444 unresolved and excluded; not applied to a pack yet
 - **Shared signals 4: unit, replay and MHD checks** — working · CIC PC lead<br>5,897 pass, 15,381 listed; replay weak
-- **Stick A: HUD draw, temporary screens, disk map** — working · CIC PC HUD<br>Building
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
 - **BeccaHub redesign and major update** — working · CIC PC lead (app builder)<br>0.4.0: review findings fixed; remaining screens in progress; then screen re-check, one full check, install stick. ETA: no estimate yet
@@ -93,7 +92,7 @@ As of Dec 31, 10:22 PM. Made by `board.py`; do not edit this page.
 - **New visit stick: write and run** — paused · You<br>Held: a final combined stick replaces it; do not run it
 - **CarPlay MMI install (very last; HUD arrows off)** — paused · CIC Mac support<br>Parked until BeccaHub is good. Merging arrows with gauges is backlog. No ETA
 
-<details><summary>114 done or cancelled</summary>
+<details><summary>115 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -185,6 +184,7 @@ As of Dec 31, 10:22 PM. Made by `board.py`; do not edit this page.
 - **Shared signals A2: review the 673 new feed entries** — done, unchecked · CIC PC lead<br>Automatic checks: keep 629, fix 3 units, remove 41; not car-verified
 - **Shared signals A3: publish corrected pack** — done, unchecked · Drive Log PC<br>632 reads on PC feeds; previous pack kept; not checked by CIC
 - **HUD: build, test, review before freeze** — done, unchecked · CIC PC HUD<br>Reviewed and merged; built for head unit; not run on a CIC; full test pending
+- **Stick A: HUD draw, temporary screens, disk map** — done, unchecked · CIC PC HUD<br>Used on the car earlier; HUD follow-up is the 0.1.27 test
 - **BeccaHub installed on the car (0.1.0)** — done, unchecked · you<br>Opens after a full restart; does not reopen after exit
 - **BeccaHub 0.1.1: screen lock fix** — done, unchecked · you<br>Owner reports it works well on the car; 0.1.1 log not read yet
 - **BeccaHub install stick failed once** — done, unchecked · CIC PC lead<br>A later stick write installed BeccaHub on the car and the CIC shows it. Cause of the failure not proven

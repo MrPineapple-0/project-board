@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2027-01-01T05:22:27.098292Z", "by": "CIC PC lead", "task": "HUD gauges share the head-up display with CIC MMI", "owner": "CIC PC lead", "state": "working", "note": "Review findings fixed, unit tests only; not built for the head unit since", "req": null, "on": null}

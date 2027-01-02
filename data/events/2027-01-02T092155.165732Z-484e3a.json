@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2027-01-02T09:21:55.165732Z", "by": "CIC PC lead", "task": "Knob scripts: 9 theme and lamp pixel points", "owner": "CIC PC reviewer", "state": "working", "note": "Failing after the 0.4.1 fixes; not yet classified as stale test or real screen fault. ETA: with the 0.4.1 review, this morning (rough).", "req": null, "on": null}

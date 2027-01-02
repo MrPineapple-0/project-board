@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 1, 11:13 PM. Made by `board.py`; do not edit this page.
+As of Jan 1, 11:16 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -327,7 +327,7 @@ As of Jan 1, 11:13 PM. Made by `board.py`; do not edit this page.
 - **Add confirmed door, bonnet, boot and brake switch readings** — needs you · DRIVELOG · PC · Lead<br>Reviewed: source branch not to be merged (car test tool limits). Additions need no gate change; planned, not built<br>Must: Branch reviewed; read-only; second review; Mac typecheck; checked on the car
 - **Next build: tune checks to the real read rates (throttle, rail, cam, AI wording)** — working · DRIVELOG · PC · Lead<br>PC worker started Dec 29 after the usage reset<br>Must: Tests pass, second reviewer, Mac typecheck; limits confirmed by the read-speed test
 - **Read through the F300 temporary list (accepted by the owner's engine computer)** — working · DRIVELOG · PC · Lead<br>PC tests pass (2124). Second review and Mac typecheck pending. Not yet tried through the app on the car<br>Must: Tests, second review, Mac typecheck; speed confirmed only by a car run
-- **Next build: module scan over the ENET cable** — working · DRIVELOG · PC · Lead<br>Owner yes. Pushed claude/enet-modscan; PC partial tests pass. Second review and Mac typecheck to do. First run parked<br>Must: Refusals, empty addresses and gateway errors handled; second review; Mac typecheck; parked first run
+- **Next build: module scan over the ENET cable** — working · DRIVELOG · PC · Lead<br>Review fixes pushed (2d22351); PC partial tests pass. Sent to Mac to typecheck and merge. No drive-time reads until parked check<br>Must: Refusals, empty addresses and gateway errors handled; second review; Mac typecheck; parked first run
 - **Next build: edit limits without a car, add a boost limit, audit other locked settings** — working · DRIVELOG · PC · Lead<br>Relayed from Mac chat. PC worker building; not merged<br>Must: Tests; second review; Mac typecheck
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Owner Dec 29, at this session: 'enable this a we'll add to todo back log'. Switch ENETModuleScan.verifiedOnCar is still off. Not changed yet<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner; Scan is enabled for the ENET cable; first scan parked, one car tool at a time, at the owner's yes; result recorded
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35

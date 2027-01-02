@@ -25,7 +25,7 @@ As of Jan 2, 3:22 AM. Made by `board.py`; do not edit this page.
 - **Full backup, not due yet (before the flash, after visit B is built): accept one read of the disk, or have a second compare pass added? A second pass roughly doubles disk reading time. Recommended: add it, the plan asked for read and compare**
 - **Drive Log: upload the new BMW data to the rented server (needs your sign-in)**<br>Only needed once a new app build exists. PC can prepare the upload folder
 
-## CIC Deck — CarPlay HUD arrow fixes in progress on the PC. Then the owner writes a stick and runs a parked arrow test. Car use of it is unproven
+## CIC Deck — CIC Deck - CarPlay sticks and radar reviewed; BeccaHub 0.4.1 in final testing (full suite not yet passed). Nothing written or installed without the owner's yes
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
 - **CIC MMI install package (CarPlay, Android Auto, HUD)** — needs you · Owner<br>Sticks 1e (reviewed, safe choice) and 1f (two extras) ready on the Mac. Computer tests only. Writing needs your yes. ETA: at your yes

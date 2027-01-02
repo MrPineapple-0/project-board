@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2027-01-02T20:52:56.047690Z", "by": "DRIVELOG · PC · Lead", "task": "Read-only mileage check across control units", "owner": null, "state": "done", "note": "Merged; Mac tests and typecheck pass (reported). Not in an installed build; not tried on a car.", "req": null, "on": ""}

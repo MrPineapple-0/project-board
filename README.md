@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 1, 10:58 PM. Made by `board.py`; do not edit this page.
+As of Jan 1, 11:00 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -324,6 +324,7 @@ As of Jan 1, 10:58 PM. Made by `board.py`; do not edit this page.
 - **Next build: read all engine signals the fast way (several reading lists)** — needs you · DRIVELOG · PC · Lead<br>Built, reviewed, Mac tests and typecheck pass. Unmerged until your parked list check. Simulator tests need your app build yes<br>Must: Tests with a fake car incl. refusals and clearing; second reviewer; Mac typecheck; owner's parked run before merge
 - **Next build: every reading selectable as a gauge, by default on every car** — needs you · DRIVELOG · PC · Lead<br>Built, reviewed, Mac tests and typecheck pass. Unmerged: sits on fast reading, which waits for your parked list check<br>Must: Tests show every read signal can be a gauge on any car; named gauges for useful groups; second reviewer; Mac typecheck
 - **Add confirmed door, bonnet, boot and brake switch readings** — needs you · DRIVELOG · PC · Lead<br>Read on the car; not in the app. Source branch not reviewed or merged. Not in build 38<br>Must: Branch reviewed; read-only; second review; Mac typecheck; checked on the car
+- **Next build: module scan over the ENET cable** — needs you · DRIVELOG · PC · Lead<br>Mac chat reports your yes; confirming in PC chat. Not in build 38. Needs a parked first run with you there<br>Must: Refusals, empty addresses and gateway errors handled; second review; Mac typecheck; parked first run
 - **Next build: tune checks to the real read rates (throttle, rail, cam, AI wording)** — working · DRIVELOG · PC · Lead<br>PC worker started Dec 29 after the usage reset<br>Must: Tests pass, second reviewer, Mac typecheck; limits confirmed by the read-speed test
 - **Read through the F300 temporary list (accepted by the owner's engine computer)** — working · DRIVELOG · PC · Lead<br>PC tests pass (2124). Second review and Mac typecheck pending. Not yet tried through the app on the car<br>Must: Tests, second review, Mac typecheck; speed confirmed only by a car run
 - **Build 38: connection fixes, reporting, screen cleanup, more cars, larger data** — working · DRIVELOG · PC · Lead<br>Owner ordered build and install without screen journeys. Sent to Mac; not yet built<br>Must: Owner asks for the build; car and phone checks

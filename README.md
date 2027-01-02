@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 2, 1:03 AM. Made by `board.py`; do not edit this page.
+As of Jan 2, 1:04 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -28,7 +28,6 @@ As of Jan 2, 1:03 AM. Made by `board.py`; do not edit this page.
 ## CIC Deck — CarPlay HUD arrow fixes in progress on the PC. Then the owner writes a stick and runs a parked arrow test. Car use of it is unproven
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
-- **CIC radar app: Uniden R8 alerts and settings on the CIC, relayed to phone** — needs you · CIC Mac<br>Stopped at 81% weekly usage (80% rule). 0.3.1 is the current version; new features not started. Owner decides whether to continue<br>Must: Live R8 alert shown on the CIC matches the detector; Alerts reach any CIC screen, never over the reverse camera; CIC holds both detector and phone; Settings writes only parked and read back; no reset or delete commands
 - **Freeze check and final combined test stick** — needs you · You<br>Logging stick 79031278 written and verified; run the car visit
 - **Backup stick: small areas, system image, data** — needs you · Owner, CIC Mac<br>Second run partial. Fix passed review; rewrite needs your yes
 - **Car tests by cable: value audit and safe request size** — needs you · Mac<br>Reviewed on computer. Not run on car
@@ -50,6 +49,7 @@ As of Jan 2, 1:03 AM. Made by `board.py`; do not edit this page.
 - **BeccaHub redesign and major update** — working · CIC PC lead (app builder; separate reviewer)<br>BeccaHub 0.4.0 installed. CarPlay installed; HUD arrows not shown yet. PC worker adding fixes (ETA ~21:00), then review, fake-car test, new stick files
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **HUD gauges share the head-up display with CIC MMI** — working · CIC PC lead<br>Review findings fixed, unit tests only; not built for the head unit since
+- **CIC radar app: Uniden R8 alerts and settings on the CIC, relayed to phone** — working · CIC Mac<br>BeccaRadar 0.4.0: alert map on the CIC, car data samples, review fixes. Sent to PC for review. Nothing on a stick; never run on a car<br>Must: Live R8 alert shown on the CIC matches the detector; Alerts reach any CIC screen, never over the reverse camera; CIC holds both detector and phone; Settings writes only parked and read back; no reset or delete commands
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
 - **Repository front page still points at old archives** — to do · CIC PC lead<br>Blocker: freeze (no unreviewed merge to main). No date<br>Must: Proof: main branch front page no longer points at the old write-code archives; reviewed before merge, checked by rev-code

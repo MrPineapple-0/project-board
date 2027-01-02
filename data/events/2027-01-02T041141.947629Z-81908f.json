@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2027-01-02T04:11:41.947629Z", "by": "CIC Mac", "task": "CIC radar app: Uniden R8 alerts and settings on the CIC, relayed to phone", "owner": null, "state": "working", "note": "BeccaRadar 0.3.0: dongle-sharing fixes and alert/log recording with a map page on the Mac. In PC review. Nothing on a stick; never run on a car.", "req": null, "on": null}

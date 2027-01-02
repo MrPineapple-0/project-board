@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 1, 11:00 PM. Made by `board.py`; do not edit this page.
+As of Jan 1, 11:08 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -328,6 +328,7 @@ As of Jan 1, 11:00 PM. Made by `board.py`; do not edit this page.
 - **Next build: tune checks to the real read rates (throttle, rail, cam, AI wording)** — working · DRIVELOG · PC · Lead<br>PC worker started Dec 29 after the usage reset<br>Must: Tests pass, second reviewer, Mac typecheck; limits confirmed by the read-speed test
 - **Read through the F300 temporary list (accepted by the owner's engine computer)** — working · DRIVELOG · PC · Lead<br>PC tests pass (2124). Second review and Mac typecheck pending. Not yet tried through the app on the car<br>Must: Tests, second review, Mac typecheck; speed confirmed only by a car run
 - **Build 38: connection fixes, reporting, screen cleanup, more cars, larger data** — working · DRIVELOG · PC · Lead<br>Owner ordered build and install without screen journeys. Sent to Mac; not yet built<br>Must: Owner asks for the build; car and phone checks
+- **Build 38: install on iPhone and Mac** — working · no owner<br>Building
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Owner Dec 29, at this session: 'enable this a we'll add to todo back log'. Switch ENETModuleScan.verifiedOnCar is still off. Not changed yet<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner; Scan is enabled for the ENET cable; first scan parked, one car tool at a time, at the owner's yes; result recorded
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
 - **Tuner fields still unconfirmed** — to do · DRIVELOG · MAC · Lead<br>Wastegate base/P/D, MSV duration, fuel mode, torque limiter not found; ignition angles to sample while revving

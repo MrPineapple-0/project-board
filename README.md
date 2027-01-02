@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 2, 1:01 AM. Made by `board.py`; do not edit this page.
+As of Jan 2, 1:03 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -316,6 +316,7 @@ As of Jan 2, 1:01 AM. Made by `board.py`; do not edit this page.
 ## Drive Log — F/G resumed; build 34 on the iPhone, not tried on a car
 
 - **Older leftover: cause of one gearbox sweep error on the Mac bench tool unknown** — blocked on a car session · DRIVELOG · PC · Lead<br>Cannot be found without the car. Bench tool only, not the app; not in build 35<br>Must: Fixed with a test or on-screen check, or cancelled on the owner's word; checked by PC lead
+- **Service writes after verified data: battery registration, service reset, adaptations, actuator tests, coding** — blocked on verified data · DRIVELOG · PC · Lead<br>Queued. None built without verified data. Each parked and confirmed<br>Must: Verified data per item; second review; bench or parked check
 - **Older owner's-call items in the handoff notes** — needs you · DRIVELOG · PC · Lead<br>All built except one VIN rule for the share buttons: it would add the VIN somewhere or remove it somewhere, so it needs the owner. Rest in review<br>Must: Owner picks in or out for each; checked by PC lead. Blocker: owner
 - **Tuner-channel car test: parked check, one normal log, a traffic capture** — needs you · DRIVELOG · PC · Lead<br>Needs the owner: parked Car check; one tuner log with the named channels on; how the tuner device connects; possibly capture hardware. Plan in the repo<br>Must: Log and capture exist and channels are compared; checked by PC lead. Blocker: car visit and owner
 - **Decide: verification marks on standard readings, demoting on a disagreeing drive, thresholds** — needs you · DRIVELOG · PC · Lead<br>Three open choices from the drive-log verification work

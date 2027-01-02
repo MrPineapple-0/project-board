@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 2, 12:23 PM. Made by `board.py`; do not edit this page.
+As of Jan 2, 12:24 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -36,7 +36,7 @@ As of Jan 2, 12:23 PM. Made by `board.py`; do not edit this page.
 - **Car tests by cable: value audit and safe request size** — needs you · Mac<br>Reviewed on computer. Not run on car
 - **OPTION button on app screens** — needs you · CIC PC lead<br>Not delivered to the app today. Needs one press with logs on
 - **HUD parked test: ask the display (0.1.27)** — needs you · Owner<br>Reviewed and built; computer tests only. Plug the stick into the PC when you want it written; about 2 minutes parked
-- **Memory figure log, BeccaHub 0.4.2** — needs you · CIC Mac session<br>Built, checked, sent to the Mac. Not written to a stick, not run in the car
+- **Memory figure log, BeccaHub 0.4.2** — needs you · Owner<br>On the stick. Being tried in the car
 - **Gear reading** — working · CIC PC lead<br>Replay and driving logs cannot replace the second parked pass or the unit's own read: they cannot prove the labels repeat, the gear number while moving, or that the unit itself can read it (docs/lead/results/gear-replay-20261226.md; Drive Log data has no gearbox reads). Needs both<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
 - **Path to final flash** — working · CIC PC lead<br>Speed-fix stick ran Dec 27: screens far faster, values no longer blinking. Engine refused combined reads (falls back to single). Gear R still not read. Full-screen redraw still about 1 s

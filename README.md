@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 2, 12:59 AM. Made by `board.py`; do not edit this page.
+As of Jan 2, 1:01 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -328,6 +328,7 @@ As of Jan 2, 12:59 AM. Made by `board.py`; do not edit this page.
 - **Next build: tune checks to the real read rates (throttle, rail, cam, AI wording)** — working · DRIVELOG · PC · Lead<br>PC worker started Dec 29 after the usage reset<br>Must: Tests pass, second reviewer, Mac typecheck; limits confirmed by the read-speed test
 - **Read through the F300 temporary list (accepted by the owner's engine computer)** — working · DRIVELOG · PC · Lead<br>PC tests pass (2124). Second review and Mac typecheck pending. Not yet tried through the app on the car<br>Must: Tests, second review, Mac typecheck; speed confirmed only by a car run
 - **Bring CIC's driver features into Drive Log** — working · DRIVELOG · PC · Lead<br>Owner: add everything first. Batch 2 and door readings building; 3-6 follow. Full app audit running
+- **Clear engine, gearbox and body fault codes (saved first, parked, confirm each)** — working · DRIVELOG · PC · Lead<br>Owner chose. Building behind a separate write gate. Battery registration waits for verified data. Not run on a car<br>Must: Tests; second review; Mac typecheck; first use parked with owner
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Owner Dec 29, at this session: 'enable this a we'll add to todo back log'. Switch ENETModuleScan.verifiedOnCar is still off. Not changed yet<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner; Scan is enabled for the ENET cable; first scan parked, one car tool at a time, at the owner's yes; result recorded
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
 - **Tuner fields still unconfirmed** — to do · DRIVELOG · MAC · Lead<br>Wastegate base/P/D, MSV duration, fuel mode, torque limiter not found; ignition angles to sample while revving

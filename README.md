@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 2, 1:59 AM. Made by `board.py`; do not edit this page.
+As of Jan 2, 3:22 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -46,7 +46,7 @@ As of Jan 2, 1:59 AM. Made by `board.py`; do not edit this page.
 - **Shared signals 4: unit, replay and MHD checks** — working · CIC PC lead<br>5,897 pass, 15,381 listed; replay weak
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
-- **BeccaHub redesign and major update** — working · CIC PC lead (app builder; separate reviewer)<br>BeccaHub 0.4.0 installed. CarPlay installed; HUD arrows not shown yet. PC worker adding fixes (ETA ~21:00), then review, fake-car test, new stick files
+- **BeccaHub redesign and major update** — working · CIC PC lead (fix worker; one review after)<br>0.4.1: light modes and audit fixes committed; full test run in progress, NOT yet passed on the final version; then one review and stick folder. ETA this morning (rough)
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **HUD gauges share the head-up display with CIC MMI** — working · CIC PC lead<br>Review findings fixed, unit tests only; not built for the head unit since
 - **CIC radar app: Uniden R8 alerts and settings on the CIC, relayed to phone** — working · CIC Mac<br>0.4.2: alert map shows the last 50; sent to PC. 0.4.0 passed review. Nothing on a stick<br>Must: Live R8 alert shown on the CIC matches the detector; Alerts reach any CIC screen, never over the reverse camera; CIC holds both detector and phone; Settings writes only parked and read back; no reset or delete commands

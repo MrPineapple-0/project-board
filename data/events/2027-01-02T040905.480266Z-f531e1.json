@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2027-01-02T04:09:05.480266Z", "by": "DRIVELOG · PC · Lead", "task": "Add confirmed door, bonnet, boot and brake switch readings", "owner": null, "state": "waiting", "note": "Reviewed: source branch not to be merged (car test tool limits). Additions need no gate change; planned, not built.", "req": null, "on": "you"}

@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 2, 4:29 AM. Made by `board.py`; do not edit this page.
+As of Jan 2, 4:30 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -50,7 +50,6 @@ As of Jan 2, 4:29 AM. Made by `board.py`; do not edit this page.
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **HUD gauges share the head-up display with CIC MMI** — working · CIC PC lead<br>Review findings fixed, unit tests only; not built for the head unit since
 - **CIC radar app: Uniden R8 alerts and settings on the CIC, relayed to phone** — working · CIC Mac (PC reviews)<br>0.4.2 reviewed, stick folder built on PC, not written. Goes in the combined car test with CarPlay<br>Must: Live R8 alert shown on the CIC matches the detector; Alerts reach any CIC screen, never over the reverse camera; CIC holds both detector and phone; Settings writes only parked and read back; no reset or delete commands
-- **Knob scripts: 5 driving-page walk cases** — working · CIC PC reviewer<br>Failing after the 0.4.1 fixes; not yet classified as stale test or real screen fault. ETA: with the 0.4.1 review, this morning (rough)
 - **Knob scripts: 1 polish walk case, battery screen, timer path to the tab bar** — working · CIC PC reviewer<br>Failing after the 0.4.1 fixes; not yet classified as stale test or real screen fault. ETA: with the 0.4.1 review, this morning (rough)
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check
@@ -96,7 +95,7 @@ As of Jan 2, 4:29 AM. Made by `board.py`; do not edit this page.
 - **New visit stick: write and run** — paused · You<br>Held: a final combined stick replaces it; do not run it
 - **CarPlay MMI install (very last; HUD arrows off)** — paused · CIC Mac support<br>Parked until BeccaHub is good. Merging arrows with gauges is backlog. No ETA
 
-<details><summary>117 done or cancelled</summary>
+<details><summary>118 done or cancelled</summary>
 
 - **New rehearsal stick with on-screen progress** — done · Mac reviewer<br>caaf6bfc; rev-code verdict OK to build (01:03Z), 49 of 49 rehearsal tests have a pass incl. whole stick. Full check not run. Next: Mac ZIP, then your yes<br>Must: rev-code verdict on caaf6bfc; whole-stick test passes on the final version<br>Checked by CIC PC checker: Checked repo records only; no test rerun. rev-code verdict on caaf6bfc logged 01:03Z. Whole-stick test passed on the same code (8d0a9c01) and again in the v9 run on 6e342b71 (52 pass, 1 FAT-disk skip). Full check not run
 - **Mac build and write the stick** — done, unchecked · CIC Mac support<br>8b81b5a3 written after owner yes, 38 files verified after remount, ejected 20:10; not run on the car<br>Must: rev-code verdict on caaf6bfc before the ZIP is built; Whole-stick rehearsal test passes; Owner says yes to the ZIP SHA-256 before the stick is written; owner told a crashing test program may write one core file on the CIC; Stick files verified after remount, then ejected; owner yes to the exact rehearsal ZIP SHA-256 before the stick is written
@@ -193,6 +192,7 @@ As of Jan 2, 4:29 AM. Made by `board.py`; do not edit this page.
 - **BeccaHub 0.1.1: screen lock fix** — done, unchecked · you<br>Owner reports it works well on the car; 0.1.1 log not read yet
 - **BeccaHub install stick failed once** — done, unchecked · CIC PC lead<br>A later stick write installed BeccaHub on the car and the CIC shows it. Cause of the failure not proven
 - **Knob scripts: 9 theme and lamp pixel points** — done, unchecked · CIC PC reviewer<br>All stale test expectations, no real screen fault; scripts updated and passing
+- **Knob scripts: 5 driving-page walk cases** — done, unchecked · CIC PC reviewer<br>All stale test expectations, no real screen fault; scripts updated and passing
 - **Probe stick, value reads, car data lists** — cancelled · CIC PC lead<br>Duplicate. Probe stick is kept in 'Phase 1: probe stick so the unit reads rpm, coolant, gear itself'; value reads and car data lists are kept in that row and 'Phase 3: car pack, freeze, checks, install files'
 - **Freeze, install files, visit 2** — cancelled · CIC PC lead<br>No date; NO-GO. Frozen code builds on PC and Mac. Still needed: owner's trial runs, coding backup, proven disk check, recovery accepted
 - **Combined branch and the one full check** — cancelled · PC agent combined<br>Covered by: Phase 3: car pack, freeze, checks, install files<br>Must: one full check, gate and mksh on the final combined version, every failure and skip named; Proof: full check log on the final commit; rev-code re-runs independently

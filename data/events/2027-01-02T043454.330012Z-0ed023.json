@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2027-01-02T04:34:54.330012Z", "by": "DRIVELOG · PC · Lead", "task": "Next build: edit limits without a car, add a boost limit, audit other locked settings", "owner": null, "state": "done", "note": "Merged (4fb2c37). Mac: 2344 tests, 0 failures; typechecks pass. Journeys not run, not built.", "req": null, "on": null}

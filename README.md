@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 2, 10:42 AM. Made by `board.py`; do not edit this page.
+As of Jan 2, 10:50 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -36,6 +36,7 @@ As of Jan 2, 10:42 AM. Made by `board.py`; do not edit this page.
 - **Car tests by cable: value audit and safe request size** — needs you · Mac<br>Reviewed on computer. Not run on car
 - **OPTION button on app screens** — needs you · CIC PC lead<br>Not delivered to the app today. Needs one press with logs on
 - **HUD parked test: ask the display (0.1.27)** — needs you · Owner<br>Reviewed and built; computer tests only. Plug the stick into the PC when you want it written; about 2 minutes parked
+- **Log safety audit (BeccaHub, radar, CarPlay)** — needs you · CIC PC lead<br>Done: caps mostly good, collection and preservation gaps. Fixes wait for a yes
 - **Gear reading** — working · CIC PC lead<br>Replay and driving logs cannot replace the second parked pass or the unit's own read: they cannot prove the labels repeat, the gear number while moving, or that the unit itself can read it (docs/lead/results/gear-replay-20261226.md; Drive Log data has no gearbox reads). Needs both<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks
 - **Path to final flash** — working · CIC PC lead<br>Speed-fix stick ran Dec 27: screens far faster, values no longer blinking. Engine refused combined reads (falls back to single). Gear R still not read. Full-screen redraw still about 1 s
@@ -51,7 +52,6 @@ As of Jan 2, 10:42 AM. Made by `board.py`; do not edit this page.
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **HUD gauges share the head-up display with CIC MMI** — working · CIC PC lead<br>Review findings fixed, unit tests only; not built for the head unit since
 - **CIC radar app: Uniden R8 alerts and settings on the CIC, relayed to phone** — working · CIC Mac (PC reviews)<br>0.4.2 reviewed, stick folder built on PC, not written. Goes in the combined car test with CarPlay<br>Must: Live R8 alert shown on the CIC matches the detector; Alerts reach any CIC screen, never over the reverse camera; CIC holds both detector and phone; Settings writes only parked and read back; no reset or delete commands
-- **Log safety audit (BeccaHub, radar, CarPlay)** — working · CIC PC worker<br>Read-only audit running. ETA about 30 minutes (rough). Findings go to the owner before any fix
 - **Memory figure log, BeccaHub 0.4.2** — working · CIC PC worker (lead checks)<br>Write-once file, add-on stick rebuild. ETA about 30 minutes (rough). Writing needs the owner's yes
 - **Minor review fixes from p3-fix at freeze** — to do · CIC PC lead<br>Blocker: goes in with the freeze, which needs the gear reading. No date<br>Must: Proof: each minor finding fixed or listed as deferred, commit and tests named; checked by rev-code before the frozen full check
 - **Missing tests, intermittent tests, camera return limit** — to do · CIC PC lead<br>Blocker: held for the freeze by Oversight. No date<br>Must: Proof: each missing test added, each intermittent test fixed or explained, camera return time measured against a stated limit on host; checked by rev-code. Car timing is a separate check

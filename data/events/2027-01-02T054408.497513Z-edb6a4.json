@@ -1,0 +1,1 @@
+{"p": "drivelog", "kind": "set", "at": "2027-01-02T05:44:08.497513Z", "by": "DRIVELOG · PC · Lead", "task": "Bring CIC's driver features into Drive Log", "owner": null, "state": "paused", "note": "Batch 1 merged (5cb73e3); Mac 2361 tests, 0 failures; not built. Batches 2-6 not started.", "req": null, "on": null}

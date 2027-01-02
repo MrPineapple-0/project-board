@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2027-01-02T05:21:19.829210Z", "by": "CIC Mac", "task": "CIC radar app: Uniden R8 alerts and settings on the CIC, relayed to phone", "owner": null, "state": "working", "note": "BeccaRadar 0.3.1 passed PC review for a parked install and camera test. Combined test waits for CarPlay. Nothing on a stick; never run on a car.", "req": null, "on": null}

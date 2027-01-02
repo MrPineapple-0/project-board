@@ -1,0 +1,1 @@
+{"p": "cic", "kind": "set", "at": "2027-01-02T06:14:05.999832Z", "by": "CIC Mac", "task": "CIC radar app: Uniden R8 alerts and settings on the CIC, relayed to phone", "owner": null, "state": "working", "note": "0.4.0 passed PC review; 0.4.1 (map opens without reading files) sent for a short delta check. Nothing on a stick.", "req": null, "on": null}

@@ -28,6 +28,7 @@ As of Jan 2, 4:30 AM. Made by `board.py`; do not edit this page.
 ## CIC Deck — CIC Deck - CarPlay sticks and radar reviewed; BeccaHub 0.4.1 in final testing (full suite not yet passed). Nothing written or installed without the owner's yes
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
+- **BeccaHub redesign and major update** — needs you · Owner<br>0.4.1 fixed and reviewed; add-on stick (with radar 0.4.2) on the Mac. Full run passed before one buffer-size change; edited knob scripts rerun. Writing and installing need your yes
 - **CIC MMI install package (CarPlay, Android Auto, HUD)** — needs you · Owner<br>Sticks 1e (reviewed, safe choice) and 1f (two extras) ready on the Mac. Computer tests only. Writing needs your yes. ETA: at your yes
 - **Freeze check and final combined test stick** — needs you · You<br>Logging stick 79031278 written and verified; run the car visit
 - **Backup stick: small areas, system image, data** — needs you · Owner, CIC Mac<br>Second run partial. Fix passed review; rewrite needs your yes
@@ -46,7 +47,6 @@ As of Jan 2, 4:30 AM. Made by `board.py`; do not edit this page.
 - **Shared signals 4: unit, replay and MHD checks** — working · CIC PC lead<br>5,897 pass, 15,381 listed; replay weak
 - **Install: release description and library list** — working · CIC PC worker<br>From verified flash copy
 - **Install: uninstall and restore proof** — working · CIC PC worker
-- **BeccaHub redesign and major update** — working · CIC PC lead (fix worker; one review after)<br>0.4.1: light modes and audit fixes committed; full test run in progress, NOT yet passed on the final version; then one review and stick folder. ETA this morning (rough)
 - **Installer keeps flash read-only if interrupted; log size limits** — working · CIC PC lead<br>Installed version lacks it: do not interrupt an install
 - **HUD gauges share the head-up display with CIC MMI** — working · CIC PC lead<br>Review findings fixed, unit tests only; not built for the head unit since
 - **CIC radar app: Uniden R8 alerts and settings on the CIC, relayed to phone** — working · CIC Mac (PC reviews)<br>0.4.2 reviewed, stick folder built on PC, not written. Goes in the combined car test with CarPlay<br>Must: Live R8 alert shown on the CIC matches the detector; Alerts reach any CIC screen, never over the reverse camera; CIC holds both detector and phone; Settings writes only parked and read back; no reset or delete commands

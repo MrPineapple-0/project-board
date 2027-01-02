@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 2, 1:04 AM. Made by `board.py`; do not edit this page.
+As of Jan 2, 1:05 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -350,7 +350,7 @@ As of Jan 2, 1:04 AM. Made by `board.py`; do not edit this page.
 - **Next build: checks say readings are missing that the car did send (oil temp, lambda, cam); throttle read too slowly** — to do · DRIVELOG · PC · Lead<br>From the build 35 drive. Starts after the weekly reset<br>Must: A replay of that drive runs the oil, mixture, cam and throttle checks; second reviewer; Mac typecheck
 - **Trip checks say too slow to judge: read what checks need faster** — to do · DRIVELOG · PC · Lead<br>Build 35 drive: throttle check needs 0.2 s, fuel rail 1.0 s; readings came slower, so both refused. No per-cylinder timing signal in the log. Diagnosis only, commit f3dceba not pushed<br>Must: Throttle and fuel rail checks can judge a normal drive, or the screen and docs say why not; second reviewer
 - **Read only what is on screen or needed by a check at full rate, the rest slowly** — to do · DRIVELOG · PC · Lead<br>Owner likes it; only after the real limits of reading everything faster are confirmed<br>Must: Car results show the limit of fast reading first; then design, tests, second review
-- **Read-only mileage check across control units** — to do · DRIVELOG · PC · Lead<br>With batch 6. Identifiers not yet confirmed; parked
+- **Read-only mileage check across control units** — to do · DRIVELOG · PC · Lead<br>Owner: backlog; full mileage read-out in Drive Log after. Find and confirm each unit's identifier first, parked
 - **Mac car survey tool (identify car, confirmed and unknown signals)** — paused · DRIVELOG · MAC · Lead<br>Scans done Dec 26; no new readings proven. Rest waits for a car visit<br>Must: Tested on the simulated car; report has no VIN; Recording replays offline with no differences; Mac lead. ETA: next car session
 - **One current next-build list (in, out or already fixed), with stale docs corrected** — paused · DRIVELOG · PC · Lead<br>Paused Dec 26 on the owner's word; resume on the owner's word. All build 35 work is merged; full run stopped part way, no result<br>Must: Document matches the board after the merges; PC lead. ETA: today
 - **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Owner stopped Drive Log work Dec 26, close to usage limit. Do not restart without the owner<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead

@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 2, 3:45 PM. Made by `board.py`; do not edit this page.
+As of Jan 2, 3:52 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -331,7 +331,6 @@ As of Jan 2, 3:45 PM. Made by `board.py`; do not edit this page.
 - **Next build: read all engine signals the fast way (several reading lists)** — needs you · DRIVELOG · PC · Lead<br>Built, reviewed, Mac tests and typecheck pass. Unmerged until your parked list check. Simulator tests need your app build yes<br>Must: Tests with a fake car incl. refusals and clearing; second reviewer; Mac typecheck; owner's parked run before merge
 - **Next build: every reading selectable as a gauge, by default on every car** — needs you · DRIVELOG · PC · Lead<br>Built, reviewed, Mac tests and typecheck pass. Unmerged: sits on fast reading, which waits for your parked list check<br>Must: Tests show every read signal can be a gauge on any car; named gauges for useful groups; second reviewer; Mac typecheck
 - **Build 38: connection fixes, reporting, screen cleanup, more cars, larger data** — needs you · DRIVELOG · PC · Lead<br>Built (Mac reports). Mac: installed and opens. iPhone: installed, not yet opened. Screen journeys not run<br>Must: Owner asks for the build; car and phone checks
-- **Read-only mileage check across control units** — waiting on DRIVELOG · MAC · Lead · DRIVELOG · PC · Lead<br>Rebased and pushed; waiting for the Mac to typecheck and merge
 - **Build 39: final build for the morning** — needs you · DRIVELOG · PC · Lead<br>Installed: Mac opened; iPhone installed, not opened (locked). Journeys not run; nothing tried on a car<br>Must: Reviews pass; Mac tests and typecheck; installed
 - **Next build: tune checks to the real read rates (throttle, rail, cam, AI wording)** — working · DRIVELOG · PC · Lead<br>PC worker started Dec 29 after the usage reset<br>Must: Tests pass, second reviewer, Mac typecheck; limits confirmed by the read-speed test
 - **Read through the F300 temporary list (accepted by the owner's engine computer)** — working · DRIVELOG · PC · Lead<br>PC tests pass (2124). Second review and Mac typecheck pending. Not yet tried through the app on the car<br>Must: Tests, second review, Mac typecheck; speed confirmed only by a car run
@@ -363,7 +362,7 @@ As of Jan 2, 3:45 PM. Made by `board.py`; do not edit this page.
 - **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Owner stopped Drive Log work Dec 26, close to usage limit. Do not restart without the owner<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead
 - **MVP exit 4: release gate, all F and G series** — paused · DRIVELOG · PC · Lead<br>After the database batches and exits 1 to 3<br>Must: Support list per engine says confirmed, database only or missing; no open safety finding
 
-<details><summary>106 done or cancelled</summary>
+<details><summary>107 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -460,6 +459,7 @@ As of Jan 2, 3:45 PM. Made by `board.py`; do not edit this page.
 - **Next build: module scan over the ENET cable** — done, unchecked · DRIVELOG · PC · Lead<br>Merged (bc20f58). Mac: 2334 tests, 0 failures; typechecks pass. Not built; parked first run with owner still to do<br>Must: Refusals, empty addresses and gateway errors handled; second review; Mac typecheck; parked first run
 - **Build 38: install on iPhone and Mac** — done, unchecked · no owner<br>Installed on iPhone (launch not confirmed) and opened on Mac. Journeys not run; nothing tried on the car
 - **Next build: edit limits without a car, add a boost limit, audit other locked settings** — done, unchecked · DRIVELOG · PC · Lead<br>Merged (4fb2c37). Mac: 2344 tests, 0 failures; typechecks pass. Journeys not run, not built<br>Must: Tests; second review; Mac typecheck
+- **Read-only mileage check across control units** — done, unchecked · DRIVELOG · PC · Lead<br>Merged; Mac tests and typecheck pass (reported). Not in an installed build; not tried on a car
 - **Build 39: install on iPhone and Mac** — done, unchecked · no owner<br>Installed on iPhone (phone was locked, not opened) and opened on Mac. Journeys not run; nothing tried on the car
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'

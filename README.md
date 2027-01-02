@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 2, 12:44 AM. Made by `board.py`; do not edit this page.
+As of Jan 2, 12:54 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -327,6 +327,7 @@ As of Jan 2, 12:44 AM. Made by `board.py`; do not edit this page.
 - **Add confirmed door, bonnet, boot and brake switch readings** — needs you · DRIVELOG · PC · Lead<br>Reviewed: source branch not to be merged (car test tool limits). Additions need no gate change; planned, not built<br>Must: Branch reviewed; read-only; second review; Mac typecheck; checked on the car
 - **Next build: tune checks to the real read rates (throttle, rail, cam, AI wording)** — working · DRIVELOG · PC · Lead<br>PC worker started Dec 29 after the usage reset<br>Must: Tests pass, second reviewer, Mac typecheck; limits confirmed by the read-speed test
 - **Read through the F300 temporary list (accepted by the owner's engine computer)** — working · DRIVELOG · PC · Lead<br>PC tests pass (2124). Second review and Mac typecheck pending. Not yet tried through the app on the car<br>Must: Tests, second review, Mac typecheck; speed confirmed only by a car run
+- **Bring CIC's driver features into Drive Log** — working · DRIVELOG · PC · Lead<br>Owner: add everything first. Batch 2 and door readings building; 3-6 follow. Full app audit running
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Owner Dec 29, at this session: 'enable this a we'll add to todo back log'. Switch ENETModuleScan.verifiedOnCar is still off. Not changed yet<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner; Scan is enabled for the ENET cable; first scan parked, one car tool at a time, at the owner's yes; result recorded
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
 - **Tuner fields still unconfirmed** — to do · DRIVELOG · MAC · Lead<br>Wastegate base/P/D, MSV duration, fuel mode, torque limiter not found; ignition angles to sample while revving
@@ -351,7 +352,6 @@ As of Jan 2, 12:44 AM. Made by `board.py`; do not edit this page.
 - **One current next-build list (in, out or already fixed), with stale docs corrected** — paused · DRIVELOG · PC · Lead<br>Paused Dec 26 on the owner's word; resume on the owner's word. All build 35 work is merged; full run stopped part way, no result<br>Must: Document matches the board after the merges; PC lead. ETA: today
 - **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Owner stopped Drive Log work Dec 26, close to usage limit. Do not restart without the owner<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead
 - **MVP exit 4: release gate, all F and G series** — paused · DRIVELOG · PC · Lead<br>After the database batches and exits 1 to 3<br>Must: Support list per engine says confirmed, database only or missing; no open safety finding
-- **Bring CIC's driver features into Drive Log** — paused · DRIVELOG · PC · Lead<br>Batch 1 merged (5cb73e3); Mac 2361 tests, 0 failures; not built. Batches 2-6 not started
 
 <details><summary>104 done or cancelled</summary>
 

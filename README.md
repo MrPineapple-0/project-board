@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 2, 4:30 AM. Made by `board.py`; do not edit this page.
+As of Jan 2, 6:21 AM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -25,7 +25,7 @@ As of Jan 2, 4:30 AM. Made by `board.py`; do not edit this page.
 - **Full backup, not due yet (before the flash, after visit B is built): accept one read of the disk, or have a second compare pass added? A second pass roughly doubles disk reading time. Recommended: add it, the plan asked for read and compare**
 - **Drive Log: upload the new BMW data to the rented server (needs your sign-in)**<br>Only needed once a new app build exists. PC can prepare the upload folder
 
-## CIC Deck — CIC Deck - CarPlay, BeccaHub 0.4.1 and radar 0.4.2 reviewed and ready on the Mac. Nothing written or installed without the owner's yes
+## CIC Deck — CIC Deck - done for tonight: CarPlay, BeccaHub 0.4.1 and radar 0.4.2 reviewed, ready on the Mac. Waiting on the owner's yes to write a stick
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
 - **BeccaHub redesign and major update** — needs you · Owner<br>0.4.1 fixed and reviewed; add-on stick (with radar 0.4.2) on the Mac. Full run passed before one buffer-size change; edited knob scripts rerun. Writing and installing need your yes

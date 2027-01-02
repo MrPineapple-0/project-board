@@ -28,11 +28,11 @@ As of Jan 2, 3:22 AM. Made by `board.py`; do not edit this page.
 ## CIC Deck — CarPlay HUD arrow fixes in progress on the PC. Then the owner writes a stick and runs a parked arrow test. Car use of it is unproven
 
 - **PC build of stick ZIP matches Mac** — blocked on Mac-only build inputs · PC agent<br>Blocker: build inputs exist only on the Mac. Does not hold up the visit or install. No ETA<br>Must: Proof: PC-built ZIP has the same SHA-256 as the Mac ZIP from the same commit; checked by a reviewer
+- **CIC MMI install package (CarPlay, Android Auto, HUD)** — needs you · Owner<br>Sticks 1e (reviewed, safe choice) and 1f (two extras) ready on the Mac. Computer tests only. Writing needs your yes. ETA: at your yes
 - **Freeze check and final combined test stick** — needs you · You<br>Logging stick 79031278 written and verified; run the car visit
 - **Backup stick: small areas, system image, data** — needs you · Owner, CIC Mac<br>Second run partial. Fix passed review; rewrite needs your yes
 - **Car tests by cable: value audit and safe request size** — needs you · Mac<br>Reviewed on computer. Not run on car
 - **OPTION button on app screens** — needs you · CIC PC lead<br>Not delivered to the app today. Needs one press with logs on
-- **CIC MMI install package (CarPlay, Android Auto, HUD)** — needs you · CIC PC lead (independent reviewer)<br>Computer tests pass on the final build; never run on a car. Not written to a stick
 - **HUD parked test: ask the display (0.1.27)** — needs you · Owner<br>Reviewed and built; computer tests only. Plug the stick into the PC when you want it written; about 2 minutes parked
 - **Gear reading** — working · CIC PC lead<br>Replay and driving logs cannot replace the second parked pass or the unit's own read: they cannot prove the labels repeat, the gear number while moving, or that the unit itself can read it (docs/lead/results/gear-replay-20261226.md; Drive Log data has no gearbox reads). Needs both<br>Must: P, N, R, D and the gear in D each confirmed on the car before being added as final; Proof: captures and cluster film for both passes; gear in D from a drive. Lead checks, a reviewer re-decodes
 - **Pre-install: write-free disk check stick and restore script for recovery mode** — working · CIC Mac support<br>Look-only disk stick reviewed; Mac building. It records facts only, no pass or fail yet. The real check is not proven<br>Must: Proof: PC tests; refuses when something is missing; reviewer checks

@@ -1,6 +1,6 @@
 # Project board
 
-As of Jan 1, 11:27 PM. Made by `board.py`; do not edit this page.
+As of Jan 1, 11:34 PM. Made by `board.py`; do not edit this page.
 
 ## Waiting on you now
 
@@ -327,7 +327,6 @@ As of Jan 1, 11:27 PM. Made by `board.py`; do not edit this page.
 - **Add confirmed door, bonnet, boot and brake switch readings** — needs you · DRIVELOG · PC · Lead<br>Reviewed: source branch not to be merged (car test tool limits). Additions need no gate change; planned, not built<br>Must: Branch reviewed; read-only; second review; Mac typecheck; checked on the car
 - **Next build: tune checks to the real read rates (throttle, rail, cam, AI wording)** — working · DRIVELOG · PC · Lead<br>PC worker started Dec 29 after the usage reset<br>Must: Tests pass, second reviewer, Mac typecheck; limits confirmed by the read-speed test
 - **Read through the F300 temporary list (accepted by the owner's engine computer)** — working · DRIVELOG · PC · Lead<br>PC tests pass (2124). Second review and Mac typecheck pending. Not yet tried through the app on the car<br>Must: Tests, second review, Mac typecheck; speed confirmed only by a car run
-- **Next build: edit limits without a car, add a boost limit, audit other locked settings** — working · DRIVELOG · PC · Lead<br>Reviewed and fixed (543af8b); PC partial tests pass. Sent to Mac to typecheck and merge<br>Must: Tests; second review; Mac typecheck
 - **Cable module scan and fault read: supervised car check** — to do · DRIVELOG · MAC · Lead<br>Owner Dec 29, at this session: 'enable this a we'll add to todo back log'. Switch ENETModuleScan.verifiedOnCar is still off. Not changed yet<br>Must: Result recorded from the car; Mac lead. Blocker: car visit and owner; Scan is enabled for the ENET cable; first scan parked, one car tool at a time, at the owner's yes; result recorded
 - **Mac car tools: refuse to start while another run holds the car** — to do · DRIVELOG · PC · Lead<br>Owner: after the next build. From today's two-testers stop. Not part of the app build<br>Must: A test shows a second run refused; PC lead. ETA: after build 35
 - **Tuner fields still unconfirmed** — to do · DRIVELOG · MAC · Lead<br>Wastegate base/P/D, MSV duration, fuel mode, torque limiter not found; ignition angles to sample while revving
@@ -353,7 +352,7 @@ As of Jan 1, 11:27 PM. Made by `board.py`; do not edit this page.
 - **GOAL: every public BMW database signal in the app, for every model in the database** — paused · DRIVELOG · PC · Lead<br>Owner stopped Drive Log work Dec 26, close to usage limit. Do not restart without the owner<br>Must: Every database signal is in the app for each model the database lists, with counts matching the source; each shows where it came from; 'confirmed' only with a car check; PC tests pass; Counts per model for database, app and car-confirmed are posted and kept current; each batch has owner and ETA; checked by PC lead
 - **MVP exit 4: release gate, all F and G series** — paused · DRIVELOG · PC · Lead<br>After the database batches and exits 1 to 3<br>Must: Support list per engine says confirmed, database only or missing; no open safety finding
 
-<details><summary>103 done or cancelled</summary>
+<details><summary>104 done or cancelled</summary>
 
 - **F/G 1: car chassis and model identity** — done · F/G 1: chassis and model identity<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed, merged 96657fa. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
 - **F/G 2: engine matching** — done · F/G 2: engine family matching<br>Merged in ae65437/89bdb43. Reviewed on PC; Mac tests and typecheck pass (1,876, 2 skipped). Not built into the app, not tried on a car<br>Checked by DRIVELOG · PC · Lead: Reviewed with a screen fix, merged 9559bce and 99a4fa9. Still included in 3fbfd06: PC full Swift run 0 failures, Apple typecheck passed on the same code. Not tried on a car
@@ -448,6 +447,7 @@ As of Jan 1, 11:27 PM. Made by `board.py`; do not edit this page.
 - **Build 37: faster list reading plus all pending work that needs no car** — done, unchecked · DRIVELOG · PC · Lead<br>Built and installed Dec 31 (d16dca8). Car checks and server steps still open<br>Must: PC and Mac tests pass, second review; car checks stay separate
 - **Next build: module scan over the ENET cable** — done, unchecked · DRIVELOG · PC · Lead<br>Merged (bc20f58). Mac: 2334 tests, 0 failures; typechecks pass. Not built; parked first run with owner still to do<br>Must: Refusals, empty addresses and gateway errors handled; second review; Mac typecheck; parked first run
 - **Build 38: install on iPhone and Mac** — done, unchecked · no owner<br>Installed on iPhone (launch not confirmed) and opened on Mac. Journeys not run; nothing tried on the car
+- **Next build: edit limits without a car, add a boost limit, audit other locked settings** — done, unchecked · DRIVELOG · PC · Lead<br>Merged (4fb2c37). Mac: 2344 tests, 0 failures; typechecks pass. Journeys not run, not built<br>Must: Tests; second review; Mac typecheck
 - **F/G 14: friend-safe build** — cancelled · DriveLog PC Linker<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'<br>Must: Existing installs keep their settings; nothing removed
 - **Friend build choices: contact address and BMW data sharing** — cancelled · Drive Log Mac handoff<br>Cancelled on the owner's words, December 25: 'friend build. not priority any more'
 - **Cable-bench temporary-list readings: test first, then decide merge** — cancelled · DRIVELOG · PC · Lead<br>Decided Dec 26 by Oversight on the owner's delegation: stays unmerged. Can be merged later<br>Must: Owner says merge or leave; checked by PC lead. Blocker: owner
